@@ -12,7 +12,7 @@ export default function HomeProjectOverview() {
           <p className="mt-4 leading-relaxed text-cgray"><strong className="text-navy">Kosten transparent planen:</strong> Ein Spark 3 startet beim Kauf bei CHF 1’399, dazu kommen CHF 149 Standardeinrichtung und eine Softwarelizenz ab CHF 180 pro Jahr. Das sind ab CHF 1’728 im ersten Jahr, vor Zubehör, Lieferung, Montage und individuellen Inhalten. Es wird keine MWST verrechnet.</p>
           <p className="mt-4 leading-relaxed text-cgray">Alternativ beginnt die Spark-Miete bei CHF 119 pro Display und Monat bei zwölf Monaten Laufzeit, inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support.</p>
           <div className="mt-6 flex flex-wrap gap-4">
-            <Link href="/kontakt/" className="btn-primary">Projekt besprechen</Link>
+            <Link href="/kontakt/#kontaktformular" className="btn-primary">Projekt besprechen</Link>
             <Link href="/was-kostet-digital-signage-schweiz/" className="inline-flex items-center font-semibold text-navy underline underline-offset-4">Kosten & Leistungsumfang vergleichen</Link>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-cgray">Für die erste Einschätzung genügen Einsatzort, gewünschter Inhalt und ungefährer Starttermin. Sie müssen noch kein Display ausgewählt haben.</p>

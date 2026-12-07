@@ -14,3 +14,6 @@ Prüfung: ESLint für bearbeitete TSX-Dateien, Produktionsbuild, git diff --chec
 Messplan nach Veröffentlichung: gleich gefilterte 7-Tage-Berichte je Query × Seite × Gerät; zusätzlich nicht überlappende 28-Tage-Fenster, Änderungstag separat. Position und Impressionen gemeinsam, Klicks/Anfragen getrennt auswerten. Kein Schluss auf Erfolg bei einzelnen Impressionen.
 
 Zusätzliche UX-Prüfung und Instagram-Reel sind separate Arbeitspakete. Empfehlungen daraus sind nicht pauschal in diesem Änderungssatz enthalten.
+
+Instagram-Reel: Anfrage in drei Schritten (Vorhaben, Kontaktdaten, Prüfung) umgesetzt. Eingaben bleiben beim Zurückgehen erhalten; keine Teilübermittlung. Bestehender Formspree-Endpunkt bleibt erhalten. Mobile Reihenfolge: Formular vor direkten Kontaktinformationen. Haupt-CTAs springen zum Formular.
+Validiert: Pflichttext, ungültige E-Mail, fehlende Datenschutzzustimmung, falsche Mietdatumsreihenfolge, Zurückgehen und Zusammenfassung. Keine echte Anfrage gesendet; Zustellung nicht geprüft. Production Build und ESLint erfolgreich. Mobile Darstellung bei 390 px geprüft. Lokal vorbereitet, nicht veröffentlicht.

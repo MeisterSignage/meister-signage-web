@@ -28,7 +28,7 @@ export default function DigitalSignageSchweizPage() {
           <h1 className="mt-4 max-w-4xl text-4xl font-light leading-tight tracking-tight md:text-5xl">Digital Signage planen und installieren: vom Standort bis zur Übergabe.</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">Ein funktionierendes Display beginnt mit klaren Absprachen. Diese Planungshilfe zeigt, welche Angaben wir für Ihr Projekt in der Schweiz benötigen und wie Sie Lieferung, Montage, Inhaltspflege und Support vorbereiten.</p>
           <div className="mt-8 flex flex-wrap gap-5">
-            <Link href="/kontakt/" className="btn-primary">Projekt besprechen</Link>
+            <Link href="/kontakt/#kontaktformular" className="btn-primary">Projekt besprechen</Link>
             <Link href="/" className="inline-flex items-center font-semibold underline underline-offset-4">Unser Digital-Signage-Angebot</Link>
           </div>
           <p className="mt-5 text-sm text-white/80">Persönliche Beratung aus Baar · Umfang und Termine nach Vereinbarung</p>
@@ -60,7 +60,7 @@ export default function DigitalSignageSchweizPage() {
         </div>
       </section>
       <FAQSection eyebrow="Vorbereitung" title="Fragen zur Planung und Übergabe" subtitle="So werden aus offenen Punkten klare Vereinbarungen." faqs={PAGE_FAQS} />
-      <CTASection eyebrow="Nächster Schritt" title="Schildern Sie uns den geplanten Einsatz." subtitle="Einsatzort, Inhalt und ungefährer Starttermin reichen für den Einstieg. Wir klären mit Ihnen, welche Lösung und welche Leistungen benötigt werden." primaryCta={{ label: "Projekt besprechen", href: "/kontakt/" }} secondaryCta={{ label: "Angebot im Überblick", href: "/" }} />
+      <CTASection eyebrow="Nächster Schritt" title="Schildern Sie uns den geplanten Einsatz." subtitle="Einsatzort, Inhalt und ungefährer Starttermin reichen für den Einstieg. Wir klären mit Ihnen, welche Lösung und welche Leistungen benötigt werden." primaryCta={{ label: "Projekt besprechen", href: "/kontakt/#kontaktformular" }} secondaryCta={{ label: "Angebot im Überblick", href: "/" }} />
       <ContactSection eyebrow="Persönlicher Kontakt" title="Noch Fragen zur Vorbereitung?" subtitle="Chris Meister ist Ihr Ansprechpartner für die Planung Ihres Projekts." imageSrc="/images/Chris-Meister.webp" />
     </>
   );

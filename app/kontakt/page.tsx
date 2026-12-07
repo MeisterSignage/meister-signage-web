@@ -174,7 +174,7 @@ export default function KontaktPage() {
       {/* Form card — pulls up over hero */}
       <div
         id="kontaktformular"
-        className="relative w-full bg-white"
+        className="relative w-full scroll-mt-24 bg-white"
         style={{
           marginTop: "-44px",
           borderRadius: "28px 28px 0 0",
