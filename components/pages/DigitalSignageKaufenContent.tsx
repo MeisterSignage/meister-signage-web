@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import DisplayFormat from "@/components/ui/DisplayFormat";
+import { PURCHASE_PRODUCTS, formatCHF, purchaseInquiry } from "@/lib/purchase-products";
 import { PURCHASE_FAQS } from "@/lib/purchase-faqs";
 import Link from "next/link";
 import { useState } from "react";
@@ -15,40 +17,7 @@ import { RENTAL_PACKAGES, RENTAL_FOOTNOTE } from "@/lib/rental-pricing";
 
 /* ─── Data ───────────────────────────────────────────────────────────────── */
 
-const products = [
-  {
-    model: "Spark 3",
-    size: '32"',
-    spec: "Full HD",
-    tag: "Einstieg",
-    desc: "Kompakt und präzise — ideal für Menüboards, Theken und Point-of-Sale.",
-    imageSrc: "/images/products/Spark3-Design.webp",
-  },
-  {
-    model: "Spark 4",
-    size: '43"',
-    spec: "4K UHD",
-    tag: "Meistgewählt",
-    desc: "Vielseitig und präsent — für Retail, Hotellerie und Unternehmen.",
-    imageSrc: "/images/products/Spark4-Design.webp",
-  },
-  {
-    model: "Spark 5",
-    size: '50"',
-    spec: "4K UHD",
-    tag: "Premium",
-    desc: "Grossflächig und dominant — für Flagship-Auftritte und grosse Räume.",
-    imageSrc: "/images/products/Spark5-Design.webp",
-  },
-  {
-    model: "Spark Q+",
-    size: '33"',
-    spec: "Full HD quadr.",
-    tag: "Unique",
-    desc: "Das quadratische Format für kreative Konzepte und besondere Räume.",
-    imageSrc: "/images/products/SparkQ-Design.webp",
-  },
-];
+const products = PURCHASE_PRODUCTS;
 
 const benefits = [
   {
@@ -272,7 +241,7 @@ export default function DigitalSignageKaufenContent() {
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <Link href="/kontakt/" className="btn-primary gap-2.5">
+              <Link href="/kontakt/#kontaktformular" className="btn-primary gap-2.5">
                 Displayangebot anfordern
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
               </Link>
@@ -332,11 +301,11 @@ export default function DigitalSignageKaufenContent() {
             />
             <div className="relative w-full max-w-[560px]">
               <Image
-                src="/images/products/Spark5-Design.webp"
-                alt="Meister Signage Spark 5 — 50 Zoll Display"
-                width={1400}
-                height={900}
-                className="w-full"
+                src="/images/projekte/gemeinde/etagenuebersicht.jpg"
+                alt="Spark 5 als Besucherinformation im Gemeindehaus"
+                width={1152}
+                height={1536}
+                className="max-h-[480px] w-full rounded-xl object-contain"
           fetchPriority="high"
                 style={{
                   filter: "drop-shadow(0 0 2px rgba(254,1,154,0.9)) drop-shadow(0 0 6px rgba(254,1,154,0.35))",
@@ -414,7 +383,7 @@ export default function DigitalSignageKaufenContent() {
       </section>
 
       {/* ── 3. PRODUCT SHOWCASE ──────────────────────────────────────────── */}
-      <section className="w-full bg-offwhite" id="sortiment">
+      <section className="w-full scroll-mt-24 bg-offwhite" id="sortiment">
         <div className="section-inner">
 
           <motion.div
@@ -465,16 +434,10 @@ export default function DigitalSignageKaufenContent() {
                 <div
                   className="relative flex aspect-[4/3] items-center justify-center overflow-hidden"
                   style={{
-                    background: "linear-gradient(145deg, #0d1628 0%, #1a2744 60%, #0a1020 100%)",
+                    background: "#eef0f4",
                   }}
                 >
-                  <Image
-                    src={product.imageSrc}
-                    alt={`${product.model} – Digital Signage Display`}
-                    fill
-                    className="object-contain p-6 transition-transform duration-500 ease-out will-change-transform group-hover:scale-[1.05]"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  />
+                  <DisplayFormat model={product.model} size={product.size} />
                   {/* Tag */}
                   <div className="absolute left-4 top-4">
                     <span
@@ -492,9 +455,12 @@ export default function DigitalSignageKaufenContent() {
                     <span className="text-[22px] font-black tracking-tight text-navy">{product.model}</span>
                     <span className="text-[13px] font-semibold text-cgray">{product.size} · {product.spec}</span>
                   </div>
-                  <p className="mb-5 text-[13px] leading-relaxed text-cgray">{product.desc}</p>
+                  <p className="mb-4 text-sm leading-relaxed text-cgray">{product.desc}</p>
+                  <p className="text-xl font-bold text-navy">{formatCHF(product.price)}</p>
+                  <p className="mb-5 mt-2 text-sm leading-relaxed text-cgray">Gerätepreis. Dazu CHF 149 Standardeinrichtung und Software ab CHF 180/Jahr. Lieferung, Montage und Zubehör separat. Keine MWST.</p>
                   <Link
-                    href="/kontakt/"
+                    href={purchaseInquiry(product.model)}
+                    data-cta={`purchase_${product.model}`}
                     className="mt-auto inline-flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.1em] text-magenta transition-colors duration-150 hover:text-navy"
                   >
                     Displayangebot anfordern
@@ -507,7 +473,7 @@ export default function DigitalSignageKaufenContent() {
 
           {/* Note */}
           <motion.p
-            className="mt-8 text-center text-[12px] text-cgray/60"
+            className="mt-8 text-center text-[12px] text-cgray"
             initial={reduced ? false : { opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={viewport}
@@ -574,23 +540,6 @@ export default function DigitalSignageKaufenContent() {
                   <th className="w-[160px] pb-6 pr-4 align-bottom text-[13px] font-semibold text-cgray" />
                   {products.map((p) => (
                     <th scope="col" key={p.model} className="relative pb-6 text-center align-bottom">
-                      {p.tag === "Premium" && (
-                        <span
-                          className="absolute -top-1 left-1/2 -translate-x-1/2 rounded-full px-3 py-0.5 text-[9px] font-black uppercase tracking-[0.12em] text-white"
-                          style={{ background: "rgba(254,1,154,0.85)" }}
-                        >
-                          Empfehlung
-                        </span>
-                      )}
-                      <div className="mx-auto mb-3 h-20 w-20 sm:h-24 sm:w-24">
-                        <Image
-                          src={p.imageSrc}
-                          alt={p.model}
-                          width={200}
-                          height={200}
-                          className="h-full w-full object-contain"
-                        />
-                      </div>
                       <span className="block text-[18px] font-black tracking-tight text-navy">{p.model}</span>
                       <span className="block text-[12px] text-cgray">{p.size} · {p.spec}</span>
                     </th>
@@ -626,7 +575,7 @@ export default function DigitalSignageKaufenContent() {
                         key={j}
                         className={`py-3.5 text-center text-[13px] ${
                           row.bold ? "font-bold text-navy" : "text-cgray"
-                        } ${products[j]?.tag === "Premium" ? "bg-magenta/[0.03]" : ""}`}
+                        } `}
                       >
                         {val === "check" ? (
                           <span className="mx-auto flex h-5 w-5 items-center justify-center rounded-full bg-green-50">
@@ -646,7 +595,8 @@ export default function DigitalSignageKaufenContent() {
                   {products.map((p) => (
                     <td key={p.model} className="pt-5 text-center">
                       <Link
-                        href="/kontakt/"
+                        href={purchaseInquiry(p.model)}
+                        data-cta={`comparison_${p.model}`}
                         className="inline-flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.1em] text-magenta transition-colors duration-150 hover:text-navy"
                       >
                         {p.model} anfragen
@@ -1141,10 +1091,10 @@ export default function DigitalSignageKaufenContent() {
               className="max-w-md text-[16px] leading-relaxed"
               style={{ color: "rgba(156,163,175,0.9)" }}
             >
-              Schildern Sie kurz Ihren Einsatz. Wir zeigen Ihnen, welches Modell passt und was die Lösung insgesamt kostet — persönlich, innert 24h.
+              Schildern Sie kurz Ihren Einsatz. Wir zeigen Ihnen, welches Modell passt und was die Lösung insgesamt kostet — persönlich, in der Regel innerhalb eines Werktages.
             </p>
             <div className="mt-2 flex flex-wrap justify-center gap-4">
-              <Link href="/kontakt/" className="btn-primary gap-2.5">
+              <Link href="/kontakt/#kontaktformular" className="btn-primary gap-2.5">
                 Displayangebot anfordern
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
               </Link>
@@ -1172,7 +1122,7 @@ export default function DigitalSignageKaufenContent() {
               className="mt-2 text-[12px] tracking-wide"
               style={{ color: "rgba(156,163,175,0.5)" }}
             >
-              Unverbindlich · Antwort innert 24h · Persönliche Beratung
+              Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>
           </motion.div>
         </div>

@@ -180,7 +180,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
               </p>
             )}
             <div className="flex flex-wrap gap-4">
-              <Link href="/kontakt/" className="btn-primary gap-2.5">
+              <Link href="/kontakt/#kontaktformular" className="btn-primary gap-2.5">
                 Beratung anfragen
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
               </Link>
@@ -411,7 +411,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
               Schildern Sie kurz Ihren Einsatz – wir empfehlen die passende Lösung und beantworten alle offenen Fragen.
             </p>
             <div className="mt-2 flex flex-wrap justify-center gap-4">
-              <Link href="/kontakt/" className="btn-primary gap-2.5">
+              <Link href="/kontakt/#kontaktformular" className="btn-primary gap-2.5">
                 Beratung anfragen
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
               </Link>
@@ -439,7 +439,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
               className="mt-2 text-[12px] tracking-wide"
               style={{ color: "rgba(156,163,175,0.5)" }}
             >
-              Unverbindlich · Antwort innert 24h · Persönliche Beratung
+              Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>
           </motion.div>
         </div>
@@ -449,7 +449,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
       <ContactSection
         eyebrow="Persönlicher Kontakt"
         title="Fragen zu diesem Thema?"
-        subtitle="Schildern Sie kurz, was Sie vorhaben. Wir melden uns persönlich mit einer klaren Empfehlung – innert 24 Stunden."
+        subtitle="Schildern Sie kurz, was Sie vorhaben. Wir melden uns persönlich mit einer klaren Empfehlung – in der Regel innerhalb eines Werktages."
         imageSrc="/images/Chris-Meister.webp"
       />
     </>

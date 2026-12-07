@@ -170,7 +170,7 @@ export default function Footer() {
 
             {/* CTA button */}
             <Link prefetch={false}
-              href="/kontakt/"
+              href="/kontakt/#kontaktformular"
               className="group/cta inline-flex w-fit items-center gap-2.5 rounded-[8px] border border-white/20 px-5 py-3 text-[13px] font-semibold transition-all duration-200 hover:border-white/35 hover:bg-white/[0.04]"
               style={{ color: "#f3f4f6" }}
             >

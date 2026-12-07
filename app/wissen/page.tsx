@@ -211,7 +211,7 @@ export default function WissenIndexPage() {
       <ContactSection
         eyebrow="Persönlicher Kontakt"
         title="Sie haben eine konkrete Frage?"
-        subtitle="Schildern Sie kurz Ihren Einsatz. Wir empfehlen die passende Lösung – innert 24 Stunden."
+        subtitle="Schildern Sie kurz Ihren Einsatz. Wir empfehlen die passende Lösung – in der Regel innerhalb eines Werktages."
         imageSrc="/images/Chris-Meister.webp"
       />
     </>

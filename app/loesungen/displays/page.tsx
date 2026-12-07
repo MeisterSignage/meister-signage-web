@@ -165,7 +165,7 @@ export default function DisplaysOverviewPage() {
           },
         ]}
         contactTitle="Welches Display passt zu Ihnen?"
-        contactSubtitle="Schreiben Sie kurz, wo das Display zum Einsatz kommt und was es zeigen soll – wir empfehlen Ihnen den passenden Typ, innert 24 Stunden."
+        contactSubtitle="Schreiben Sie kurz, wo das Display zum Einsatz kommt und was es zeigen soll – wir empfehlen Ihnen den passenden Typ, in der Regel innerhalb eines Werktages."
       />
     </>
   );

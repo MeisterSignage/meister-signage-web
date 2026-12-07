@@ -218,7 +218,7 @@ export default function Nav() {
             Blog
           </Link>
           <Link prefetch={false}
-            href="/kontakt/"
+            href="/kontakt/#kontaktformular"
             className="inline-flex items-center rounded-[7px] border border-magenta bg-magenta px-4 py-2 text-[14px] font-semibold tracking-wide text-white shadow-[0_4px_14px_rgba(254,1,154,0.25)] transition-all duration-150 hover:border-[#d9007c] hover:bg-[#d9007c] hover:shadow-[0_6px_18px_rgba(254,1,154,0.35)]"
           >
             Beratung anfragen
@@ -341,7 +341,7 @@ export default function Nav() {
 
             <div className="mt-5 border-t border-navy/10 pt-5">
               <Link prefetch={false}
-                href="/kontakt/"
+                href="/kontakt/#kontaktformular"
                 className="btn-primary w-full justify-center"
                 onClick={() => setMenuOpen(false)}
               >

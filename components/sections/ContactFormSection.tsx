@@ -3,6 +3,7 @@
 import { useState, useId, useRef, useEffect } from "react";
 import { Phone, Mail, MessageCircle, MapPin, Clock } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
+import { PURCHASE_PRODUCTS } from "@/lib/purchase-products";
 import { CONTACT } from "@/lib/contact";
 
 type FormState = "idle" | "submitting" | "success" | "error";
@@ -44,7 +45,7 @@ function validateForm(data: FormData, datenschutz: boolean): FieldErrors {
 }
 
 const inputBase =
-  "w-full rounded-[7px] border bg-white px-4 py-3 text-[15px] text-navy placeholder:text-cgray/50 focus:outline-none focus:ring-1 transition-colors duration-150";
+  "w-full rounded-[7px] border bg-white px-4 py-3 text-[15px] text-navy placeholder:text-cgray focus:outline-none focus:ring-1 transition-colors duration-150";
 const inputNormal = inputBase + " border-navy/20 focus:border-magenta focus:ring-magenta";
 const inputInvalid = inputBase + " border-red-400 focus:border-red-500 focus:ring-red-400";
 
@@ -64,6 +65,11 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
       headingRef.current?.focus();
     }
   }, [step]);
+  useEffect(() => {
+    const model = new URLSearchParams(window.location.search).get("modell");
+    const select = formRef.current?.elements.namedItem("kaufmodell");
+    if (select instanceof HTMLSelectElement && PURCHASE_PRODUCTS.some(p => p.model === model)) select.value = model!;
+  }, []);
   function moveTo(next: number) {
     if (next === 0) pendingFocus.current = "nachricht";
     if (state === "error") setState("idle");
@@ -142,7 +148,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
 
     setErrors({});
     if (step < 2) {
-      const labels: Record<string, string> = { nachricht: "Ihr Vorhaben", name: "Name", email: "E-Mail", firma: "Firma", mietanlass: "Einsatzzweck", mietgeraet: "Gerät", mietanzahl: "Anzahl", mietbeginn: "Mietbeginn", mietende: "Mietende", einsatzort: "Einsatzort", transport: "Transport", zugang_aufbau: "Zugang und Aufbau" };
+      const labels: Record<string, string> = { kaufmodell: "Gewünschtes Kaufmodell", nachricht: "Ihr Vorhaben", name: "Name", email: "E-Mail", firma: "Firma", mietanlass: "Einsatzzweck", mietgeraet: "Gerät", mietanzahl: "Anzahl", mietbeginn: "Mietbeginn", mietende: "Mietende", einsatzort: "Einsatzort", transport: "Transport", zugang_aufbau: "Zugang und Aufbau" };
       setReview(Object.entries(labels).flatMap(([key, label]) => {
         const value = String(data.get(key) ?? "").trim();
         return value ? [[label, value] as [string, string]] : [];
@@ -276,6 +282,13 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
                 </div>
                 <fieldset disabled={state === "submitting"} hidden={step !== 0} className={step === 0 ? "flex min-w-0 flex-col gap-5" : "hidden"}>
                   <legend className="sr-only">Ihr Vorhaben</legend>
+                  {!isRental && <div className="flex flex-col gap-1.5">
+                    <label htmlFor={`${id}-kaufmodell`} className="text-sm font-semibold text-navy">Gewünschtes Kaufmodell (optional)</label>
+                    <select id={`${id}-kaufmodell`} name="kaufmodell" className={inputNormal} defaultValue="">
+                      <option value="">Noch offen / anderes Display</option>
+                      {PURCHASE_PRODUCTS.map(p => <option key={p.model} value={p.model}>{p.model} · {p.size}</option>)}
+                    </select>
+                  </div>}
                 {/* Nachricht */}
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor={`${id}-nachricht`} className="text-sm font-semibold text-navy">

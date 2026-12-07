@@ -216,7 +216,7 @@ export default function LoesungenIndexPage() {
           },
         ]}
         contactTitle="Welche Lösung passt zu Ihnen?"
-        contactSubtitle="Schreiben Sie kurz, was Sie vorhaben und wo die Displays zum Einsatz kommen. Wir empfehlen Ihnen das passende Setup – innert 24 Stunden."
+        contactSubtitle="Schreiben Sie kurz, was Sie vorhaben und wo die Displays zum Einsatz kommen. Wir empfehlen Ihnen das passende Setup – in der Regel innerhalb eines Werktages."
       />
     </>
   );

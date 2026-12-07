@@ -1,7 +1,7 @@
 import { Clock, MapPin, Zap, User } from "lucide-react";
 
 const items = [
-  { icon: Clock,  label: "Antwort innert 24h" },
+  { icon: Clock,  label: "Antwort in der Regel innerhalb eines Werktages" },
   { icon: MapPin, label: "Schweizer Support" },
   { icon: Zap,    label: "Einfache Installation" },
   { icon: User,   label: "Persönliche Betreuung" },

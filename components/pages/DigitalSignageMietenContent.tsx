@@ -1280,7 +1280,7 @@ export default function DigitalSignageMietenContent() {
               className="max-w-md text-[16px] leading-relaxed"
               style={{ color: "rgba(156,163,175,0.9)" }}
             >
-              Schildern Sie kurz Ihren Einsatz. Wir zeigen Ihnen das passende Paket und was es kostet — persönlich, innert 24h.
+              Schildern Sie kurz Ihren Einsatz. Wir zeigen Ihnen das passende Paket und was es kostet — persönlich, in der Regel innerhalb eines Werktages.
             </p>
             <div className="mt-2 flex flex-wrap justify-center gap-4">
               <Link href="#mietanfrage" className="btn-primary gap-2.5">
@@ -1311,7 +1311,7 @@ export default function DigitalSignageMietenContent() {
               className="mt-2 text-[12px] tracking-wide"
               style={{ color: "rgba(156,163,175,0.5)" }}
             >
-              Unverbindlich · Antwort innert 24h · Persönliche Beratung
+              Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>
           </motion.div>
         </div>

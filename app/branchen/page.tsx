@@ -93,7 +93,7 @@ export default function BranchenIndexPage() {
           },
         ]}
         contactTitle="Welche Branche, welches Setup?"
-        contactSubtitle="Schreiben Sie kurz, in welcher Branche Sie tätig sind und was Sie kommunizieren möchten. Wir melden uns mit einer klaren Empfehlung – innert 24 Stunden."
+        contactSubtitle="Schreiben Sie kurz, in welcher Branche Sie tätig sind und was Sie kommunizieren möchten. Wir melden uns mit einer klaren Empfehlung – in der Regel innerhalb eines Werktages."
         outro={{
           heading: "Branchenwissen, das in die Planung einfliesst",
           paragraphs: [

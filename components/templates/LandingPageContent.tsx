@@ -528,7 +528,7 @@ export default function LandingPageContent({
           image={BRANCHEN_PARALLAX[page.slug].image}
           imageAlt={`Digital Signage — ${BRANCHEN_PARALLAX[page.slug].eyebrow}`}
           ctaLabel="Beratung anfragen"
-          ctaHref="/kontakt"
+          ctaHref="/kontakt/#kontaktformular"
         />
       )}
       {page.type === "loesungen" && (
@@ -539,7 +539,7 @@ export default function LandingPageContent({
           image="/images/products/meister-signage-parallax-bg.webp"
           imageAlt="Meister Signage — Premium Digital Signage Stimmungsbild"
           ctaLabel="Beratung anfragen"
-          ctaHref="/kontakt"
+          ctaHref="/kontakt/#kontaktformular"
         />
       )}
 
@@ -820,7 +820,7 @@ export default function LandingPageContent({
               className="mt-2 text-[12px] tracking-wide"
               style={{ color: "rgba(156,163,175,0.5)" }}
             >
-              Unverbindlich · Antwort innert 24h · Persönliche Beratung
+              Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>
           </motion.div>
         </div>
@@ -830,7 +830,7 @@ export default function LandingPageContent({
       <ContactSection
         eyebrow="Persönlicher Kontakt"
         title="Lassen Sie uns Ihr Projekt besprechen."
-        subtitle="Schildern Sie kurz, was Sie vorhaben. Wir melden uns persönlich mit einer klaren Empfehlung – innert 24 Stunden."
+        subtitle="Schildern Sie kurz, was Sie vorhaben. Wir melden uns persönlich mit einer klaren Empfehlung – in der Regel innerhalb eines Werktages."
         imageSrc="/images/Chris-Meister.webp"
       />
 

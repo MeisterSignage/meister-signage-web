@@ -10,6 +10,6 @@ export default async function Image() {
   return renderOgImage({
     eyebrow: "Kontakt",
     title: "Lassen Sie uns Ihr Projekt besprechen.",
-    subtitle: "Direkter Kontakt zu Chris Meister – Antwort innert 24 Stunden.",
+    subtitle: "Direkter Kontakt zu Chris Meister – Antwort in der Regel innerhalb eines Werktages.",
   });
 }

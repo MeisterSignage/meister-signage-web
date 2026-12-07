@@ -4,7 +4,6 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import ScrollToTop from "@/components/ScrollToTop";
 import Footer from "@/components/Footer";
-import FloatingSocials from "@/components/ui/FloatingSocials";
 import JsonLd from "@/components/JsonLd";
 import MotionProvider from "@/components/MotionProvider";
 import { organizationSchema } from "@/lib/schema/organization";
@@ -118,7 +117,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ScrollToTop />
           <main className="mt-[69px]">{children}</main>
           <Footer />
-          <FloatingSocials />
           <CookieConsent />
           <ConversionTracking />
         </MotionProvider>

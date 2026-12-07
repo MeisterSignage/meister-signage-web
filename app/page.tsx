@@ -5,14 +5,12 @@ import HomeHeroSection from "@/components/sections/HomeHeroSection";
 import LinkedInPostSection from "@/components/sections/LinkedInPostSection";
 import EditorialNewsSection from "@/components/sections/EditorialNewsSection";
 import { getLatestPosts } from "@/lib/news";
-import PremiumBenefitGrid from "@/components/sections/PremiumBenefitGrid";
 import IndustriesSection from "@/components/sections/IndustriesSection";
 import TrustProcessSection from "@/components/sections/TrustProcessSection";
 import ModernFAQSection from "@/components/sections/ModernFAQSection";
 import CTASection from "@/components/sections/CTASection";
 import ContactSection from "@/components/sections/ContactSection";
 import InternalLinksSection from "@/components/sections/InternalLinksSection";
-import ParallaxShowcaseSection from "@/components/sections/ParallaxShowcaseSection";
 import SoftwareTeaserSection from "@/components/sections/SoftwareTeaserSection";
 import JsonLd from "@/components/JsonLd";
 import { faqSchema } from "@/lib/schema/faq";
@@ -84,21 +82,7 @@ export default function Home() {
       <IndustriesSection />
 
 
-      {/* 3 — Premium benefit grid */}
-      <PremiumBenefitGrid />
-
-      {/* 3.5 — Atmospheric brand parallax */}
-      <ParallaxShowcaseSection
-        eyebrow="Premium Digital Signage"
-        title="Digitale Kommunikation mit Tiefenwirkung."
-        text="Subtile Bewegung, starke Bilder und klare Inhalte schaffen ein digitales Erlebnis, das Räume hochwertig ergänzt."
-        image="/images/products/meister-signage-parallax-bg.webp"
-        imageAlt="Meister Signage – Premium Digital Signage Stimmungsbild"
-        ctaLabel="Lösungen ansehen"
-        ctaHref="/loesungen"
-      />
-
-      {/* 3.6 — Software teaser */}
+      {/* Software and operation */}
       <SoftwareTeaserSection />
 
       {/* Branchen stehen direkt nach dem Display-Sortiment. */}
@@ -107,19 +91,6 @@ export default function Home() {
       {/* 6 — Trust & process */}
       <TrustProcessSection />
 
-      <CTASection
-        eyebrow="Displays kaufen"
-        title="Einmal investieren. Langfristig profitieren."
-        subtitle="Mit einem eigenen Digital-Signage-Display vermeiden Sie dauerhafte Hardware-Mietkosten und behalten die volle Kontrolle über Ihre digitale Kommunikation. Software und laufende Betreuung können individuell ergänzt werden."
-        primaryCta={{ label: "Displayangebot anfordern", href: "/kontakt" }}
-      />
-      <LinkedInPostSection />
-      <CTASection
-        eyebrow="Für zeitlich begrenzte Einsätze"
-        title="Displays für Events und Projekte mieten"
-        subtitle="Für Veranstaltungen und temporäre Einsätze bieten wir auch Mietdisplays. Geräte, Leistungen und vereinbarte Laufzeiten finden Sie in der Mietübersicht."
-        primaryCta={{ label: "Mietmöglichkeiten ansehen", href: "/digital-signage-mieten" }}
-      />
       {/* 7 — FAQ */}
       <JsonLd schema={faqSchema(HOME_FAQS) as Record<string, unknown>} />
       <ModernFAQSection
@@ -131,6 +102,7 @@ export default function Home() {
 
       {/* 7 — Editorial news */}
       <EditorialNewsSection posts={latestPosts} />
+      <LinkedInPostSection />
 
       {/* 8 — Internal links */}
       <InternalLinksSection
@@ -155,8 +127,8 @@ export default function Home() {
       <CTASection
         eyebrow="Projekt besprechen"
         title="Bereit für den ersten Schritt? Wir machen es einfach."
-        subtitle="Beschreiben Sie kurz Ihren Betrieb und Ihr Ziel – wir antworten persönlich innert 24h mit einer konkreten Einschätzung."
-        primaryCta={{ label: "Displayangebot anfordern", href: "/kontakt" }}
+        subtitle="Beschreiben Sie kurz Ihren Betrieb und Ihr Ziel – wir antworten persönlich in der Regel innerhalb eines Werktages mit einer konkreten Einschätzung."
+        primaryCta={{ label: "Displayangebot anfordern", href: "/kontakt/#kontaktformular" }}
         secondaryCta={{ label: "Kosten & Preise ansehen", href: "/was-kostet-digital-signage-schweiz" }}
       />
 

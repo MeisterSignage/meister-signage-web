@@ -133,10 +133,6 @@ export default function HomeHeroSection({
               )}
             </div>
 
-            <nav aria-label="Direkt zum passenden Angebot" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-white">
-              <Link href="/digital-signage-mieten/" data-cta="home_hero_rental" className="underline underline-offset-4 hover:text-magenta">Displays mieten →</Link>
-              <Link href="/digital-signage-kaufen/" data-cta="home_hero_purchase" className="underline underline-offset-4 hover:text-magenta">Displays kaufen →</Link>
-            </nav>
           </div>
 
           {/* ── Layer 4: Display Visual ── */}
@@ -181,7 +177,7 @@ function HeroVisual() {
           <Image src="/images/icons/hero-rocket.webp" alt="Schnelle Einrichtung" width={96} height={96} className="h-8 w-8 rounded-lg object-cover" />
           <div>
             <p className="text-[11.5px] font-bold leading-none text-navy">Für Ihren Einsatz eingerichtet</p>
-            <p className="mt-0.5 text-[9.5px] leading-snug text-navy/45">Persönlich vorbereitet und erklärt.</p>
+            <p className="mt-0.5 text-xs leading-snug text-navy/75">Persönlich vorbereitet und erklärt.</p>
           </div>
         </div>
       </div>
@@ -190,7 +186,7 @@ function HeroVisual() {
           <Image src="/images/icons/hero-cloud.webp" alt="Cloud-Steuerung" width={96} height={96} className="h-8 w-8 rounded-lg object-cover" />
           <div>
             <p className="text-[11.5px] font-bold leading-none text-navy">Cloud-basiert</p>
-            <p className="mt-0.5 text-[9.5px] leading-snug text-navy/45">Content &amp; Inhalte verwalten.</p>
+            <p className="mt-0.5 text-xs leading-snug text-navy/75">Content &amp; Inhalte verwalten.</p>
           </div>
         </div>
       </div>
@@ -199,7 +195,7 @@ function HeroVisual() {
           <Image src="/images/icons/hero-headset.webp" alt="Persönlicher Support" width={96} height={96} className="h-8 w-8 rounded-lg object-cover" />
           <div>
             <p className="text-[11.5px] font-bold leading-none text-navy">Alles aus einer Hand</p>
-            <p className="mt-0.5 text-[9.5px] leading-snug text-navy/45">Hardware, Player, Software, Content.</p>
+            <p className="mt-0.5 text-xs leading-snug text-navy/75">Hardware, Player, Software, Content.</p>
           </div>
         </div>
       </div>
