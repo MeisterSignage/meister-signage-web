@@ -10,6 +10,7 @@ import ContactSection from "@/components/sections/ContactSection";
 import InternalLinksSection from "@/components/sections/InternalLinksSection";
 import type { WissenPage } from "@/lib/wissen-types";
 import ComparisonSection from "@/components/sections/ComparisonSection";
+import DigitalSignagePracticeSection from "@/components/sections/DigitalSignagePracticeSection";
 import ArticleAuthor from "@/components/ArticleAuthor";
 
 /** Format an ISO date as German month + year, e.g. "Mai 2026" */
@@ -259,6 +260,8 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
           </div>
         </section>
       )}
+
+      {page.slug === "was-ist-digital-signage" && <DigitalSignagePracticeSection />}
 
       {page.comparison && <ComparisonSection comparison={page.comparison} />}
 

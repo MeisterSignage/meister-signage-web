@@ -17,8 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const fixed: Entry[] = [
     /* Core */
-    { date: "2026-10-07", url: "/",                                   priority: 1.0, cf: "weekly" },
-    { url: "/digital-signage-schweiz",            priority: 1.0, cf: "weekly" },
+    { date: "2026-12-07", url: "/",                                   priority: 1.0, cf: "weekly" },
+    { date: "2026-12-07", url: "/digital-signage-schweiz",            priority: 1.0, cf: "weekly" },
 
     /* Money pages */
     { date: "2026-10-07", url: "/digital-signage-kaufen",             priority: 0.9, cf: "monthly" },

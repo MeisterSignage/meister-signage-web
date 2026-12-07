@@ -1,0 +1,16 @@
+SEO-Überarbeitung vom 7. Dezember 2026
+
+Ausgangslage: Search Console Schweiz, Web, alle Geräte, 22.–28.11. gegenüber 29.11.–05.12.2026. digital signage 14,67 → 18,73 (93 → 66 Impressionen); digital signage schweiz 15,19 → 17,67 (26 → 21). Kleine Fallzahlen; keine belegte Ursache und kein Wirkungsversprechen.
+
+Umsetzung:
+1. Startseite als zentrale kommerzielle Angebotsseite: H1, Titel, Beschreibung und Hero-CTAs auf Displays, Software und persönliche Betreuung ausgerichtet. Kostenumfang und reales Gemeindeprojekt vor Sortiment und Branchen ergänzt. Pauschale Minutenzusage im Hero durch persönliche Einrichtung ersetzt.
+2. /digital-signage-schweiz/ bleibt erreichbar und selbstkanonisch, erhält eigenständigen Zweck: Projektplanung und Installation. Standort-/Netzwerk-/Montage-Checkliste, klare Abgrenzung von Einrichtung und Vor-Ort-Leistungen, passende FAQs und Rückverlinkung zum Angebot. Keine Weiterleitung und kein noindex.
+3. Grundlagenratgeber: eigener Praxisabschnitt mit freigegebenem Originalfoto, erklärendem Ablauf und Kontextlinks. Ablauf ausdrücklich illustrativ; keine erfundene CMS-Aufnahme oder Projektfunktion. November-Newsbeitrag auf Aufgabenklärung abgegrenzt, Ratgeber-Link präzisiert.
+
+Änderungsdaten der betroffenen Inhalte und Sitemap aktualisiert. Produktpreise und Vertragsbedingungen aus bestehendem Inhalt übernommen.
+
+Prüfung: ESLint für bearbeitete TSX-Dateien, Produktionsbuild, git diff --check; vier betroffene HTML-Seiten mit jeweils einer H1, gültigem JSON-LD, vorhandenen internen Linkzielen und unveränderten selbstreferenzierenden Canonicals geprüft. Lokale Browserprüfung von Hero, Kosten/Praxis, Planungshilfe und Ratgeber. Keine Formulare abgesendet.
+
+Messplan nach Veröffentlichung: gleich gefilterte 7-Tage-Berichte je Query × Seite × Gerät; zusätzlich nicht überlappende 28-Tage-Fenster, Änderungstag separat. Position und Impressionen gemeinsam, Klicks/Anfragen getrennt auswerten. Kein Schluss auf Erfolg bei einzelnen Impressionen.
+
+Zusätzliche UX-Prüfung und Instagram-Reel sind separate Arbeitspakete. Empfehlungen daraus sind nicht pauschal in diesem Änderungssatz enthalten.

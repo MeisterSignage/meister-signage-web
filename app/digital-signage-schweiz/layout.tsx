@@ -4,18 +4,16 @@ const SITE_URL = "https://www.meister-signage.ch";
 const PAGE_URL = `${SITE_URL}/digital-signage-schweiz`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Digital Signage Schweiz – kaufen oder mieten | Meister Signage" },
-  description:
-    "Digital Signage Schweiz: ab CHF 119 pro Display und Monat bei 12 Monaten Laufzeit mieten, inkl. Einrichtung, Lizenz und Wandhalterung. Kauf ab CHF 1.399.",
+  title: { absolute: "Digital Signage planen & installieren | Meister Signage" },
+  description: "Digital-Signage-Projekte in der Schweiz vorbereiten: Standort, Netzwerk, Montage, Schulung und Support klären. Checkliste für eine passende Offerte.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "de_CH",
     url: PAGE_URL,
     siteName: "Meister Signage",
-    title: "Digital Signage Schweiz – kaufen oder mieten | Meister Signage",
-    description:
-      "Displays ab CHF 119 pro Display und Monat bei 12 Monaten Laufzeit mieten: Einrichtung, Lizenz und Wandhalterung inklusive. Gerätekauf ab CHF 1.399, Zusatzleistungen separat.",
+    title: "Digital Signage planen & installieren | Meister Signage",
+    description: "Digital-Signage-Projekte in der Schweiz vorbereiten: Standort, Netzwerk, Montage, Schulung und Support klären. Checkliste für eine passende Offerte.",
     images: [
       {
         url: `${SITE_URL}/og/meister-signage-og.png`,
@@ -27,9 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Signage Schweiz – kaufen oder mieten | Meister Signage",
-    description:
-      "Displays ab CHF 119 pro Display und Monat bei 12 Monaten Laufzeit mieten. Einrichtung, Lizenz und Wandhalterung inklusive. Gerätekauf ab CHF 1.399.",
+    title: "Digital Signage planen & installieren | Meister Signage",
+    description: "Digital-Signage-Projekte in der Schweiz vorbereiten: Standort, Netzwerk, Montage, Schulung und Support klären. Checkliste für eine passende Offerte.",
   },
 };
 

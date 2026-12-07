@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import HomeProjectOverview from "@/components/sections/HomeProjectOverview";
 import DisplayPurchaseSection from "@/components/sections/DisplayPurchaseSection";
 import HomeHeroSection from "@/components/sections/HomeHeroSection";
 import LinkedInPostSection from "@/components/sections/LinkedInPostSection";
@@ -20,21 +21,21 @@ const SITE_URL = "https://www.meister-signage.ch";
 const PAGE_URL = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "Digital Signage Schweiz kaufen | Meister Signage" },
-  description: "Digital Signage in der Schweiz: Displays kaufen, Inhalte per Cloud steuern und Installation planen. Persönliche Beratung von Meister Signage in Baar.",
+  title: { absolute: "Digital Signage Schweiz: Displays & Software | Meister Signage" },
+  description: "Digital Signage für Schweizer Betriebe: Displays, Software und Einrichtung aus einer Hand. Kaufen oder mieten mit persönlicher Betreuung aus Baar.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
     locale: "de_CH",
     url: PAGE_URL,
     siteName: "Meister Signage",
-    title: "Digital Signage Schweiz kaufen | Meister Signage",
-    description: "Digital Signage in der Schweiz: Displays kaufen, Inhalte per Cloud steuern und Installation planen. Persönliche Beratung von Meister Signage in Baar.",
+    title: "Digital Signage Schweiz: Displays & Software | Meister Signage",
+    description: "Digital Signage für Schweizer Betriebe: Displays, Software und Einrichtung aus einer Hand. Kaufen oder mieten mit persönlicher Betreuung aus Baar.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Signage Schweiz kaufen | Meister Signage",
-    description: "Digital Signage in der Schweiz: Displays kaufen, Inhalte per Cloud steuern und Installation planen. Persönliche Beratung von Meister Signage in Baar.",
+    title: "Digital Signage Schweiz: Displays & Software | Meister Signage",
+    description: "Digital Signage für Schweizer Betriebe: Displays, Software und Einrichtung aus einer Hand. Kaufen oder mieten mit persönlicher Betreuung aus Baar.",
   },
 };
 
@@ -78,6 +79,7 @@ export default function Home() {
       {/* Inhalte gepflegt im CMS: Globale Daten → Homepage-Hero
           (content/site/homepage.json). Hier keine Props mehr nötig. */}
       <HomeHeroSection />
+      <HomeProjectOverview />
       <DisplayPurchaseSection />
       <IndustriesSection />
 
@@ -134,7 +136,7 @@ export default function Home() {
       <InternalLinksSection
         eyebrow="Weitere Seiten"
         links={[
-          { label: "Digital Signage Schweiz",  href: "/digital-signage-schweiz" },
+          { label: "Projektplanung & Installation in der Schweiz",  href: "/digital-signage-schweiz" },
           { label: "Was ist Digital Signage?", href: "/wissen/was-ist-digital-signage/" },
           { label: "Digitale Infostele mit Touchscreen", href: "/loesungen/digitale-infostele/" },
           { label: "Digitale Kundenstopper mit Akku", href: "/loesungen/digitale-kundenstopper/" },

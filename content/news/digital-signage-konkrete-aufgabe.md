@@ -1,5 +1,7 @@
 ---
-title: "Digital Signage: Was steckt eigentlich dahinter?"
+title: "Digital Signage planen: zuerst die konkrete Aufgabe klären"
+seoTitle: "Digital Signage planen: Aufgabe klären | Meister Signage"
+dateModified: "2026-12-07"
 description: "Ein Bildschirm löst noch kein Informationsproblem."
 date: "2026-11-19T15:00:00.000Z"
 category: "Grundlagen"
@@ -22,7 +24,7 @@ Danach lassen sich Standort, Gerät und Gestaltung gezielter auswählen. So begi
 
 Welche Information verursacht bei Ihnen heute die meisten Rückfragen?
 
-Zum Nachlesen: [Mehr erfahren](/wissen/was-ist-digital-signage/)
+Zum Nachlesen: [Was ist Digital Signage? Definition, Technik und Praxisablauf](/wissen/was-ist-digital-signage/)
 
 ## Einblicke zum Thema
 

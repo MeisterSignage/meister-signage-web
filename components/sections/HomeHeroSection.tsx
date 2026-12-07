@@ -180,8 +180,8 @@ function HeroVisual() {
         <div className={cardClass} style={cardShadow}>
           <Image src="/images/icons/hero-rocket.webp" alt="Schnelle Einrichtung" width={96} height={96} className="h-8 w-8 rounded-lg object-cover" />
           <div>
-            <p className="text-[11.5px] font-bold leading-none text-navy">Bereit in wenigen Minuten</p>
-            <p className="mt-0.5 text-[9.5px] leading-snug text-navy/45">Keine komplizierte Einrichtung.</p>
+            <p className="text-[11.5px] font-bold leading-none text-navy">Für Ihren Einsatz eingerichtet</p>
+            <p className="mt-0.5 text-[9.5px] leading-snug text-navy/45">Persönlich vorbereitet und erklärt.</p>
           </div>
         </div>
       </div>
