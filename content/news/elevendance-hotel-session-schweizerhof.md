@@ -1,5 +1,6 @@
 ---
 title: "elevendance im Schweizerhof Luzern: drei Screens, eine wandelbare Wall"
+seoTitle: "Display-Wall im Hotel Schweizerhof Luzern"
 description: "Meister Signage als Partner der elevendance Hotel Session: drei Displays mit gemeinsamem Wall-Effekt und einzelnen Sequenzen."
 date: "2026-10-10"
 dateModified: "2026-10-10"

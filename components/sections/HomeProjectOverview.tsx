@@ -1,28 +1,69 @@
-import Image from "next/image";
 import Link from "next/link";
+import { PURCHASE_PRODUCTS, formatCHF } from "@/lib/purchase-products";
+import { EINRICHTUNG, LIZENZ_PRO_JAHR, berechne } from "@/lib/kostenrechner";
+import { RENTAL_PACKAGES } from "@/lib/rental-pricing";
 
+/** HomeProjectOverview — Einstieg und Kosten: Kauf und Miete auf einen Blick. */
 export default function HomeProjectOverview() {
+  const kauf = PURCHASE_PRODUCTS[0];
+  const miete = RENTAL_PACKAGES[0];
+  const erstesJahr = berechne(kauf.model, 1, 12).kaufTotal;
+
   return (
-    <section className="bg-white" aria-labelledby="project-overview-heading">
-      <div className="section-inner grid gap-10 lg:grid-cols-2 lg:items-center">
+    <section className="bg-offwhite" aria-labelledby="project-overview-heading">
+      <div className="section-inner grid gap-10 lg:grid-cols-[1fr_1.25fr] lg:items-center lg:gap-16">
         <div>
           <span className="eyebrow">Ihr Einstieg</span>
-          <h2 id="project-overview-heading" className="mt-3 text-3xl font-light leading-tight tracking-tight text-navy sm:text-4xl">Eine Lösung, die Ihr Team im Alltag bedienen kann.</h2>
-          <p className="mt-5 leading-relaxed text-cgray">Ob Tagesmenü, Besucherinformation oder Schaufensterwerbung: Wir klären zuerst Ihre Aufgabe. Darauf stimmen wir Display, Player und Software ab und bereiten die Einrichtung vor. Lieferung, Montage vor Ort und individuelle Inhalte vereinbaren wir passend zum Projekt.</p>
-          <p className="mt-4 leading-relaxed text-cgray"><strong className="text-navy">Kosten transparent planen:</strong> Ein Spark 3 startet beim Kauf bei CHF 1’399, dazu kommen CHF 149 Standardeinrichtung und eine Softwarelizenz ab CHF 180 pro Jahr. Das sind ab CHF 1’728 im ersten Jahr, vor Zubehör, Lieferung, Montage und individuellen Inhalten. Es wird keine MWST verrechnet.</p>
-          <p className="mt-4 leading-relaxed text-cgray">Alternativ beginnt die Spark-Miete bei CHF 119 pro Display und Monat bei zwölf Monaten Laufzeit, inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support.</p>
-          <div className="mt-6 flex flex-wrap gap-4">
-            <Link href="/kontakt/#kontaktformular" className="btn-primary">Projekt besprechen</Link>
-            <Link href="/was-kostet-digital-signage-schweiz/" className="inline-flex items-center font-semibold text-navy underline underline-offset-4">Kosten & Leistungsumfang vergleichen</Link>
-          </div>
-          <p className="mt-4 text-sm leading-relaxed text-cgray">Für die erste Einschätzung genügen Einsatzort, gewünschter Inhalt und ungefährer Starttermin. Sie müssen noch kein Display ausgewählt haben.</p>
-          <Link href="/digital-signage-schweiz/" className="mt-4 inline-block text-sm font-semibold text-magenta underline underline-offset-4">Checkliste für Planung und Installation</Link>
+          <h2 id="project-overview-heading" className="heading-max-2 text-navy">Eine Lösung, die Ihr Team im Alltag bedienen kann.</h2>
+          <p className="mt-4 leading-relaxed text-cgray">
+            Ob Tagesmenü, Besucherinformation oder Schaufensterwerbung: Wir klären zuerst Ihre Aufgabe. Darauf stimmen wir Display, Player und Software ab und bereiten die Einrichtung vor.
+          </p>
+          <p className="mt-4 leading-relaxed text-cgray">
+            Für eine erste Einschätzung genügen Einsatzort, gewünschter Inhalt und ungefährer Starttermin.
+          </p>
+          <Link prefetch={false} href="/digital-signage-schweiz/" className="mt-5 inline-block font-bold text-navy underline underline-offset-4 hover:text-magenta">
+            Checkliste für Planung und Installation
+          </Link>
         </div>
-        <figure className="overflow-hidden rounded-2xl border border-navy/10 bg-offwhite">
-          <Image src="/images/projekte/gemeinde/etagenuebersicht.jpg" alt="Reales Gemeindeprojekt: Display mit Übersicht der Abteilungen und Stockwerke" width={1152} height={1536} sizes="(max-width: 1024px) 100vw, 50vw" className="h-auto max-h-[480px] w-full object-contain" />
-          <figcaption className="p-6 text-sm leading-relaxed text-cgray"><strong className="block text-base text-navy">Im Einsatz: Besucherinformation einer Gemeinde</strong>Nach einem Alltagstest entschied sich die Gemeinde für ein Spark 5 mit 50 Zoll. Mitarbeitende können die Etagenübersicht selbst aktualisieren. <Link href="/news/gemeindehaus-besucherinformation/" className="mt-3 block font-semibold text-magenta underline underline-offset-4">Projekt und Kundenfeedback ansehen</Link></figcaption>
-        </figure>
+
+        <div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="rounded-[18px] border border-navy/10 bg-white p-6 md:p-7">
+              <h3 className="text-navy">Kaufen</h3>
+              <p className="mt-3 text-[2rem] font-light leading-none tracking-tight text-navy">ab {formatCHF(erstesJahr)}</p>
+              <p className="mt-2 text-sm text-cgray">im ersten Jahr, {kauf.model} mit {kauf.size}</p>
+              <dl className="mt-5 flex flex-col gap-2 border-t border-navy/10 pt-4 text-sm">
+                <Zeile label="Gerät" wert={formatCHF(kauf.price)} />
+                <Zeile label="Standardeinrichtung" wert={formatCHF(EINRICHTUNG)} />
+                <Zeile label="Software pro Jahr" wert={`ab ${formatCHF(LIZENZ_PRO_JAHR)}`} />
+              </dl>
+            </div>
+            <div className="rounded-[18px] border border-navy/10 bg-white p-6 md:p-7">
+              <h3 className="text-navy">Mieten</h3>
+              <p className="mt-3 text-[2rem] font-light leading-none tracking-tight text-navy">ab {formatCHF(miete.monthlyPrices[12])}</p>
+              <p className="mt-2 text-sm text-cgray">pro Display und Monat bei 12 Monaten</p>
+              <dl className="mt-5 flex flex-col gap-2 border-t border-navy/10 pt-4 text-sm">
+                <Zeile label="Standardeinrichtung" wert="enthalten" />
+                <Zeile label="Software" wert="enthalten" />
+                <Zeile label="Wandhalterung" wert="enthalten" />
+              </dl>
+            </div>
+          </div>
+          <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <Link prefetch={false} href="/was-kostet-digital-signage-schweiz/#kostenrechner" data-cta="home_cost_calculator" className="btn-secondary shrink-0">Kosten berechnen</Link>
+            <p className="text-sm leading-relaxed text-cgray">Lieferung, Montage vor Ort, Zubehör und individuelle Inhalte offerieren wir separat. Es wird keine MWST verrechnet.</p>
+          </div>
+        </div>
       </div>
     </section>
+  );
+}
+
+function Zeile({ label, wert }: { label: string; wert: string }) {
+  return (
+    <div className="flex justify-between gap-4">
+      <dt className="text-cgray">{label}</dt>
+      <dd className="text-right font-bold text-navy">{wert}</dd>
+    </div>
   );
 }

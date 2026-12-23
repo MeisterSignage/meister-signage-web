@@ -1,6 +1,7 @@
 ---
 title: "Mit diesen Angaben wird Ihre Display-Anfrage konkreter"
 description: "Für eine gute Display-Anfrage brauchen Sie noch keine Geräteliste."
+seoDescription: "Einsatzort, Zeitraum, Anzahl und ein Beispielinhalt: Mit diesen Angaben wird Ihre Display-Anfrage konkreter und die erste Einschätzung genauer."
 date: "2026-11-05T15:00:00.000Z"
 category: "Projektbriefing"
 image: "/images/blog/display-anfrage-vorbereiten/1.webp"

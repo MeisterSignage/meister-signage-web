@@ -225,6 +225,7 @@ function CellContent({ cell, isMeister }: { cell: Cell; isMeister: boolean }) {
           className={`inline-flex h-6 w-6 items-center justify-center rounded-full ${
             isMeister ? "bg-magenta text-white" : "bg-emerald-100 text-emerald-700"
           }`}
+          role="img"
           aria-label="Ja"
         >
           <Check className="h-3.5 w-3.5" strokeWidth={3} />
@@ -238,6 +239,7 @@ function CellContent({ cell, isMeister }: { cell: Cell; isMeister: boolean }) {
       <div className="flex flex-col items-start gap-1">
         <span
           className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-navy/8 text-navy/50"
+          role="img"
           aria-label="Nein oder nicht öffentlich angegeben"
         >
           <Minus className="h-3.5 w-3.5" strokeWidth={3} />
@@ -447,7 +449,7 @@ export default function AnbieterVergleichPage() {
                           {p.name}
                         </a>
                       )}
-                      <span className="mt-1 block text-[11px] font-normal normal-case tracking-normal text-white/50">
+                      <span className="mt-1 block text-[11px] font-normal normal-case tracking-normal text-white/90">
                         {p.location}
                       </span>
                     </th>

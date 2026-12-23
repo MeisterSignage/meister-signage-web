@@ -10,6 +10,8 @@ export type NewsPost = {
   title: string;
   seoTitle?: string;
   description: string;
+  /** Meta-Description für Suchmaschinen; fällt auf description zurück */
+  seoDescription?: string;
   date: string;
   dateModified?: string;
   category: string;
@@ -41,6 +43,7 @@ function readAllPosts(): NewsPost[] {
       title:       (data.title       as string)  ?? "Kein Titel",
       seoTitle:    (data.seoTitle    as string | undefined),
       description: (data.description as string)  ?? "",
+      seoDescription: data.seoDescription as string | undefined,
       dateModified: data.dateModified as string | undefined,
       date:        (data.date        as string)  ?? "",
       category:    (data.category    as string)  ?? "",
@@ -89,18 +92,26 @@ export function getPostBySlug(slug: string): NewsPostWithContent | null {
         title:       (data.title       as string)  ?? "",
         seoTitle:    (data.seoTitle    as string | undefined),
         description: (data.description as string)  ?? "",
+        seoDescription: data.seoDescription as string | undefined,
         dateModified: data.dateModified as string | undefined,
         date:        (data.date        as string)  ?? "",
         category:    (data.category    as string)  ?? "",
         image:       (data.image       as string | undefined),
         status:      "published",
         dateISO:     data.date ? new Date(data.date as string).toISOString() : "",
-        content:     marked(content) as string,
+        content:     withResponsivePhotos(marked(content) as string),
       };
     }
   }
 
   return null;
+}
+
+/** Projektfotos (JPG) im Artikeltext: kleinere WebP-Varianten per srcset ausliefern */
+function withResponsivePhotos(html: string): string {
+  return html.replace(/<img src="(\/images\/projekte\/[^"]+)\.jpg"/g, (_, base) =>
+    `<img src="${base}.webp" srcset="${base}-400w.webp 400w, ${base}-800w.webp 800w, ${base}-1080w.webp 1080w" sizes="(max-width: 720px) 100vw, 672px"`
+  );
 }
 
 /** Human-readable date in German (e.g. "8. Mai 2025") */

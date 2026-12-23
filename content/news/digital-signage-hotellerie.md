@@ -4,7 +4,7 @@ seoTitle: "Digital Signage Boutique-Hotel: Klein starten"
 description: "Wie Schweizer Boutique-Hotels mit einem einzigen 43-Zoll-Display Check-in vereinfachen, mehrsprachig kommunizieren und die Atmosphäre stärken."
 date: "2026-07-21T06:00:00+02:00"
 category: "Hotellerie"
-image: "/images/products/Hotelempfang-Meister-Signage.webp"
+image: "/images/projekte/chedi/regionale-angebote.jpg"
 slug: "digital-signage-hotellerie"
 status: published
 carousel:

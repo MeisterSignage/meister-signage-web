@@ -1,6 +1,7 @@
 ---
 title: "Ein Produkt erklären, ohne die ganze Wand zu füllen"
 description: "Ihr Produkt steht im Showroom. Seine Vorteile sind nicht alle sichtbar."
+seoDescription: "Eine digitale Stele im Showroom ergänzt ausgestellte Produkte um Anwendungen, Varianten und Hinweise. So wählen Sie die passenden Inhalte aus."
 date: "2026-10-29T15:00:00.000Z"
 category: "Digitale Stele"
 image: "/images/blog/digitale-stele-showroom/1.webp"

@@ -164,7 +164,7 @@ const NOISE =
 function FAQAccordion() {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <div className="divide-y" style={{ borderColor: "rgba(26,39,68,0.09)" }}>
+    <div className="divide-y divide-navy/10">
       {faqs.map((faq, i) => {
         const isOpen = open === i;
         return (
@@ -1143,7 +1143,7 @@ export default function DigitalSignageMietenContent() {
           >
             <p
               className="mb-10 text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(156,163,175,0.6)" }}
+              style={{ color: "rgba(209,213,219,0.85)" }}
             >
               So läuft eine Miete ab
             </p>
@@ -1309,7 +1309,7 @@ export default function DigitalSignageMietenContent() {
             </div>
             <p
               className="mt-2 text-[12px] tracking-wide"
-              style={{ color: "rgba(156,163,175,0.5)" }}
+              style={{ color: "rgba(209,213,219,0.85)" }}
             >
               Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>

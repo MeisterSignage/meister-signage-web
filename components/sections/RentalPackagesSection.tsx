@@ -87,9 +87,9 @@ export default function RentalPackagesSection({
             {MINI_BENEFITS.map(({ icon: Icon, label }) => (
               <div key={label} className="flex flex-col items-center gap-2.5 text-center">
                 <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-navy/8 bg-offwhite">
-                  <Icon className="h-4 w-4 text-navy/50" strokeWidth={1.5} />
+                  <Icon className="h-4 w-4 text-navy/75" strokeWidth={1.5} />
                 </div>
-                <span className="text-[12px] font-medium leading-snug text-navy/55">{label}</span>
+                <span className="text-[12px] font-medium leading-snug text-navy/75">{label}</span>
               </div>
             ))}
           </div>
@@ -127,7 +127,7 @@ function PricingCard({
     >
       {/* ── 1. Header: model name + optional badge ── */}
       <div className="flex items-center justify-between px-5 pt-5 pb-3">
-        <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-navy/40">
+        <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-navy/75">
           {pkg.name}
         </span>
         {pkg.badge ? (
@@ -141,20 +141,20 @@ function PricingCard({
 
       {/* ── 2. Display size ── */}
       <div className="px-5 pb-1">
-        <p className="text-[13px] text-navy/50">{pkg.size}</p>
+        <p className="text-[13px] text-navy/75">{pkg.size}</p>
       </div>
 
       {/* ── 3. Price ── */}
       <div className="px-5 pb-4">
         <div className="flex items-baseline gap-1">
-          <span className="text-[13px] font-semibold text-navy/40">CHF</span>
+          <span className="text-[13px] font-semibold text-navy/75">CHF</span>
           <span
             className="font-bold leading-none tracking-tight text-navy"
             style={{ fontSize: "clamp(2rem, 3vw, 2.5rem)" }}
           >
             {pkg.price}
           </span>
-          <span className="text-[13px] text-navy/40">/ Mt.</span>
+          <span className="text-[13px] text-navy/75">/ Mt.</span>
         </div>
       </div>
 

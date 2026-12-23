@@ -49,7 +49,7 @@ export default function ProblemSolutionSection({
 
         {/* Solutions */}
         <div className="flex flex-col gap-3">
-          <p className="mb-1 text-xs font-semibold uppercase tracking-widest text-gold">
+          <p className="mb-1 text-xs font-semibold uppercase tracking-widest text-navy/75">
             {solutionsLabel}
           </p>
           {solutions.map((item) => (

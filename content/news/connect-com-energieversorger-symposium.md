@@ -1,5 +1,6 @@
 ---
 title: "Digitale Begrüssung beim Energieversorger-Symposium der Connect Com AG"
+seoTitle: "Symposium der Connect Com AG: digitale Begrüssung"
 description: "Displays für Begrüssung und Programm beim Energieversorger ICT Symposium der Connect Com AG im Juni 2025."
 date: "2026-10-10"
 dateModified: "2026-10-10"

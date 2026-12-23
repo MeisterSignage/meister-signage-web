@@ -72,7 +72,7 @@ function NavColumn({
       >
         {heading}
       </p>
-      <nav className="flex flex-col gap-3">
+      <nav aria-label={heading} className="flex flex-col gap-3">
         {links.map(({ label, href }) => (
           <Link prefetch={false}
             key={href}
@@ -103,7 +103,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="relative w-full overflow-hidden"
+      className="on-dark relative w-full overflow-hidden"
       style={{ backgroundColor: "#111111" }}
     >
       {/* Noise texture */}

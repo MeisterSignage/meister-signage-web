@@ -4,6 +4,8 @@ import ProofSection from "@/components/sections/ProofSection";
 import ProblemSolutionSection from "@/components/sections/ProblemSolutionSection";
 import BenefitsSection from "@/components/sections/BenefitsSection";
 import ProcessSection from "@/components/sections/ProcessSection";
+import ProjekteSection from "@/components/sections/ProjekteSection";
+import { HOME_PROJEKTE, getProjekte } from "@/lib/projekte";
 import CTASection from "@/components/sections/CTASection";
 import ContactSection from "@/components/sections/ContactSection";
 import { MessageSquare, UserCheck, Lightbulb, MapPin, Shield, BadgeCheck } from "lucide-react";
@@ -107,6 +109,8 @@ export default function UeberUnsPage() {
         subtitle={data.prozess.subtitle}
         steps={data.prozess.steps}
       />
+
+      <ProjekteSection projekte={getProjekte(HOME_PROJEKTE)} />
 
       <CTASection
         eyebrow={data.finalCta.eyebrow}

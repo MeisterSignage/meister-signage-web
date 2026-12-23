@@ -24,7 +24,7 @@ export default function ProofSection({ eyebrow, title, subtitle, proofItems }: P
             {item.metric && (
               <>
                 <div className="mb-3 h-px w-6 bg-gold" />
-                <p className="mb-3 text-[22px] font-light tracking-tight text-gold md:text-[26px]">
+                <p className="mb-3 text-[22px] font-light tracking-tight text-navy md:text-[26px]">
                   {item.metric}
                 </p>
               </>

@@ -66,7 +66,7 @@ export default function NewsPage() {
             Praxiserfahrungen aus unseren Schweizer Kundenprojekten, neue Hardware-Tests,
             Software-Updates und Trends, die sich tatsächlich im Alltag bewähren.
           </p>
-          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-cgray/90">
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-cgray">
             Hier finden Sie Produktinformationen, Planungshilfen und Einblicke aus unseren Projekten. Preise und technische Angaben aktualisieren wir bei relevanten Änderungen. Reale Projekte und illustrative Planungsszenarien sind als solche gekennzeichnet.
           </p>
         </div>
@@ -94,7 +94,7 @@ export default function NewsPage() {
                         src={post.image}
                         alt={post.title}
                         fill
-                        className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+                        className={`${post.category === "Kundenprojekt" ? "object-cover" : "object-contain p-4"} transition-transform duration-300 group-hover:scale-[1.03]`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
                     ) : (
@@ -108,7 +108,7 @@ export default function NewsPage() {
                   <div className="flex flex-1 flex-col gap-3 p-6">
                     <div className="flex items-center gap-3">
                       {post.category && (
-                        <span className="rounded-full bg-magenta/8 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-magenta">
+                        <span className="rounded-full bg-navy/8 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-navy">
                           {post.category}
                         </span>
                       )}

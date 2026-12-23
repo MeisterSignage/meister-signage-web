@@ -47,7 +47,7 @@ export default function KontaktPage() {
           style={{ y: reduced ? 0 : bgY }}
         >
           <Image
-            src="/images/products/Hotelempfang-Meister-Signage.webp"
+            src="/images/products/Kontakseite-Meister-Signage.webp"
             alt="Digital Signage Beratung Schweiz – Kontakt zu Meister Signage in Baar"
             fill
             className="object-cover object-center"

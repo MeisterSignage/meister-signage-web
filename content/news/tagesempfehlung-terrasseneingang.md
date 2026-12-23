@@ -1,6 +1,7 @@
 ---
 title: "Die Tagesempfehlung dort zeigen, wo die Gäste vorbeigehen"
 description: "Die Terrasse ist offen. Wissen das auch die Gäste, die gerade vorbeigehen?"
+seoDescription: "Mit einem digitalen Kundenstopper zeigen Sie die Tagesempfehlung direkt am Terrasseneingang. Was auf die Anzeige gehört und was nicht."
 date: "2026-10-15T14:00:00.000Z"
 category: "Battery-Board"
 image: "/images/blog/tagesempfehlung-terrasseneingang/1.webp"

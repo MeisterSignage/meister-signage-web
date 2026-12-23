@@ -13,7 +13,7 @@ type CTASectionProps = {
 
 export default function CTASection({ eyebrow, title, subtitle, primaryCta, secondaryCta }: CTASectionProps) {
   return (
-    <section className="relative w-full overflow-hidden bg-navy">
+    <section className="on-dark relative w-full overflow-hidden bg-navy">
 
       {/* Grid backdrop — dimmed for dark bg */}
       <div
@@ -30,17 +30,16 @@ export default function CTASection({ eyebrow, title, subtitle, primaryCta, secon
       />
 
       <div className="section-inner relative">
-        <div className="mb-6 h-px w-10 bg-gold" />
         {eyebrow && <span className="eyebrow">{eyebrow}</span>}
         <h2 className="heading-max-2 mb-4 max-w-2xl text-white">{title}</h2>
-        {subtitle && <p className="mb-8 max-w-lg text-white/55">{subtitle}</p>}
+        {subtitle && <p className="mb-8 max-w-lg text-white/80">{subtitle}</p>}
         <div className="flex flex-wrap items-center gap-3">
-          <Link href={primaryCta.href} className="btn-primary gap-2.5">
+          <Link prefetch={false} href={primaryCta.href} className="btn-primary gap-2.5">
             {primaryCta.label}
             <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
           </Link>
           {secondaryCta && (
-            <Link href={secondaryCta.href} className="btn-secondary">
+            <Link prefetch={false} href={secondaryCta.href} className="btn-secondary">
               {secondaryCta.label}
             </Link>
           )}

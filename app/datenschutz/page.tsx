@@ -56,13 +56,13 @@ export default function DatenschutzPage() {
               <span className="block">Schweiz</span>
               <span className="block mt-2">
                 Telefon:{" "}
-                <a href="tel:+41764526687" className="text-magenta hover:underline">
+                <a href="tel:+41764526687" className="text-magenta underline">
                   +41 76 452 66 87
                 </a>
               </span>
               <span className="block">
                 E-Mail:{" "}
-                <a href="mailto:chris@meister-signage.ch" className="text-magenta hover:underline">
+                <a href="mailto:chris@meister-signage.ch" className="text-magenta underline">
                   chris@meister-signage.ch
                 </a>
               </span>
@@ -131,7 +131,7 @@ export default function DatenschutzPage() {
                 href="https://policies.google.com/privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 policies.google.com/privacy
               </a>
@@ -141,7 +141,7 @@ export default function DatenschutzPage() {
                 href="https://tools.google.com/dlpage/gaoptout"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 Browser-Add-on zur Deaktivierung
               </a>{" "}
@@ -169,7 +169,7 @@ export default function DatenschutzPage() {
                 href="https://privacy.microsoft.com/privacystatement"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 privacy.microsoft.com
               </a>
@@ -197,7 +197,7 @@ export default function DatenschutzPage() {
                 href="https://www.whatsapp.com/legal/privacy-policy-eea"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 whatsapp.com/legal/privacy-policy-eea
               </a>
@@ -221,7 +221,7 @@ export default function DatenschutzPage() {
                 href="https://formspree.io/legal/privacy-policy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 formspree.io/legal/privacy-policy
               </a>
@@ -247,7 +247,7 @@ export default function DatenschutzPage() {
                 href="https://policies.google.com/privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 policies.google.com/privacy
               </a>
@@ -272,7 +272,7 @@ export default function DatenschutzPage() {
               angemeldeten LinkedIn-Konto zuordnen. Mit «Einbettung schliessen» entfernen Sie den
               eingebetteten Inhalt; bereits übertragene Daten werden dadurch nicht gelöscht.
               Weitere Informationen finden Sie in der{" "}
-              <a href="https://www.linkedin.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer" className="text-magenta hover:underline">Datenschutzrichtlinie von LinkedIn</a>.
+              <a href="https://www.linkedin.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer" className="text-magenta underline">Datenschutzrichtlinie von LinkedIn</a>.
             </p>
           </section>
 
@@ -315,7 +315,7 @@ export default function DatenschutzPage() {
             </ul>
             <p className="card-body mb-3">
               Zur Ausübung Ihrer Rechte wenden Sie sich an:{" "}
-              <a href="mailto:chris@meister-signage.ch" className="text-magenta hover:underline">
+              <a href="mailto:chris@meister-signage.ch" className="text-magenta underline">
                 chris@meister-signage.ch
               </a>
             </p>
@@ -326,7 +326,7 @@ export default function DatenschutzPage() {
                 href="https://www.edoeb.admin.ch"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 edoeb.admin.ch
               </a>
@@ -350,7 +350,7 @@ export default function DatenschutzPage() {
         <div className="mt-8 border-t border-navy/10 pt-6">
           <p className="text-sm text-cgray">
             Weitere rechtliche Informationen:{" "}
-            <Link href="/impressum/" className="text-magenta hover:underline">
+            <Link href="/impressum/" className="text-magenta underline">
               Impressum
             </Link>
           </p>

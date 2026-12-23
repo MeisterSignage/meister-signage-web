@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
+import ProjekteSection from "@/components/sections/ProjekteSection";
+import { HOME_PROJEKTE, getProjekte } from "@/lib/projekte";
 import HomeProjectOverview from "@/components/sections/HomeProjectOverview";
 import DisplayPurchaseSection from "@/components/sections/DisplayPurchaseSection";
 import HomeHeroSection from "@/components/sections/HomeHeroSection";
-import LinkedInPostSection from "@/components/sections/LinkedInPostSection";
 import EditorialNewsSection from "@/components/sections/EditorialNewsSection";
 import { getLatestPosts } from "@/lib/news";
 import IndustriesSection from "@/components/sections/IndustriesSection";
 import TrustProcessSection from "@/components/sections/TrustProcessSection";
 import ModernFAQSection from "@/components/sections/ModernFAQSection";
-import CTASection from "@/components/sections/CTASection";
 import ContactSection from "@/components/sections/ContactSection";
 import InternalLinksSection from "@/components/sections/InternalLinksSection";
 import SoftwareTeaserSection from "@/components/sections/SoftwareTeaserSection";
@@ -73,25 +73,19 @@ export default function Home() {
 
   return (
     <>
-      {/* 1 — Hero with trust bar */}
-      {/* Inhalte gepflegt im CMS: Globale Daten → Homepage-Hero
-          (content/site/homepage.json). Hier keine Props mehr nötig. */}
+      {/* Hero-Texte: content/site/homepage.json (CMS) */}
       <HomeHeroSection />
+      <ProjekteSection
+        white
+        projekte={getProjekte(HOME_PROJEKTE)}
+        title="So sieht Digital Signage im Alltag aus."
+      />
       <HomeProjectOverview />
       <DisplayPurchaseSection />
       <IndustriesSection />
-
-
-      {/* Software and operation */}
       <SoftwareTeaserSection />
-
-      {/* Branchen stehen direkt nach dem Display-Sortiment. */}
-
-
-      {/* 6 — Trust & process */}
       <TrustProcessSection />
 
-      {/* 7 — FAQ */}
       <JsonLd schema={faqSchema(HOME_FAQS) as Record<string, unknown>} />
       <ModernFAQSection
         eyebrow="Häufige Fragen"
@@ -100,11 +94,8 @@ export default function Home() {
         faqs={HOME_FAQS}
       />
 
-      {/* 7 — Editorial news */}
       <EditorialNewsSection posts={latestPosts} />
-      <LinkedInPostSection />
 
-      {/* 8 — Internal links */}
       <InternalLinksSection
         eyebrow="Weitere Seiten"
         links={[
@@ -123,20 +114,11 @@ export default function Home() {
         ]}
       />
 
-      {/* 9 — CTA */}
-      <CTASection
-        eyebrow="Projekt besprechen"
-        title="Bereit für den ersten Schritt? Wir machen es einfach."
-        subtitle="Beschreiben Sie kurz Ihren Betrieb und Ihr Ziel – wir antworten persönlich in der Regel innerhalb eines Werktages mit einer konkreten Einschätzung."
-        primaryCta={{ label: "Displayangebot anfordern", href: "/kontakt/#kontaktformular" }}
-        secondaryCta={{ label: "Kosten & Preise ansehen", href: "/was-kostet-digital-signage-schweiz" }}
-      />
-
-      {/* 10 — Contact */}
       <ContactSection
         eyebrow="Persönlicher Kontakt"
-        title="Lieber direkt? Kein Problem."
-        subtitle="Rufen Sie an, schreiben Sie eine E-Mail oder nutzen Sie WhatsApp. Chris Meister antwortet persönlich – ohne Warteschleife."
+        title="Was möchten Sie zeigen?"
+        subtitle="Beschreiben Sie kurz Ihren Betrieb und Ihr Ziel. Chris Meister antwortet persönlich, in der Regel innerhalb eines Werktages. Sie erreichen ihn auch direkt per Telefon, E-Mail oder WhatsApp."
+        primaryCta={{ label: "Projekt besprechen", href: "/kontakt/#kontaktformular" }}
         role="Meister Signage"
         imageSrc="/images/Chris-Meister.webp"
       />

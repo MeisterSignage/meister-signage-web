@@ -53,6 +53,10 @@
   ],
   "unternehmen": [
     {
+      "label": "Projekte",
+      "href": "/projekte/"
+    },
+    {
       "label": "Über uns",
       "href": "/ueber-uns/"
     },

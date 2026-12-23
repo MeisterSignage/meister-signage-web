@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lato } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -13,9 +13,13 @@ import { SITE_INDEXABLE } from "@/lib/seo-config";
 import CookieConsent from "@/components/CookieConsent";
 import ConversionTracking from "@/components/ConversionTracking";
 
-const lato = Lato({
-  subsets: ["latin"],
-  weight: ["300", "400", "700"],
+/* Selbst gehostet (app/fonts), damit der Build nicht von Google Fonts abhängt. */
+const lato = localFont({
+  src: [
+    { path: "./fonts/lato-latin-300-normal.woff2", weight: "300", style: "normal" },
+    { path: "./fonts/lato-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/lato-latin-700-normal.woff2", weight: "700", style: "normal" },
+  ],
   display: "swap",
   variable: "--font-lato",
 });
@@ -113,9 +117,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <MotionProvider>
+          <a href="#inhalt" className="skip-link">Zum Inhalt springen</a>
           <Nav />
           <ScrollToTop />
-          <main className="mt-[69px]">{children}</main>
+          <main id="inhalt" tabIndex={-1} className="mt-[69px] focus:outline-none">{children}</main>
           <Footer />
           <CookieConsent />
           <ConversionTracking />

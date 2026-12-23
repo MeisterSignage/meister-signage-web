@@ -1,6 +1,7 @@
 ---
 title: "Der monatliche Inhaltscheck: Was darf bleiben, was muss weg?"
 description: "Was zeigt Ihr Bildschirm heute, das längst hätte verschwinden sollen?"
+seoDescription: "Ein monatlicher Inhaltscheck hält Ihre Displays aktuell: Angebote, Zeiten, Kontaktdaten und Lesbarkeit prüfen und Zuständigkeiten klar festlegen."
 date: "2026-11-10T08:00:00.000Z"
 category: "Inhaltspflege"
 image: "/images/blog/digital-signage-inhaltscheck/1.webp"

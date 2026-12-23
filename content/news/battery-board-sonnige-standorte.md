@@ -1,6 +1,7 @@
 ---
 title: "Neu im Sortiment: ein Battery-Board für sonnige Standorte"
 description: "Die beste Botschaft bringt wenig, wenn Ihre Gäste daran vorbeigehen."
+seoDescription: "Digitaler Kundenstopper mit Akkubetrieb und bis zu 3’000 Nits Spitzenhelligkeit für Hoteleingang, Terrasse und Event. So planen Sie den Einsatz."
 date: "2026-10-13T07:00:00.000Z"
 category: "Battery-Board"
 image: "/images/blog/battery-board-sonnige-standorte/1.webp"

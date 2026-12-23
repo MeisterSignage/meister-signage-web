@@ -22,6 +22,13 @@ export async function generateStaticParams() {
   return getPublishedSlugs().map((slug) => ({ slug }));
 }
 
+/** Markenname nur anhängen, wenn der Titel in Suchergebnissen vollständig bleibt */
+function metaTitle(title: string): string {
+  if (/meister signage/i.test(title)) return title;
+  const branded = `${title} | Meister Signage`;
+  return branded.length <= 62 ? branded : title;
+}
+
 /* ─── Metadata ──────────────────────────────────────────────── */
 export async function generateMetadata({
   params,
@@ -38,8 +45,8 @@ export async function generateMetadata({
     : `${SITE_URL}/og/meister-signage-og.png`;
 
   return {
-    title: { absolute: `${post.seoTitle ?? post.title} | Meister Signage` },
-    description: post.description,
+    title: { absolute: metaTitle(post.seoTitle ?? post.title) },
+    description: post.seoDescription ?? post.description,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
@@ -107,7 +114,7 @@ export default async function NewsDetailPage({
           {/* Back link */}
           <Link
             href="/news/"
-            className="mb-8 inline-flex items-center gap-1.5 text-[13px] font-semibold text-navy/50 transition-colors hover:text-magenta"
+            className="mb-8 inline-flex items-center gap-1.5 text-[13px] font-semibold text-navy/75 transition-colors hover:text-magenta"
           >
             <ArrowLeft className="h-3.5 w-3.5" strokeWidth={2.5} />
             Alle Beiträge
@@ -116,13 +123,13 @@ export default async function NewsDetailPage({
           {/* Category + date */}
           <div className="mb-4 flex flex-wrap items-center gap-3">
             {post.category && (
-              <span className="flex items-center gap-1 rounded-full bg-magenta/8 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-magenta">
+              <span className="flex items-center gap-1 rounded-full bg-navy/8 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-navy">
                 <Tag className="h-2.5 w-2.5" strokeWidth={2.5} />
                 {post.category}
               </span>
             )}
             {post.date && (
-              <span className="flex items-center gap-1.5 text-[12px] text-navy/40">
+              <span className="flex items-center gap-1.5 text-[12px] text-navy/75">
                 <CalendarDays className="h-3 w-3" strokeWidth={2} />
                 {formatDateDE(post.date)}
               </span>
@@ -139,7 +146,7 @@ export default async function NewsDetailPage({
 
           {/* Last updated (GEO signal) */}
           {post.date && (
-            <p className="mt-3 text-sm text-cgray/60">
+            <p className="mt-3 text-sm text-cgray">
               Zuletzt aktualisiert: {formatMonthYearDE(post.dateModified ?? post.date)}
             </p>
           )}
@@ -155,7 +162,8 @@ export default async function NewsDetailPage({
                 src={post.image}
                 alt={post.title}
                 fill
-                className="object-contain p-6"
+                className={post.category === "Kundenprojekt" ? "object-cover" : "object-contain p-6"}
+                sizes="(max-width: 1200px) 100vw, 1120px"
           fetchPriority="high"
               />
             </div>

@@ -41,13 +41,13 @@ export default function ImpressumPage() {
               <span className="block">Schweiz</span>
               <span className="block mt-2">
                 Telefon:{" "}
-                <a href="tel:+41764526687" className="text-magenta hover:underline">
+                <a href="tel:+41764526687" className="text-magenta underline">
                   +41 76 452 66 87
                 </a>
               </span>
               <span className="block">
                 E-Mail:{" "}
-                <a href="mailto:chris@meister-signage.ch" className="text-magenta hover:underline">
+                <a href="mailto:chris@meister-signage.ch" className="text-magenta underline">
                   chris@meister-signage.ch
                 </a>
               </span>
@@ -75,7 +75,7 @@ export default function ImpressumPage() {
                 href="https://wa.me/41764526687"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-magenta hover:underline"
+                className="text-magenta underline"
               >
                 +41 76 452 66 87
               </a>
@@ -124,7 +124,7 @@ export default function ImpressumPage() {
         <div className="mt-8 border-t border-navy/10 pt-6">
           <p className="text-sm text-cgray">
             Weitere rechtliche Informationen:{" "}
-            <Link href="/datenschutz/" className="text-magenta hover:underline">
+            <Link href="/datenschutz/" className="text-magenta underline">
               Datenschutzerklärung
             </Link>
           </p>

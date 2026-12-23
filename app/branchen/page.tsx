@@ -74,8 +74,8 @@ export default function BranchenIndexPage() {
             title: "Hotellerie",
             desc: "Gäste orientieren, Veranstaltungen anzeigen und Services präsentieren – ohne Atmosphäre zu stören.",
             href: "/branchen/hotellerie",
-            imageSrc: "/images/products/Hotelempfang-Meister-Signage.webp",
-            imageAlt: "Digital Signage Hotel – Empfangsdisplay in der Lobby",
+            imageSrc: "/images/projekte/chedi/regionale-angebote.jpg",
+            imageAlt: "Drei Displays mit regionalen Angeboten im The Chedi Andermatt",
           },
           {
             title: "Unternehmen",

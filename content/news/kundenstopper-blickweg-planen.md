@@ -1,6 +1,7 @@
 ---
 title: "Nicht einfach hinstellen: den Blickweg mitdenken"
 description: "Ein gutes Display am falschen Platz wird leicht übersehen."
+seoDescription: "Ein digitaler Kundenstopper wirkt nur am richtigen Platz. So planen Sie Blickweg, Laufrichtung und freie Durchgänge vor Ihrem Betrieb."
 date: "2026-11-26T15:00:00.000Z"
 category: "Battery-Board"
 image: "/images/blog/kundenstopper-blickweg-planen/1.webp"

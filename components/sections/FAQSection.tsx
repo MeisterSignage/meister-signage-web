@@ -19,21 +19,21 @@ export default function FAQSection({ eyebrow, title, subtitle, faqs }: FAQSectio
           {subtitle && <p className="text-cgray">{subtitle}</p>}
         </div>
 
-        <dl className="divide-y divide-navy/10 border-t border-navy/10">
+        <div className="divide-y divide-navy/10 border-t border-navy/10">
           {faqs.map((faq) => (
             <details key={faq.question} className="group py-5">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-6">
-                <dt className="card-body font-semibold text-navy">{faq.question}</dt>
-                <span className="mt-0.5 shrink-0 text-gold transition-transform duration-150 group-open:rotate-45">
+                <span className="card-body !text-navy font-bold">{faq.question}</span>
+                <span className="mt-0.5 shrink-0 text-navy transition-transform duration-150 group-open:rotate-45">
                   <svg className="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                     <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
                   </svg>
                 </span>
               </summary>
-              <dd className="card-body mt-3">{faq.answer}</dd>
+              <p className="card-body mt-3">{faq.answer}</p>
             </details>
           ))}
-        </dl>
+        </div>
       </div>
     </SectionContainer>
   );

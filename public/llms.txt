@@ -5,7 +5,7 @@
 ## Grundlagen
 
 - [Was ist Digital Signage?](https://www.meister-signage.ch/wissen/was-ist-digital-signage/): Definition, Systembestandteile, Kostenrahmen und Einsatzgebiete von Digital Signage.
-- [Kosten Digital Signage Schweiz](https://www.meister-signage.ch/was-kostet-digital-signage-schweiz/): Transparente Kauf-, Miet-, Software- und Einrichtungskosten sowie wichtige Kostenfaktoren.
+- [Kosten Digital Signage Schweiz](https://www.meister-signage.ch/was-kostet-digital-signage-schweiz/): Transparente Kauf-, Miet-, Software- und Einrichtungskosten sowie wichtige Kostenfaktoren. Mit Rechner für Kauf und Miete.
 - [Mieten oder kaufen?](https://www.meister-signage.ch/wissen/digital-signage-mieten-oder-kaufen/): Entscheidungshilfe für temporäre, testweise und dauerhafte Einsätze.
 
 ## Lösungen
@@ -16,6 +16,10 @@
 - [Digital Signage Software](https://www.meister-signage.ch/loesungen/software/): Zentrale Plattform für Playlists, Zeitpläne, mehrere Standorte und Fernsteuerung.
 - [Stretched Bar Display](https://www.meister-signage.ch/loesungen/stretched-display/): Ultrabreite Langformat-Displays für Regalkanten, Schaufensterbänder und Theken.
 - [Transparentes Display](https://www.meister-signage.ch/loesungen/transparentes-display/): Durchsichtige Displays für Schaufenster, Vitrinen und Showrooms.
+
+## Projekte
+
+- [Projekte](https://www.meister-signage.ch/projekte/): Displays im Einsatz im The Chedi Andermatt, im Hotel Schweizerhof Luzern, im The Circle Zürich und in einem Gemeindehaus, mit Originalfotos und Eckdaten.
 
 ## Branchen
 

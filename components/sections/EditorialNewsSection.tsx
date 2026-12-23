@@ -25,7 +25,7 @@ function EditorialCard({
 }) {
   return (
     <article
-      className="group relative flex flex-col overflow-hidden rounded-[22px] bg-white"
+      className="group relative flex h-full overflow-hidden rounded-[18px] bg-white sm:flex-col"
       style={{
         boxShadow:
           "0 2px 20px rgba(26,39,68,0.07), 0 0 0 1px rgba(26,39,68,0.055)",
@@ -44,8 +44,8 @@ function EditorialCard({
     >
       {/* Image */}
       <div
-        className={`relative w-full shrink-0 overflow-hidden ${
-          featured ? "h-[300px] sm:h-[340px]" : "h-[200px] sm:h-[220px]"
+        className={`relative w-[36%] shrink-0 overflow-hidden sm:w-full ${
+          featured ? "sm:h-[340px]" : "sm:h-[220px]"
         }`}
         style={{
           background: "linear-gradient(145deg, #111d38 0%, #1a2744 60%, #0d1628 100%)",
@@ -56,8 +56,8 @@ function EditorialCard({
             src={post.image}
             alt={post.title}
             fill
-            className="object-contain p-6 transition-transform duration-500 ease-out will-change-transform group-hover:scale-[1.04]"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 58vw"
+            className="object-cover object-[50%_60%] transition-transform duration-500 ease-out will-change-transform group-hover:scale-[1.04]"
+            sizes="(max-width: 640px) 40vw, (max-width: 1024px) 50vw, 380px"
           />
         ) : (
           <div
@@ -71,8 +71,8 @@ function EditorialCard({
 
         {/* Category badge — over image */}
         {post.category && (
-          <div className="absolute left-4 top-4">
-            <span className="rounded-full bg-white/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+          <div className="absolute left-4 top-4 hidden sm:block">
+            <span className="rounded-full bg-navy px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-white">
               {post.category}
             </span>
           </div>
@@ -102,14 +102,14 @@ function EditorialCard({
 
         {/* Description */}
         <p
-          className={`leading-relaxed text-cgray ${featured ? "text-[14px]" : "text-[13px]"}`}
+          className={`leading-relaxed text-cgray max-sm:!hidden ${featured ? "text-[14px]" : "text-[13px]"}`}
           style={{ WebkitLineClamp: 2, display: "-webkit-box", WebkitBoxOrient: "vertical", overflow: "hidden" }}
         >
           {post.description}
         </p>
 
         {/* Read link */}
-        <div className="mt-auto flex items-center gap-1.5 pt-5 text-[12px] font-bold uppercase tracking-[0.1em] text-magenta">
+        <div className="mt-auto flex items-center gap-1.5 pt-3 text-[12px] sm:pt-5 font-bold uppercase tracking-[0.1em] text-magenta">
           Weiterlesen
           <ArrowRight
             className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-1"
@@ -119,7 +119,7 @@ function EditorialCard({
       </div>
 
       {/* Ganze Karte klickbar, Ankertext = nur der Titel (Stretched Link) */}
-      <Link href={`/news/${post.slug}/`} className="absolute inset-0">
+      <Link prefetch={false} href={`/news/${post.slug}/`} className="absolute inset-0">
         <span className="sr-only">{post.title}</span>
       </Link>
     </article>
@@ -142,7 +142,7 @@ export default function EditorialNewsSection({ posts }: Props) {
 
         {/* Header */}
         <motion.div
-          className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
+          className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
           initial={reduced ? false : { opacity: 0, y: 14 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={viewport}
@@ -165,7 +165,7 @@ export default function EditorialNewsSection({ posts }: Props) {
             </p>
           </div>
 
-          <Link
+          <Link prefetch={false}
             href="/news/"
             className="group/link inline-flex shrink-0 items-center gap-2 text-[14px] font-semibold text-navy transition-colors duration-150 hover:text-magenta"
           >
@@ -190,26 +190,6 @@ export default function EditorialNewsSection({ posts }: Props) {
               <EditorialCard post={post} />
             </motion.div>
           ))}
-        </motion.div>
-
-        {/* Bottom micro-CTA */}
-        <motion.div
-          className="mt-14 flex flex-col items-center gap-4 border-t border-navy/[0.07] pt-12 text-center"
-          initial={reduced ? false : { opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={viewport}
-          transition={{ duration: 0.45, ease: easeOut }}
-        >
-          <p className="text-[15px] font-light text-navy/60">
-            Mehr über moderne Digital-Signage-Lösungen erfahren?
-          </p>
-          <Link
-            href="/news/"
-            className="inline-flex items-center gap-2 rounded-[8px] border border-navy/15 bg-offwhite px-5 py-3 text-[14px] font-semibold text-navy transition-all duration-200 hover:border-magenta/40 hover:bg-magenta/[0.04] hover:text-magenta"
-          >
-            Insights ansehen
-            <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.5} />
-          </Link>
         </motion.div>
 
       </div>

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function WasIstDigitalSignageLegacyPage() {
   return (
-    <main className="mx-auto max-w-2xl px-6 py-24 text-center">
+    <div className="mx-auto max-w-2xl px-6 py-24 text-center">
       <p className="eyebrow">Ratgeber verschoben</p>
       <h1 className="mt-4 text-4xl font-light text-[var(--navy)]">
         Was ist Digital Signage?
@@ -27,6 +27,6 @@ export default function WasIstDigitalSignageLegacyPage() {
       <Link className="btn-primary mt-8 inline-flex" href="/wissen/was-ist-digital-signage/">
         Zum aktuellen Ratgeber
       </Link>
-    </main>
+    </div>
   );
 }

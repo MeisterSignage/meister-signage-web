@@ -1,6 +1,7 @@
 ---
 title: "Frühstück, Mittag, Abend: Ein einfacher Inhaltsplan"
 description: "Frühstück auf dem Bildschirm. Dabei ist längst Mittagszeit."
+seoDescription: "Frühstück, Mittag, Abend: So planen Sie Inhalte für Ihr digitales Menüboard nach Tageszeit und vermeiden veraltete Anzeigen im Restaurant."
 date: "2026-11-24T08:00:00.000Z"
 category: "Gastronomie"
 image: "/images/blog/gastronomie-inhaltsplan-tageszeiten/1.webp"

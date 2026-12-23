@@ -21,7 +21,7 @@ export default function ProcessSection({ eyebrow, title, subtitle, steps }: Proc
       <div className="card-grid card-grid-4">
         {steps.map((step) => (
           <div key={step.number} className="card card-hover flex flex-col gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-gold text-sm font-bold text-gold">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-gold text-sm font-bold text-navy">
               {String(step.number).padStart(2, "0")}
             </div>
             <div>

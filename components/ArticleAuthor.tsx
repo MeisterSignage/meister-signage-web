@@ -13,7 +13,7 @@ export default function ArticleAuthor() {
           className="h-24 w-20 shrink-0 rounded-[8px] object-cover"
         />
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-gold">
+          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-navy/75">
             Autor und fachlich verantwortlich
           </p>
           <p className="mt-1 text-lg font-bold text-navy">Christopher Meister</p>

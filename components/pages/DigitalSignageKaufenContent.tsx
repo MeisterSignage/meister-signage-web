@@ -80,8 +80,8 @@ const environments = [
     bullets: ["Willkommen & Orientierung", "Events und Services anzeigen", "Hochwertiger erster Eindruck"],
     href: "/branchen/hotellerie",
     cta: "Hotellerie entdecken",
-    imageSrc: "/images/products/Hotelempfang-Meister-Signage.webp",
-    imageAlt: "Digital Signage Hotel — Empfangsdisplay in der Lobby",
+    imageSrc: "/images/projekte/chedi/regionale-angebote.jpg",
+    imageAlt: "Drei Displays mit regionalen Angeboten im The Chedi Andermatt",
   },
   {
     category: "Unternehmen",
@@ -120,7 +120,7 @@ const faqs = PURCHASE_FAQS;
 function FAQAccordion() {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <div className="divide-y" style={{ borderColor: "rgba(26,39,68,0.09)" }}>
+    <div className="divide-y divide-navy/10">
       {faqs.map((faq, i) => {
         const isOpen = open === i;
         return (
@@ -370,11 +370,11 @@ export default function DigitalSignageKaufenContent() {
               >
                 <span
                   className="text-[11px] font-black tracking-[0.15em]"
-                  style={{ color: "rgba(254,1,154,0.7)" }}
+                  style={{ color: "#c10070" }}
                 >
                   {item.number}
                 </span>
-                <h3 className="text-[18px] font-bold text-navy">{item.title}</h3>
+                <h2 className="!text-[18px] !font-bold !tracking-normal text-navy">{item.title}</h2>
                 <p className="text-[14px] leading-relaxed text-cgray">{item.desc}</p>
               </motion.div>
             ))}
@@ -537,7 +537,7 @@ export default function DigitalSignageKaufenContent() {
             <table className="w-full min-w-[640px] border-collapse text-left">
               <thead>
                 <tr>
-                  <th className="w-[160px] pb-6 pr-4 align-bottom text-[13px] font-semibold text-cgray" />
+                  <th className="w-[160px] pb-6 pr-4 align-bottom text-[13px] font-semibold text-cgray"><span className="sr-only">Merkmal</span></th>
                   {products.map((p) => (
                     <th scope="col" key={p.model} className="relative pb-6 text-center align-bottom">
                       <span className="block text-[18px] font-black tracking-tight text-navy">{p.model}</span>
@@ -982,7 +982,7 @@ export default function DigitalSignageKaufenContent() {
             viewport={viewport}
             transition={{ duration: 0.55, ease: easeOut }}
           >
-            <p className="mb-10 text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: "rgba(156,163,175,0.6)" }}>
+            <p className="mb-10 text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: "rgba(209,213,219,0.85)" }}>
               So läuft ein Kauf ab
             </p>
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -1120,7 +1120,7 @@ export default function DigitalSignageKaufenContent() {
             </div>
             <p
               className="mt-2 text-[12px] tracking-wide"
-              style={{ color: "rgba(156,163,175,0.5)" }}
+              style={{ color: "rgba(209,213,219,0.85)" }}
             >
               Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>

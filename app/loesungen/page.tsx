@@ -111,7 +111,7 @@ export default function LoesungenIndexPage() {
                 title: "Digitaler Empfang",
                 desc: "Besucher begrüssen, informieren und professionell führen – ab dem ersten Eindruck.",
                 href: "/loesungen/digitaler-empfang",
-                imageSrc: "/images/products/Hotelempfang-Meister-Signage.webp",
+                imageSrc: "/images/products/Kontakseite-Meister-Signage.webp",
                 imageAlt: "Digitaler Empfang für Unternehmen und Hotels",
               },
               {
@@ -125,7 +125,7 @@ export default function LoesungenIndexPage() {
                 title: "Digitale Infostele",
                 desc: "Freistehende Infosäule für Empfang, Lobby und Wartebereich – Information auf Augenhöhe.",
                 href: "/loesungen/digitale-infostele",
-                imageSrc: "/images/products/Hotelempfang-Meister-Signage.webp",
+                imageSrc: "/images/products/Infostele-Empfang-Lobby.webp",
                 imageAlt: "Digitale Infostele für Empfangsbereich",
               },
               {

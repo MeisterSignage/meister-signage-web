@@ -33,7 +33,7 @@ const cases: CaseStudy[] = [
     description: "Ein Hotel informiert Gäste über Frühstückszeiten, Ausflugstipps und Events – auf einem Display in der Lobby. Das Empfangspersonal wird entlastet.",
     result: "Weniger Nachfragen. Besseres Gasterlebnis.",
     href: "/branchen/hotellerie",
-    imageSrc: "/images/products/Hotelempfang-Meister-Signage.webp",
+    imageSrc: "/images/projekte/chedi/regionale-angebote.jpg",
   },
   {
     category: "Retail",

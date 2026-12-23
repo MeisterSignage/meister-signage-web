@@ -10,6 +10,8 @@ import ContactSection from "@/components/sections/ContactSection";
 import ComparisonSection from "@/components/sections/ComparisonSection";
 import InternalLinksSection from "@/components/sections/InternalLinksSection";
 import ParallaxShowcaseSection from "@/components/sections/ParallaxShowcaseSection";
+import ProjekteSection from "@/components/sections/ProjekteSection";
+import { getProjekteFuerSeite } from "@/lib/projekte";
 import type { LandingPage, LPLink } from "@/lib/lp-types";
 
 /* ─── Image mapping ──────────────────────────────────────────────────────── */
@@ -17,7 +19,7 @@ import type { LandingPage, LPLink } from "@/lib/lp-types";
 const BRANCHEN_IMAGES: Record<string, string> = {
   gastronomie: "/images/products/Restaurant-Meister-Signage.webp",
   retail:      "/images/products/Schuhladen-Meister-Signage.webp",
-  hotellerie:  "/images/products/Hotelempfang-Meister-Signage.webp",
+  hotellerie:  "/images/projekte/chedi/regionale-angebote.jpg",
   unternehmen: "/images/products/Unternehmen-Empfang.webp",
   events:      "/images/products/Events-Meister-Signage.webp",
   gesundheit:  "/images/products/Gesundheit-Praxis-Meister-Signage.webp",
@@ -58,7 +60,7 @@ const LOESUNGEN_IMAGES: Record<string, { src: string; product: boolean }> = {
   "event-displays":          { src: "/images/products/Spark3-Design.webp",               product: true },
   "doppelseitige-displays":  { src: "/images/products/Doppelseitiges-Display-Retail.webp", product: false },
   "mobile-displays":         { src: "/images/products/Mobile-Display-Outdoor.webp",      product: false },
-  "digitaler-empfang":       { src: "/images/products/Hotelempfang-Meister-Signage.webp", product: false },
+  "digitaler-empfang":       { src: "/images/products/Kontakseite-Meister-Signage.webp", product: false },
   "digitale-leitsysteme":    { src: "/images/products/Unternehmen-Empfang.webp",         product: false },
   "software":                { src: "/images/products/Software-Meister-Signage.webp",   product: true },
   "stretched-display":       { src: "/images/products/Stretched-Display-Retail.webp",  product: false },
@@ -85,7 +87,7 @@ const NOISE =
 function FAQAccordion({ faqs }: { faqs: { question: string; answer: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <div className="divide-y" style={{ borderColor: "rgba(26,39,68,0.09)" }}>
+    <div className="divide-y divide-navy/10">
       {faqs.map((faq, i) => {
         const isOpen = open === i;
         return (
@@ -417,7 +419,7 @@ export default function LandingPageContent({
                 >
                   <span
                     className="mb-5 text-[11px] font-black tracking-[0.15em]"
-                    style={{ color: isFirst || isLast ? "rgba(254,1,154,0.8)" : "rgba(201,168,76,0.85)" }}
+                    style={{ color: isFirst || isLast ? isFirst ? "#fe019a" : "#c10070" : "#1a2744" }}
                   >
                     {num}
                   </span>
@@ -429,7 +431,7 @@ export default function LandingPageContent({
                   </h3>
                   <p
                     className="text-[14px] leading-relaxed"
-                    style={{ color: isFirst ? "rgba(209,213,219,0.85)" : "#6B7280" }}
+                    style={{ color: isFirst ? "rgba(209,213,219,0.85)" : "#636B78" }}
                   >
                     {b.description}
                   </p>
@@ -519,6 +521,8 @@ export default function LandingPageContent({
         </section>
       )}
 
+      <ProjekteSection projekte={getProjekteFuerSeite(page.type, page.slug)} />
+
       {/* ── 2.5 Atmospheric parallax — branchen-specific or general loesungen ── */}
       {page.type === "branchen" && BRANCHEN_PARALLAX[page.slug] && (
         <ParallaxShowcaseSection
@@ -589,12 +593,12 @@ export default function LandingPageContent({
                 >
                   <span
                     className="mb-5 text-[11px] font-black tracking-[0.15em]"
-                    style={{ color: "rgba(201,168,76,0.85)" }}
+                    style={{ color: "#1a2744" }}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className="mb-3 text-[18px] font-bold text-navy">{u.title}</h3>
-                  <p className="text-[14px] leading-relaxed" style={{ color: "#6B7280" }}>
+                  <p className="text-[14px] leading-relaxed" style={{ color: "#636B78" }}>
                     {u.description}
                   </p>
                 </motion.div>
@@ -818,7 +822,7 @@ export default function LandingPageContent({
             </div>
             <p
               className="mt-2 text-[12px] tracking-wide"
-              style={{ color: "rgba(156,163,175,0.5)" }}
+              style={{ color: "rgba(209,213,219,0.85)" }}
             >
               Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>

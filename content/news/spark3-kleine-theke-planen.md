@@ -1,6 +1,7 @@
 ---
 title: "Spark 3: Wie viel Bildschirm braucht eine kleine Theke?"
 description: "Auf einer kleinen Theke zählt jeder Zentimeter – auch neben dem Display."
+seoDescription: "Display für die kleine Theke: Wann ein Spark 3 passt und wie Sie Platz, Betrachtungsabstand, Befestigung und Kabelweg gemeinsam planen."
 date: "2026-11-03T08:00:00.000Z"
 category: "Spark-Sortiment"
 image: "/images/blog/spark3-kleine-theke-planen/1.webp"

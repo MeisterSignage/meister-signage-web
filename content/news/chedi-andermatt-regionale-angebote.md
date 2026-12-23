@@ -1,5 +1,6 @@
 ---
 title: "The Chedi Andermatt: eine digitale Bühne für regionale Angebote"
+seoTitle: "The Chedi Andermatt: Displays für regionale Angebote"
 description: "Mehrmonatige Displaymiete im The Chedi Andermatt: Drei Screens machen lokale Ausflugs- und Mietangebote für Hotelgäste sichtbar."
 date: "2026-10-10"
 dateModified: "2026-10-10"

@@ -1,5 +1,6 @@
 ---
 title: "Culinary Heights im The Chedi: Displays für einen kulinarischen Anlass"
+seoTitle: "Culinary Heights im The Chedi: Displays am Anlass"
 description: "Screen-Sponsoring von Meister Signage für Culinary Heights im The Chedi Andermatt im März 2025. Ein Rückblick mit Originalfotos."
 date: "2026-10-10"
 dateModified: "2026-10-10"

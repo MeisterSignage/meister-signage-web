@@ -23,7 +23,7 @@ Vier Modelle, vier Stärken. Das Spark-Sortiment von Meister Signage deckt die h
 
 ## Die vier Modelle im Überblick
 
-| | Spark 3 | Spark 4 | Spark 5 | Spark Q+ |
+| Merkmal | Spark 3 | Spark 4 | Spark 5 | Spark Q+ |
 |---|---|---|---|---|
 | Grösse | 32 Zoll | 43 Zoll | 50 Zoll | 33 Zoll |
 | Format | 16:9 | 16:9 | 16:9 | 1:1 (Quadrat) |

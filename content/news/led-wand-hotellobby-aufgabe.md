@@ -1,6 +1,7 @@
 ---
 title: "Eine Lobby-Fläche mit einer klaren Aufgabe"
 description: "Was soll eine LED-Wand in Ihrer Lobby eigentlich leisten?"
+seoDescription: "Eine LED-Wand in der Hotellobby braucht eine klare Aufgabe. So stimmen Sie Fläche, Betrachtungsabstand, Helligkeit und Inhalt auf den Raum ab."
 date: "2026-11-17T08:00:00.000Z"
 category: "LED-Wand"
 image: "/images/blog/led-wand-hotellobby-aufgabe/1.webp"

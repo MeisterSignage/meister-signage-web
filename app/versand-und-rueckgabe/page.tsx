@@ -61,7 +61,7 @@ export default function VersandUndRueckgabePage() {
             <p className="card-body">
               Sichtbare Transportschäden sind innerhalb von <strong>3 Arbeitstagen</strong> nach
               Eintreffen der Ware schriftlich (E-Mail an{" "}
-              <a href="mailto:chris@meister-signage.ch" className="text-magenta hover:underline">
+              <a href="mailto:chris@meister-signage.ch" className="text-magenta underline">
                 chris@meister-signage.ch
               </a>{" "}
               genügt) zu melden. Bitte fotografieren Sie die Verpackung und das Gerät vor dem
@@ -147,11 +147,11 @@ export default function VersandUndRueckgabePage() {
             <h2 className="mb-3 text-navy">Fragen?</h2>
             <p className="card-body">
               Bei Fragen zur Lieferung, Rückgabe oder Garantie melden Sie sich direkt:{" "}
-              <a href="mailto:chris@meister-signage.ch" className="text-magenta hover:underline">
+              <a href="mailto:chris@meister-signage.ch" className="text-magenta underline">
                 chris@meister-signage.ch
               </a>{" "}
               oder telefonisch unter{" "}
-              <a href="tel:+41764526687" className="text-magenta hover:underline">
+              <a href="tel:+41764526687" className="text-magenta underline">
                 +41 76 452 66 87
               </a>
               . In der Regel antworten wir innerhalb eines Werktages – bei dringenden
@@ -166,11 +166,11 @@ export default function VersandUndRueckgabePage() {
         <div className="mt-8 border-t border-navy/10 pt-6">
           <p className="text-sm text-cgray">
             Weitere rechtliche Informationen:{" "}
-            <Link href="/impressum/" className="text-magenta hover:underline">
+            <Link href="/impressum/" className="text-magenta underline">
               Impressum
             </Link>{" "}
             ·{" "}
-            <Link href="/datenschutz/" className="text-magenta hover:underline">
+            <Link href="/datenschutz/" className="text-magenta underline">
               Datenschutzerklärung
             </Link>
           </p>

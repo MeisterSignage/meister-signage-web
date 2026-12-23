@@ -1,6 +1,7 @@
 ---
 title: "Quadratisch denken: Inhalte für den Spark Q+"
 description: "Quadratischer Bildschirm? Dann braucht auch das Motiv einen neuen Blick."
+seoDescription: "Inhalte für ein quadratisches Display gestalten: So ordnen Sie Produkt, Text und Logo für den Spark Q+ an und testen Ihr Motiv vorab."
 date: "2026-11-12T15:00:00.000Z"
 category: "Spark-Sortiment"
 image: "/images/blog/spark-quadrat-inhalte-gestalten/1.webp"

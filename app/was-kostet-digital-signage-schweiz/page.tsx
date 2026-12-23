@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PricingQuickAnswerSection from "@/components/sections/PricingQuickAnswerSection";
+import CostCalculatorSection from "@/components/sections/CostCalculatorSection";
 import RentalPackagesSection from "@/components/sections/RentalPackagesSection";
 import ComparisonSection from "@/components/sections/ComparisonSection";
 import BuyVsRentSection from "@/components/sections/BuyVsRentSection";
@@ -216,12 +217,12 @@ export default function WasKostetDigitalSignagePage() {
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <Link href="/kontakt/" className="btn-primary gap-2.5">
+              <Link href="/kontakt/#kontaktformular" className="btn-primary gap-2.5">
                 Beratung anfragen
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
               </Link>
               <Link
-                href="#pakete"
+                href="#kostenrechner"
                 className="inline-flex items-center gap-2.5 rounded-[7px] px-6 py-3.5 text-[15px] font-semibold transition-all duration-200 hover:border-white/30 hover:text-white"
                 style={{
                   border: "1px solid rgba(255,255,255,0.14)",
@@ -229,7 +230,7 @@ export default function WasKostetDigitalSignagePage() {
                   minHeight: "3.5rem",
                 }}
               >
-                Mietpreise ansehen
+                Kosten berechnen
               </Link>
             </div>
 
@@ -288,6 +289,8 @@ export default function WasKostetDigitalSignagePage() {
           },
         ]}
       />
+
+      <CostCalculatorSection />
 
       {/* 2b — Preisübersicht als semantische Tabelle (AI-parsebar) */}
       <section className="w-full bg-white">
@@ -357,8 +360,8 @@ export default function WasKostetDigitalSignagePage() {
               >
                 {p.badge && (
                   <span
-                    className="absolute right-5 top-5 rounded-full px-3 py-1 text-[9px] font-black uppercase tracking-[0.14em] text-white"
-                    style={{ background: "rgba(254,1,154,0.85)" }}
+                    className="absolute right-5 top-5 rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-[0.14em] text-white"
+                    style={{ background: "var(--navy)" }}
                   >
                     {p.badge}
                   </span>
@@ -387,7 +390,7 @@ export default function WasKostetDigitalSignagePage() {
             ))}
           </div>
 
-          <p className="mt-6 text-center text-[12px] text-cgray/60">
+          <p className="mt-6 text-center text-[12px] text-cgray">
             Es wird keine MWST verrechnet. Einrichtung und Softwarelizenz beim Kauf separat. Lieferung auf Anfrage, Abholung möglich. Einen späteren Wechsel von Miete auf Kauf und eine mögliche Anrechnung vereinbaren wir individuell.
           </p>
         </div>

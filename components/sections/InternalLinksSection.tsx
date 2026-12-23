@@ -25,7 +25,7 @@ export default function InternalLinksSection({
       )}
       <div className="flex flex-wrap gap-2">
         {links.map((link) => (
-          <Link
+          <Link prefetch={false}
             key={link.href}
             href={link.href}
             className="inline-flex items-center gap-1.5 rounded-full border border-navy/15 bg-white px-4 py-2 text-sm text-navy/70 transition-colors duration-150 hover:border-magenta hover:text-magenta"

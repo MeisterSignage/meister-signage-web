@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Phone, Mail, MessageCircle } from "lucide-react";
 import SectionContainer from "@/components/ui/SectionContainer";
 import { CONTACT } from "@/lib/contact";
@@ -16,6 +17,8 @@ type ContactSectionProps = {
   email?: string;
   whatsapp?: string;
   imageSrc?: string;
+  /** Optionaler Haupt-CTA über den direkten Kontaktwegen */
+  primaryCta?: { label: string; href: string };
 };
 
 export default function ContactSection({
@@ -26,6 +29,7 @@ export default function ContactSection({
   email       = CONTACT.email,
   whatsapp    = CONTACT.whatsapp,
   imageSrc,
+  primaryCta,
 }: ContactSectionProps) {
   const phoneHref    = `tel:${phone.replace(/\s/g, "")}`;
   const emailHref    = `mailto:${email}`;
@@ -47,6 +51,9 @@ export default function ContactSection({
             <p className="card-body">{role}</p>
           </div>
 
+          {primaryCta && (
+            <Link prefetch={false} href={primaryCta.href} className="btn-primary mb-4 w-full sm:w-auto">{primaryCta.label}</Link>
+          )}
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a href={phoneHref} className="btn-secondary gap-3">
               <Phone className="h-4 w-4 shrink-0" strokeWidth={1.5} />
@@ -64,7 +71,7 @@ export default function ContactSection({
         </div>
 
         {/* Right — photo */}
-        <div className="relative w-full shrink-0 overflow-hidden lg:w-[200px]">
+        <div className="relative mx-auto w-[220px] shrink-0 overflow-hidden lg:mx-0 lg:w-[240px]">
           {imageSrc ? (
             <>
               <Image

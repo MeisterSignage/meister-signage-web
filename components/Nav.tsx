@@ -63,6 +63,7 @@ const navItems: NavItem[] = [
       { label: "Gesundheit & Praxis", href: "/branchen/gesundheit", desc: "Praxen, Kliniken, Apotheken" },
     ],
   },
+  { label: "Projekte", href: "/projekte" },
   { label: "Displays kaufen", href: "/digital-signage-kaufen" },
   {
     label: "Wissen",
@@ -104,7 +105,7 @@ export default function Nav() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Hauptnavigation" className="hidden items-center gap-4 lg:flex xl:gap-6">
           {navItems.map((item) => {
             const hasMenu = !!(item.dropdown || item.groups);
             if (!hasMenu) {
@@ -112,8 +113,8 @@ export default function Nav() {
                 <Link prefetch={false}
                   key={item.href}
                   href={item.href}
-                  className={`text-[15px] font-medium tracking-wide transition-colors duration-150 ${
-                    isActive(item.href) ? "text-magenta" : "text-navy/70 hover:text-navy"
+                  className={`text-[14px] font-medium xl:text-[15px] xl:tracking-wide transition-colors duration-150 ${
+                    isActive(item.href) ? "text-magenta" : "text-navy/80 hover:text-navy"
                   }`}
                 >
                   {item.label}
@@ -133,8 +134,8 @@ export default function Nav() {
               <div key={item.href} className="group relative">
                 <Link prefetch={false}
                   href={item.href}
-                  className={`flex items-center gap-1 text-[15px] font-medium tracking-wide transition-colors duration-150 ${
-                    isActive(item.href) ? "text-magenta" : "text-navy/70 hover:text-navy"
+                  className={`flex items-center gap-1 text-[14px] font-medium xl:text-[15px] xl:tracking-wide transition-colors duration-150 ${
+                    isActive(item.href) ? "text-magenta" : "text-navy/80 hover:text-navy"
                   }`}
                 >
                   {item.label}
@@ -146,7 +147,7 @@ export default function Nav() {
 
                 {/* Dropdown — grouped mega-menu, 2-col, or single column */}
                 <div
-                  className={`invisible absolute left-0 top-[calc(100%+8px)] z-20 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100 ${widthClass}`}
+                  className={`invisible absolute left-0 top-[calc(100%+8px)] z-20 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${widthClass}`}
                   style={{ filter: "drop-shadow(0 8px 32px rgba(26,39,68,0.13))" }}
                 >
                   <div className="overflow-hidden rounded-[14px] border border-navy/8 bg-white p-3">
@@ -154,7 +155,7 @@ export default function Nav() {
                       <div className="grid grid-cols-2 gap-4">
                         {item.groups!.map((group) => (
                           <div key={group.heading} className="flex flex-col">
-                            <p className="mb-1 px-3 pt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-navy/45">
+                            <p className="mb-1 px-3 pt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-navy/70">
                               {group.heading}
                             </p>
                             {group.items.map((d) => (
@@ -167,7 +168,7 @@ export default function Nav() {
                                   {d.label}
                                 </span>
                                 {d.desc && (
-                                  <span className="mt-0.5 text-[12px] leading-snug text-navy/45">
+                                  <span className="mt-0.5 text-[12px] leading-snug text-navy/70">
                                     {d.desc}
                                   </span>
                                 )}
@@ -192,7 +193,7 @@ export default function Nav() {
                               {d.label}
                             </span>
                             {d.desc && (
-                              <span className="mt-0.5 text-[12px] leading-snug text-navy/45">
+                              <span className="mt-0.5 text-[12px] leading-snug text-navy/70">
                                 {d.desc}
                               </span>
                             )}
@@ -210,16 +211,8 @@ export default function Nav() {
         {/* Desktop CTA */}
         <div className="hidden items-center gap-2 lg:flex">
           <Link prefetch={false}
-            href="/news/"
-            className={`inline-flex items-center rounded-[7px] border border-magenta/35 px-4 py-2 text-[14px] font-semibold tracking-wide transition-all duration-150 hover:border-magenta hover:bg-magenta/[0.06] ${
-              isActive("/news") ? "text-magenta" : "text-magenta/85 hover:text-magenta"
-            }`}
-          >
-            Blog
-          </Link>
-          <Link prefetch={false}
             href="/kontakt/#kontaktformular"
-            className="inline-flex items-center rounded-[7px] border border-magenta bg-magenta px-4 py-2 text-[14px] font-semibold tracking-wide text-white shadow-[0_4px_14px_rgba(254,1,154,0.25)] transition-all duration-150 hover:border-[#d9007c] hover:bg-[#d9007c] hover:shadow-[0_6px_18px_rgba(254,1,154,0.35)]"
+            className="inline-flex items-center rounded-[7px] border border-magenta bg-magenta px-4 py-2 text-[14px] font-semibold tracking-wide text-white transition-all duration-150 hover:border-[#c10070] hover:bg-[#c10070]"
           >
             Beratung anfragen
           </Link>
@@ -245,7 +238,7 @@ export default function Nav() {
       {menuOpen && (
         <div className="border-t border-navy/10 bg-white lg:hidden">
           <div className="mx-auto max-h-[calc(100vh-68px)] max-w-content overflow-y-auto overscroll-contain px-4 pb-6 pt-2">
-            <nav className="flex flex-col divide-y divide-navy/8">
+            <nav aria-label="Hauptnavigation mobil" className="flex flex-col divide-y divide-navy/8">
               {navItems.map((item) => {
                 const itemActive = isActive(item.href);
                 const hasMenu = !!(item.dropdown || item.groups);
@@ -268,7 +261,7 @@ export default function Nav() {
                         {d.label}
                       </span>
                       {d.desc && (
-                        <span className="mt-0.5 text-[12px] leading-snug text-navy/45">
+                        <span className="mt-0.5 text-[12px] leading-snug text-navy/70">
                           {d.desc}
                         </span>
                       )}
@@ -302,7 +295,7 @@ export default function Nav() {
                             {item.groups
                               ? item.groups.map((group) => (
                                   <div key={group.heading} className="flex flex-col">
-                                    <p className="mt-2 mb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-navy/45">
+                                    <p className="mt-2 mb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-navy/70">
                                       {group.heading}
                                     </p>
                                     {group.items.map(renderItem)}
@@ -326,17 +319,6 @@ export default function Nav() {
                   </div>
                 );
               })}
-
-              {/* Blog — mobile only (sits in desktop CTA area on lg) */}
-              <Link prefetch={false}
-                href="/news/"
-                className={`block py-4 text-[16px] font-medium transition-colors ${
-                  isActive("/news") ? "text-magenta" : "text-navy/80 active:text-navy"
-                }`}
-                onClick={() => setMenuOpen(false)}
-              >
-                Blog
-              </Link>
             </nav>
 
             <div className="mt-5 border-t border-navy/10 pt-5">

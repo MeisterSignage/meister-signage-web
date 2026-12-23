@@ -17,13 +17,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const fixed: Entry[] = [
     /* Core */
-    { date: "2026-12-07", url: "/",                                   priority: 1.0, cf: "weekly" },
+    { date: "2026-12-23", url: "/",                                   priority: 1.0, cf: "weekly" },
     { date: "2026-12-07", url: "/digital-signage-schweiz",            priority: 1.0, cf: "weekly" },
 
     /* Money pages */
     { date: "2026-10-07", url: "/digital-signage-kaufen",             priority: 0.9, cf: "monthly" },
     { url: "/digital-signage-mieten",             priority: 0.9, cf: "monthly" },
-    { date: "2026-10-07", url: "/was-kostet-digital-signage-schweiz", priority: 0.8, cf: "monthly" },
+    { date: "2026-12-23", url: "/was-kostet-digital-signage-schweiz", priority: 0.8, cf: "monthly" },
     { url: "/digital-signage-wie-red-bull",       priority: 0.7, cf: "monthly" },
     { url: "/digital-signage-anbieter-vergleich", priority: 0.8, cf: "monthly" },
     /* /preise: noch nicht öffentlich — zum Go-live hier eintragen. */
@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/wissen",                             priority: 0.7, cf: "monthly" },
 
     /* Editorial / company */
+    { date: "2026-12-23", url: "/projekte",       priority: 0.8, cf: "monthly" },
     { url: "/news",                               priority: 0.7, cf: "weekly" },
     { url: "/ueber-uns",                          priority: 0.6, cf: "yearly" },
     { url: "/kontakt",                            priority: 0.8, cf: "yearly" },

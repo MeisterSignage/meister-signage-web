@@ -28,7 +28,7 @@ const NOISE =
 function FAQAccordion({ faqs }: { faqs: { question: string; answer: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <div className="divide-y" style={{ borderColor: "rgba(26,39,68,0.09)" }}>
+    <div className="divide-y divide-navy/10">
       {faqs.map((faq, i) => {
         const isOpen = open === i;
         return (
@@ -174,7 +174,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
             {(page.dateModified || page.datePublished) && (
               <p
                 className="mb-10 text-sm"
-                style={{ color: "rgba(156,163,175,0.7)" }}
+                style={{ color: "rgba(209,213,219,0.85)" }}
               >
                 Zuletzt aktualisiert: {formatMonthYearDE(page.dateModified ?? page.datePublished)}
               </p>
@@ -437,7 +437,7 @@ export default function WissenPageContent({ page }: { page: WissenPage }) {
             </div>
             <p
               className="mt-2 text-[12px] tracking-wide"
-              style={{ color: "rgba(156,163,175,0.5)" }}
+              style={{ color: "rgba(209,213,219,0.85)" }}
             >
               Unverbindlich · Antwort in der Regel innerhalb eines Werktages · Persönliche Beratung
             </p>

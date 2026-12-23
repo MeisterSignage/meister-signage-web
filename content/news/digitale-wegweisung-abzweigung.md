@@ -1,6 +1,7 @@
 ---
 title: "Ein guter Wegweiser steht vor der Abzweigung"
 description: "Ein Wegweiser hilft am meisten, bevor jemand falsch abbiegt."
+seoDescription: "Digitale Wegweisung hilft dort, wo Besucher sich entscheiden müssen. Worauf es bei Aufstellort, Raumbezeichnung und Gestaltung ankommt."
 date: "2026-10-27T08:00:00.000Z"
 category: "Digitale Stele"
 image: "/images/blog/digitale-wegweisung-abzweigung/1.webp"

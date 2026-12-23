@@ -66,9 +66,27 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
     }
   }, [step]);
   useEffect(() => {
-    const model = new URLSearchParams(window.location.search).get("modell");
+    const params = new URLSearchParams(window.location.search);
+    const model = params.get("modell");
     const select = formRef.current?.elements.namedItem("kaufmodell");
     if (select instanceof HTMLSelectElement && PURCHASE_PRODUCTS.some(p => p.model === model)) select.value = model!;
+
+    /* Übernahme aus dem Kostenrechner: nur bekannte Modelle und Zahlen, kein freier Text */
+    const anzahl = Number(params.get("anzahl"));
+    const monate = Number(params.get("monate"));
+    const message = formRef.current?.elements.namedItem("nachricht");
+    if (
+      message instanceof HTMLTextAreaElement && !message.value &&
+      PURCHASE_PRODUCTS.some(p => p.model === model) &&
+      Number.isInteger(anzahl) && anzahl >= 1 && anzahl <= 50 &&
+      Number.isInteger(monate) && monate >= 1 && monate <= 36
+    ) {
+      const miete = params.get("art") === "miete";
+      message.value = miete
+        ? `Ich interessiere mich für die Miete von ${anzahl} × ${model} für ${monate} ${monate === 1 ? "Monat" : "Monate"}.\n\nEinsatzort und Inhalt: `
+        : `Ich interessiere mich für den Kauf von ${anzahl} × ${model}.\n\nEinsatzort und Inhalt: `;
+      if (miete) setIsRental(true);
+    }
   }, []);
   function moveTo(next: number) {
     if (next === 0) pendingFocus.current = "nachricht";
@@ -276,7 +294,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
                 />
 
                 <div>
-                  <p className="text-sm font-semibold text-magenta" aria-live="polite">Schritt {step + 1} von 3 · {["Ihr Vorhaben", "Ihr Kontakt", "Prüfen & senden"][step]}</p>
+                  <p className="text-sm font-bold text-navy" aria-live="polite">Schritt {step + 1} von 3 · {["Ihr Vorhaben", "Ihr Kontakt", "Prüfen & senden"][step]}</p>
                   <h3 ref={headingRef} tabIndex={-1} className="mt-2 scroll-mt-24 text-2xl font-semibold text-navy focus:outline-none">{["Was planen Sie?", "Wie erreichen wir Sie?", "Ist alles richtig?"][step]}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-cgray">Ihre Angaben bleiben beim Vor- und Zurückgehen erhalten. Erst mit „Anfrage senden“ werden sie übermittelt. Die Anfrage ist unverbindlich.</p>
                 </div>
