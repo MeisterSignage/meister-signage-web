@@ -43,7 +43,7 @@ export default function NotFound() {
       <div className="relative mx-auto flex max-w-[1200px] flex-col items-center justify-center px-6 py-24 text-center md:min-h-[60vh] md:px-10 lg:min-h-[65vh]">
         <span
           className="mb-8 text-[11px] font-bold uppercase tracking-[0.18em]"
-          style={{ color: "rgba(254,1,154,0.9)" }}
+          style={{ color: "var(--gold)" }}
         >
           Fehler 404
         </span>

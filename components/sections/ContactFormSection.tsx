@@ -85,7 +85,12 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
       message.value = miete
         ? `Ich interessiere mich für die Miete von ${anzahl} × ${model} für ${monate} ${monate === 1 ? "Monat" : "Monate"}.\n\nEinsatzort und Inhalt: `
         : `Ich interessiere mich für den Kauf von ${anzahl} × ${model}.\n\nEinsatzort und Inhalt: `;
-      if (miete) setIsRental(true);
+      if (miete) {
+        const product = PURCHASE_PRODUCTS.find(p => p.model === model)!;
+        setIsRental(true);
+        setDevice(`${product.model} (${parseInt(product.size, 10)} Zoll)`);
+        setRentalCount(String(anzahl));
+      }
     }
   }, []);
   function moveTo(next: number) {
@@ -120,6 +125,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
   }
   const [isRental, setIsRental] = useState(rental);
   const [device, setDevice] = useState("");
+  const [rentalCount, setRentalCount] = useState("");
   const [state, setState] = useState<FormState>("idle");
   const [errors, setErrors] = useState<FieldErrors>({});
   const [datenschutz, setDatenschutz] = useState(false);
@@ -198,6 +204,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
         form.reset();
         setDatenschutz(false);
         setDevice("");
+        setRentalCount("");
       } else {
         trackForm("lead_form_error", { error_type: "server" });
         setState("error");
@@ -355,7 +362,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
                     </div>
                     <div>
                       <label htmlFor={`${id}-anzahl`} className="mb-1 block text-sm font-semibold text-navy">Anzahl Geräte</label>
-                      <input id={`${id}-anzahl`} name="mietanzahl" type="number" min="1" step="1" placeholder="z. B. 2" onChange={() => clearError("mietanzahl")} aria-invalid={!!errors.mietanzahl} aria-describedby={errors.mietanzahl ? `${id}-anzahl-err` : undefined} className={errors.mietanzahl ? inputInvalid : inputNormal} />
+                      <input id={`${id}-anzahl`} name="mietanzahl" type="number" min="1" step="1" placeholder="z. B. 2" value={rentalCount} onChange={(e) => { setRentalCount(e.target.value); clearError("mietanzahl"); }} aria-invalid={!!errors.mietanzahl} aria-describedby={errors.mietanzahl ? `${id}-anzahl-err` : undefined} className={errors.mietanzahl ? inputInvalid : inputNormal} />
                       {errors.mietanzahl && <p id={`${id}-anzahl-err`} role="alert" className="text-sm text-red-600">{errors.mietanzahl}</p>}
                     </div>
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

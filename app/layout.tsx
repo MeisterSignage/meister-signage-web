@@ -110,6 +110,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="de-CH" className={lato.variable}>
       <head>
+        {/* Ohne JavaScript bleiben Einblend-Animationen sonst unsichtbar */}
+        <noscript><style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style></noscript>
         {/* Global structured data — one canonical business entity, WebSite, Person */}
         <JsonLd schema={organizationSchema as Record<string, unknown>} />
         <JsonLd schema={websiteSchema as Record<string, unknown>} />

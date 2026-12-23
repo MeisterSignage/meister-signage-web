@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { CONTACT } from "@/lib/contact";
 import { PURCHASE_PRODUCTS, formatCHF } from "@/lib/purchase-products";
 import { EINRICHTUNG, LIZENZ_PRO_JAHR, berechne } from "@/lib/kostenrechner";
 import { RENTAL_PACKAGES } from "@/lib/rental-pricing";
@@ -18,9 +20,15 @@ export default function HomeProjectOverview() {
           <p className="mt-4 leading-relaxed text-cgray">
             Ob Tagesmenü, Besucherinformation oder Schaufensterwerbung: Wir klären zuerst Ihre Aufgabe. Darauf stimmen wir Display, Player und Software ab und bereiten die Einrichtung vor.
           </p>
-          <p className="mt-4 leading-relaxed text-cgray">
-            Für eine erste Einschätzung genügen Einsatzort, gewünschter Inhalt und ungefährer Starttermin.
-          </p>
+          <div className="mt-6 flex items-center gap-4">
+            <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-navy/10">
+              <Image src="/images/Chris-Meister.webp" alt="" width={600} height={720} className="absolute left-1/2 top-0 w-[92px] max-w-none -translate-x-1/2" />
+            </span>
+            <p className="text-[15px] leading-relaxed text-cgray">
+              <strong className="text-navy">Sie sprechen direkt mit {CONTACT.name}.</strong><br />
+              <a href={`tel:${CONTACT.phone}`} className="inline-block py-1 font-bold text-navy underline underline-offset-4">{CONTACT.phoneDisplay}</a>
+            </p>
+          </div>
           <Link prefetch={false} href="/digital-signage-schweiz/" className="mt-5 inline-block font-bold text-navy underline underline-offset-4 hover:text-magenta">
             Checkliste für Planung und Installation
           </Link>
@@ -36,6 +44,7 @@ export default function HomeProjectOverview() {
                 <Zeile label="Gerät" wert={formatCHF(kauf.price)} />
                 <Zeile label="Standardeinrichtung" wert={formatCHF(EINRICHTUNG)} />
                 <Zeile label="Software pro Jahr" wert={`ab ${formatCHF(LIZENZ_PRO_JAHR)}`} />
+                <Zeile label="Wandhalterung" wert="separat" />
               </dl>
             </div>
             <div className="rounded-[18px] border border-navy/10 bg-white p-6 md:p-7">

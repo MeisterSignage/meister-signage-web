@@ -253,7 +253,7 @@ export default function DigitalSignageMietenContent() {
           >
             <span
               className="mb-6 inline-block text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(254,1,154,0.9)" }}
+              style={{ color: "var(--gold)" }}
             >
               Digital Signage mieten
             </span>

@@ -22,34 +22,6 @@ import kostenFaq from "@/content/site/kosten-faq.json";
 import { RENTAL_PACKAGES as SPARK_RENTALS, RENTAL_FOOTNOTE, RENTAL_INCLUDED } from "@/lib/rental-pricing";
 
 
-const BUY_PRICES = [
-  {
-    model: "Spark 3",
-    size: '32" Full HD',
-    price: "CHF 1'399",
-    suitedFor: "Menüboards und Empfang",
-  },
-  {
-    model: "Spark 4",
-    size: '43" 4K UHD',
-    price: "CHF 1'599",
-    suitedFor: "Gastronomie und Retail",
-  },
-  {
-    model: "Spark 5",
-    size: '50" 4K UHD',
-    price: "CHF 1'699",
-    badge: "Empfehlung",
-    suitedFor: "Grössere Innenflächen; Schaufenster nur nach Lichtprüfung",
-  },
-  {
-    model: "Spark Q+",
-    size: '33" quadratisch Full HD',
-    price: "CHF 1'799",
-    suitedFor: "Spezialinstallationen",
-  },
-];
-
 const PAGE_FAQS = kostenFaq.items;
 
 const EXAMPLE_CALCULATIONS = [
@@ -191,7 +163,7 @@ export default function WasKostetDigitalSignagePage() {
           <div className="z-10 max-w-3xl">
             <span
               className="mb-6 inline-block text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(254,1,154,0.9)" }}
+              style={{ color: "var(--gold)" }}
             >
               Digital Signage Kosten Schweiz
             </span>
@@ -267,6 +239,8 @@ export default function WasKostetDigitalSignagePage() {
         />
       </section>
 
+      <CostCalculatorSection />
+
       {/* 2 — Kurzantwort */}
       <PricingQuickAnswerSection
         title="Digital Signage Kosten – die Kurzantwort"
@@ -289,8 +263,6 @@ export default function WasKostetDigitalSignagePage() {
           },
         ]}
       />
-
-      <CostCalculatorSection />
 
       {/* 2b — Preisübersicht als semantische Tabelle (AI-parsebar) */}
       <section className="w-full bg-white">
@@ -336,66 +308,6 @@ export default function WasKostetDigitalSignagePage() {
         </div>
       </section>
 
-      {/* 3 — Kaufpreise (premium card grid statt klassischer Preistabelle) */}
-      <section className="w-full bg-offwhite">
-        <div className="section-inner">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
-            <span className="eyebrow">Kaufen</span>
-            <h2 className="mb-4 mt-2 text-[clamp(2rem,3.2vw,2.8rem)] font-light leading-[1.06] tracking-tight text-navy">
-              Digital Signage kaufen – Preisübersicht
-            </h2>
-            <p className="mx-auto max-w-lg text-[16px] leading-relaxed text-cgray">
-              Beim Kauf gehört das Display Ihnen. Das lohnt sich vor allem bei langfristigem Einsatz, mehreren Standorten oder wenn Sie volle Eigentümerschaft bevorzugen.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {BUY_PRICES.map((p) => (
-              <div
-                key={p.model}
-                className="relative flex flex-col overflow-hidden rounded-[20px] bg-white p-7 transition-all duration-200"
-                style={{
-                  boxShadow: "0 2px 20px rgba(26,39,68,0.07), 0 0 0 1px rgba(26,39,68,0.055)",
-                }}
-              >
-                {p.badge && (
-                  <span
-                    className="absolute right-5 top-5 rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-[0.14em] text-white"
-                    style={{ background: "var(--navy)" }}
-                  >
-                    {p.badge}
-                  </span>
-                )}
-
-                <div className="h-px w-8 bg-gold/60" />
-
-                <p className="mt-5 text-[22px] font-black tracking-tight text-navy">{p.model}</p>
-                <p className="mt-1 text-[13px] text-cgray">{p.size}</p>
-
-                <div className="mt-5">
-                  <span className="text-[26px] font-light tracking-tight text-navy">{p.price}</span>
-                  <span className="ml-2 text-[12px] text-cgray">einmalig</span>
-                </div>
-
-                <p className="mt-5 flex-1 text-[13px] leading-relaxed text-cgray">{p.suitedFor}</p>
-
-                <Link
-                  href="/kontakt/"
-                  className="mt-6 inline-flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.1em] text-magenta hover:text-navy transition-colors duration-150"
-                >
-                  Anfragen
-                  <ArrowRight className="h-3 w-3" strokeWidth={2.5} />
-                </Link>
-              </div>
-            ))}
-          </div>
-
-          <p className="mt-6 text-center text-[12px] text-cgray">
-            Es wird keine MWST verrechnet. Einrichtung und Softwarelizenz beim Kauf separat. Lieferung auf Anfrage, Abholung möglich. Einen späteren Wechsel von Miete auf Kauf und eine mögliche Anrechnung vereinbaren wir individuell.
-          </p>
-        </div>
-      </section>
-
       {/* 4 — Mietpreise */}
       <RentalPackagesSection
         eyebrow="Mieten"
@@ -421,20 +333,9 @@ export default function WasKostetDigitalSignagePage() {
           { label: "Halterung und Betreuung", values: ["Umfang gemäss Offerte", "Wandhalterung und persönliche Betreuung enthalten"] },
         ],
         note: "Keine vollständige Gesamtkostenrechnung: Lieferung, Montage vor Ort, Zubehör und individuelle Inhalte kommen je nach Projekt hinzu. Beim Kauf fällt die Softwarelizenz auch in Folgejahren an. Alle Preise in CHF. Meister Signage ist nicht mehrwertsteuerpflichtig. Es wird keine MWST ausgewiesen oder verrechnet.",
-        links: [{ label: "Spark-Modelle vergleichen", href: "/digital-signage-kaufen/#vergleich" }, { label: "Mietlaufzeiten vergleichen", href: "/digital-signage-mieten/" }],
+        links: [{ label: "Spark-Modelle vergleichen", href: "/digital-signage-kaufen/#vergleich" }, { label: "Mietlaufzeiten vergleichen", href: "/digital-signage-mieten/" }, { label: "Strombedarf berechnen", href: "/wissen/digital-signage-nachhaltigkeit/" }],
       }} />
 
-      <ComparisonSection comparison={{
-        title: "Spark 3 über 12, 24 und 36 Monate: eine Planungsrechnung",
-        intro: "Verglichen werden dieselbe Hardware und die zentrale Software. Zubehör, Betreuung und Projektleistungen müssen zusätzlich mit gleichem Umfang kalkuliert werden.",
-        columns: ["Kauf: Gerät + Einrichtung + Lizenz", "Miete: Szenario mit CHF 119 pro Monat"],
-        rows: [12, 24, 36].map((months) => ({
-          label: `${months} Monate`,
-          values: [`Ab CHF ${(1399 + 149 + 180 * months / 12).toLocaleString("de-CH")}`, `CHF ${(SPARK_RENTALS[0].monthlyPrices[12] * months).toLocaleString("de-CH")}`],
-        })),
-        note: "Annahmen: Kauf CHF 1’399, einmalige Einrichtung CHF 149 und Lizenz ab CHF 180 pro Jahr. Die Mietrate von CHF 119 gilt für 12 Monate; die Werte für 24 und 36 Monate unterstellen unveränderte Anschlusskonditionen und sind kein verbindliches Verlängerungsangebot. Miete enthält Wandhalterung und persönliche Betreuung; beim Kauf sind diese gemäss Offerte zusätzlich zu berücksichtigen. Lieferung, Montage, individuelle Inhalte, Reparaturen und Strom fehlen in beiden Summen. Daher kein pauschaler Amortisationszeitpunkt. Es wird keine MWST verrechnet.",
-        links: [{ label: "Mietlaufzeiten und Umfang", href: "/digital-signage-mieten/" }, { label: "Strombedarf berechnen", href: "/wissen/digital-signage-nachhaltigkeit/" }],
-      }} />
       <BuyVsRentSection
         eyebrow="Kaufen oder mieten"
         title="Welche Variante lohnt sich für Ihren Betrieb?"

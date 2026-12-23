@@ -6,8 +6,14 @@
       "titel": "Regionale Erlebnisse, direkt im Hotel entdeckt",
       "text": "Drei freistehende Displays zeigten Hotelgästen Ausflüge, Aktivitäten und Mietangebote aus der Region, mit Bildern, kurzen Informationen und QR-Codes.",
       "fakten": [
-        { "label": "Einsatz", "wert": "Mehrmonatige Miete" },
-        { "label": "Displays", "wert": "3 Screens als Gruppe" }
+        {
+          "label": "Einsatz",
+          "wert": "Mehrmonatige Miete"
+        },
+        {
+          "label": "Displays",
+          "wert": "3 Screens als Gruppe"
+        }
       ],
       "bild": "/images/projekte/chedi/regionale-angebote.jpg",
       "alt": "Drei freistehende Displays mit regionalen Ausflugsangeboten im The Chedi Andermatt",
@@ -17,11 +23,17 @@
     {
       "slug": "elevendance-hotel-session-schweizerhof",
       "ort": "Hotel Schweizerhof Luzern",
-      "titel": "Drei Screens, ein durchgehendes Bild",
+      "titel": "Drei Screens, gemeinsam oder einzeln bespielt",
       "text": "Für die elevendance Hotel Session bespielten wir drei Displays als gemeinsame Wall und im selben Ablauf wieder mit einzelnen Sequenzen.",
       "fakten": [
-        { "label": "Anlass", "wert": "elevendance Hotel Session, Oktober 2025" },
-        { "label": "Leistung", "wert": "Aufbau, Planung und Organisation der Inhalte" }
+        {
+          "label": "Anlass",
+          "wert": "elevendance Hotel Session, Oktober 2025"
+        },
+        {
+          "label": "Rolle",
+          "wert": "Partner der Veranstaltung, Aufbau und Inhalte"
+        }
       ],
       "bild": "/images/projekte/elevendance/einzelinhalte.jpg",
       "alt": "Drei Displays mit unterschiedlichen Sequenzen an der elevendance Hotel Session im Hotel Schweizerhof Luzern",
@@ -34,12 +46,19 @@
       "titel": "Zuerst im Alltag getestet, dann gekauft",
       "text": "Ein 50-Zoll-Display zeigt, welche Abteilung auf welchem Stockwerk zu finden ist. Mitarbeitende aktualisieren die Angaben selbst.",
       "fakten": [
-        { "label": "Display", "wert": "Spark 5, 50 Zoll, Hochformat" },
-        { "label": "Vorgehen", "wert": "Test über die Sommerferien, danach Kauf" }
+        {
+          "label": "Display",
+          "wert": "Spark 5, 50 Zoll, Hochformat"
+        },
+        {
+          "label": "Vorgehen",
+          "wert": "Test über die Sommerferien, danach Kauf"
+        }
       ],
-      "bild": "/images/projekte/gemeinde/besucherinformation.jpg",
+      "bild": "/images/projekte/gemeinde/empfang.jpg",
       "alt": "Wanddisplay mit Besucherinformation im Eingangsbereich eines Gemeindehauses",
-      "fokus": "50% 30%"
+      "fokus": "50% 50%",
+      "zitat": "habe mich bei der Beratung sehr wohl gefühlt"
     },
     {
       "slug": "ai-in-marketing-event-displays",
@@ -47,8 +66,14 @@
       "titel": "Vier Displays für eine Konferenz",
       "text": "Digitale Programmanzeigen an den Räumen der AI in Marketing Konferenz. Nach Ausfällen von Speakern passte das Veranstaltungsteam das Programm kurzfristig an.",
       "fakten": [
-        { "label": "Displays", "wert": "3 × Spark 4, 1 × Spark 5" },
-        { "label": "Leistung", "wert": "Lieferung, Installation und Aufbau" }
+        {
+          "label": "Displays",
+          "wert": "3 × Spark 4, 1 × Spark 5"
+        },
+        {
+          "label": "Leistung",
+          "wert": "Lieferung, Installation und Aufbau"
+        }
       ],
       "bild": "/images/projekte/ai-in-marketing/eingang-dartmouth.jpg",
       "alt": "Display mit dem Konferenzprogramm neben einem Saaleingang im The Circle in Zürich",
@@ -60,8 +85,14 @@
       "titel": "Eine Bühne für Culinary Heights",
       "text": "Freistehende Displays im Hochformat stellten den kulinarischen Anlass und die beteiligten Köche vor. Meister Signage war Screen-Sponsor.",
       "fakten": [
-        { "label": "Anlass", "wert": "Culinary Heights, März 2025" },
-        { "label": "Rolle", "wert": "Screen-Sponsoring" }
+        {
+          "label": "Anlass",
+          "wert": "Culinary Heights, März 2025"
+        },
+        {
+          "label": "Rolle",
+          "wert": "Screen-Sponsoring"
+        }
       ],
       "bild": "/images/projekte/culinary-heights/event.jpg",
       "alt": "Freistehendes Display während Culinary Heights im The Chedi Andermatt",
@@ -73,8 +104,14 @@
       "titel": "Begrüssung und Programm am Saaleingang",
       "text": "Am Energieversorger ICT Symposium wechselten sich Begrüssung und Tagesprogramm auf einem freistehenden Display vor dem Konferenzraum ab.",
       "fakten": [
-        { "label": "Anlass", "wert": "Energieversorger ICT Symposium, Juni 2025" },
-        { "label": "Leistung", "wert": "Aufbau und Organisation der Inhalte" }
+        {
+          "label": "Anlass",
+          "wert": "Energieversorger ICT Symposium, Juni 2025"
+        },
+        {
+          "label": "Leistung",
+          "wert": "Aufbau und Organisation der Inhalte"
+        }
       ],
       "bild": "/images/projekte/connect-com/begruessung.jpg",
       "alt": "Digitale Begrüssung neben dem Konferenzraum am Energieversorger ICT Symposium",

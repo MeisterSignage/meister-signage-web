@@ -11,15 +11,15 @@ type Props = {
 };
 
 /**
- * ProjekteSection — echte Projekte mit Originalfotos statt Symbolbildern.
+ * ProjekteSection — echte Projekte mit Originalfotos.
  * Varianten: ein Projekt (breite Karte) / mehrere Projekte (Raster).
  * Ohne Projekte wird nichts gerendert.
  */
 export default function ProjekteSection({
   projekte,
   eyebrow = "Projekte",
-  title = "So sieht das im Einsatz aus.",
-  subtitle = "Originalaufnahmen aus unseren Projekten, keine Symbolbilder.",
+  title = "Projekte aus der Praxis.",
+  subtitle = "Originalaufnahmen aus unseren Projekten.",
   white = false,
 }: Props) {
   if (projekte.length === 0) return null;

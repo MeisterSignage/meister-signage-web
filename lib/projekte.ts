@@ -16,6 +16,8 @@ export type Projekt = {
   /** object-position des Bildausschnitts */
   fokus?: string;
   video?: string;
+  /** Wörtliches Zitat aus der veröffentlichten Kundenrückmeldung */
+  zitat?: string;
 };
 
 export const PROJEKTE: Projekt[] = data.items;
@@ -27,11 +29,12 @@ const CIRCLE = "ai-in-marketing-event-displays";
 const CULINARY = "culinary-heights-chedi-displays";
 const CONNECT = "connect-com-energieversorger-symposium";
 
-export const HOME_PROJEKTE = [CHEDI, GEMEINDE, CIRCLE];
+export const HOME_PROJEKTE = [CHEDI, SCHWEIZERHOF, GEMEINDE];
+export const UEBER_UNS_PROJEKTE = [GEMEINDE, CIRCLE, CULINARY];
 
 /** Passende Projekte je Landingpage (`typ/slug`). Ohne Eintrag erscheint keine Sektion. */
 const SEITEN: Record<string, string[]> = {
-  "branchen/hotellerie": [CHEDI, SCHWEIZERHOF, CULINARY],
+  "branchen/hotellerie": [SCHWEIZERHOF, CULINARY, CHEDI],
   "branchen/events": [CIRCLE, SCHWEIZERHOF, CONNECT],
   "branchen/unternehmen": [GEMEINDE, CONNECT, CIRCLE],
   "loesungen/digitaler-empfang": [GEMEINDE, CONNECT, CHEDI],

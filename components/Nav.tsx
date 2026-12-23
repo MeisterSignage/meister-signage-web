@@ -83,6 +83,7 @@ const navItems: NavItem[] = [
 export default function Nav() {
   const [menuOpen,   setMenuOpen]   = useState(false);
   const [mobileOpen, setMobileOpen] = useState<string | null>(null);
+  const [openMenu,   setOpenMenu]   = useState<string | null>(null);
   const pathname = usePathname();
 
   const isActive = (href: string) =>
@@ -131,23 +132,37 @@ export default function Nav() {
               : "w-[260px]";
 
             return (
-              <div key={item.href} className="group relative">
+              <div
+                key={item.href}
+                className="group relative flex items-center"
+                onKeyDown={(e) => { if (e.key === "Escape") setOpenMenu(null); }}
+                onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpenMenu(null); }}
+              >
                 <Link prefetch={false}
                   href={item.href}
-                  className={`flex items-center gap-1 text-[14px] font-medium xl:text-[15px] xl:tracking-wide transition-colors duration-150 ${
+                  className={`text-[14px] font-medium xl:text-[15px] xl:tracking-wide transition-colors duration-150 ${
                     isActive(item.href) ? "text-magenta" : "text-navy/80 hover:text-navy"
                   }`}
                 >
                   {item.label}
+                </Link>
+                <button
+                  type="button"
+                  aria-expanded={openMenu === item.href}
+                  aria-label={`Untermenü ${item.label}`}
+                  onClick={() => setOpenMenu(openMenu === item.href ? null : item.href)}
+                  className="-mr-2 flex h-11 w-7 items-center justify-center text-navy/60"
+                >
                   <ChevronDown
-                    className="h-3.5 w-3.5 transition-transform duration-200 group-hover:rotate-180 text-navy/40"
+                    className={`h-3.5 w-3.5 transition-transform duration-200 group-hover:rotate-180 ${openMenu === item.href ? "rotate-180" : ""}`}
                     strokeWidth={2}
                   />
-                </Link>
+                </button>
 
                 {/* Dropdown — grouped mega-menu, 2-col, or single column */}
                 <div
-                  className={`invisible absolute left-0 top-[calc(100%+8px)] z-20 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${widthClass}`}
+                  className={`absolute left-0 top-full z-20 pt-2 transition-all duration-150 group-hover:visible group-hover:opacity-100 ${openMenu === item.href ? "visible opacity-100" : "invisible opacity-0"} ${widthClass}`}
+                  onClick={() => setOpenMenu(null)}
                   style={{ filter: "drop-shadow(0 8px 32px rgba(26,39,68,0.13))" }}
                 >
                   <div className="overflow-hidden rounded-[14px] border border-navy/8 bg-white p-3">

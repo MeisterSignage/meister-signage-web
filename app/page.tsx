@@ -78,7 +78,8 @@ export default function Home() {
       <ProjekteSection
         white
         projekte={getProjekte(HOME_PROJEKTE)}
-        title="So sieht Digital Signage im Alltag aus."
+        title="Vom Hotel bis zum Gemeindehaus."
+        subtitle="Originalaufnahmen aus einer mehrmonatigen Hotelmiete, einem Anlass und einer festen Installation."
       />
       <HomeProjectOverview />
       <DisplayPurchaseSection />

@@ -3,10 +3,10 @@ import Link from "next/link";
 /* Branchen-Kacheln aus content/site/homepage-industries.json — via CMS editierbar. */
 import industriesData from "@/content/site/homepage-industries.json";
 
-type Industry = { title: string; description: string; href: string; imageSrc?: string; fokus?: string };
+type Industry = { title: string; description: string; href: string; imageSrc?: string; fokus?: string; visualisierung?: boolean };
 const industries: Industry[] = industriesData.items;
 
-function IndustryCard({ title, description, href, imageSrc, fokus, className = "", large = false }: Industry & { className?: string; large?: boolean }) {
+function IndustryCard({ title, description, href, imageSrc, fokus, visualisierung, className = "", large = false }: Industry & { className?: string; large?: boolean }) {
   return (
     <div className={`group relative overflow-hidden rounded-[18px] bg-[#111d38] ${className}`}>
       {imageSrc && (
@@ -20,6 +20,7 @@ function IndustryCard({ title, description, href, imageSrc, fokus, className = "
         />
       )}
       <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(4,8,20,0.94)_0%,rgba(4,8,20,0.72)_38%,rgba(4,8,20,0.05)_75%)]" aria-hidden="true" />
+      {visualisierung && <span className="absolute right-4 top-4 rounded-full bg-navy px-3 py-1 text-xs text-white">Visualisierung</span>}
       <div className={`absolute inset-x-0 bottom-0 ${large ? "p-6 md:p-8" : "p-6"}`}>
         <h3 className="text-white">
           <Link prefetch={false} href={href} className="after:absolute after:inset-0 group-hover:underline group-hover:underline-offset-4">{title}</Link>

@@ -4,13 +4,15 @@
       "title": "Retail & Fashion",
       "description": "Kollektionen und Aktionen direkt am Verkaufspunkt zeigen.",
       "href": "/branchen/retail/",
-      "imageSrc": "/images/products/Schuhladen-Meister-Signage.webp"
+      "imageSrc": "/images/products/Schuhladen-Meister-Signage.webp",
+      "visualisierung": true
     },
     {
       "title": "Gastronomie",
       "description": "Menüs, Preise und Tagesangebote laufend aktuell halten.",
       "href": "/branchen/gastronomie/",
-      "imageSrc": "/images/products/Restaurant-Meister-Signage.webp"
+      "imageSrc": "/images/products/Restaurant-Meister-Signage.webp",
+      "visualisierung": true
     },
     {
       "title": "Hotels & Empfang",
@@ -21,15 +23,17 @@
     },
     {
       "title": "Unternehmen & Empfang",
-      "description": "Besucher begrüssen und durchs Haus führen.",
+      "description": "Besucher begrüssen und durchs Haus führen, hier in einem Gemeindehaus.",
       "href": "/branchen/unternehmen/",
-      "imageSrc": "/images/products/Unternehmen-Empfang.webp"
+      "imageSrc": "/images/projekte/gemeinde/empfang.jpg",
+      "fokus": "50% 60%"
     },
     {
       "title": "Events & Messen",
-      "description": "Programm, Wegweisung und Sponsoren kurzfristig anpassen.",
+      "description": "Programm und Wegweisung kurzfristig anpassen, hier im The Circle in Zürich.",
       "href": "/branchen/events/",
-      "imageSrc": "/images/products/Events-Meister-Signage.webp"
+      "imageSrc": "/images/projekte/ai-in-marketing/programm-dartmouth.jpg",
+      "fokus": "50% 8%"
     }
   ]
 }

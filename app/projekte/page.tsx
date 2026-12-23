@@ -12,7 +12,7 @@ import { PROJEKTE } from "@/lib/projekte";
 const PAGE_URL = "https://www.meister-signage.ch/projekte/";
 const TITLE = "Digital Signage Projekte Schweiz | Meister Signage";
 const DESCRIPTION =
-  "Displays im Einsatz: The Chedi Andermatt, Hotel Schweizerhof Luzern, The Circle Zürich und ein Gemeindehaus. Projekte mit Originalfotos und Eckdaten.";
+  "Projekte und Einsätze im The Chedi Andermatt, im Hotel Schweizerhof Luzern, im The Circle Zürich und in einem Gemeindehaus. Mit Originalfotos und Eckdaten.";
 const OG = "/images/projekte/elevendance/display-wall.jpg";
 
 export const metadata: Metadata = {
@@ -35,14 +35,14 @@ export default function ProjektePage() {
 
       <section className="hero-dark on-dark">
         <div className="hero-photo" aria-hidden="true">
-          <Image src="/images/projekte/chedi/regionale-angebote.jpg" alt="" fill fetchPriority="high" sizes="(max-width: 1023px) 100vw, 60vw" className="object-cover" style={{ objectPosition: "50% 47%" }} />
+          <Image src="/images/projekte/culinary-heights/event.jpg" alt="" fill fetchPriority="high" sizes="(max-width: 1023px) 100vw, 60vw" className="object-cover" style={{ objectPosition: "70% 40%" }} />
         </div>
         <div className="section-inner relative">
-          <div className="max-w-xl">
+          <div className="max-w-xl lg:max-w-[440px]">
             <span className="eyebrow">Projekte</span>
-            <h1 className="hero-headline">Digital Signage im echten Einsatz</h1>
+            <h1 className="hero-headline">Projekte mit Digital Signage</h1>
             <p className="mt-5 text-lg leading-relaxed text-white/85">
-              Hotels, Konferenzen und öffentliche Gebäude: Hier sehen Sie, wo unsere Displays stehen, welche Aufgabe sie haben und was wir übernommen haben.
+              Von der Konferenz bis zur festen Installation: Hier sehen Sie, wo unsere Displays zum Einsatz kamen, welche Aufgabe sie hatten und was wir übernommen haben.
             </p>
             <Link href="/kontakt/#kontaktformular" className="btn-primary mt-8" data-cta="projekte_hero">Projekt besprechen</Link>
           </div>
@@ -67,7 +67,7 @@ export default function ProjektePage() {
           <div className="mb-10 max-w-2xl">
             <span className="eyebrow">In Bewegung</span>
             <h2 id="projekt-videos" className="heading-max-2 text-navy">Kurze Originalaufnahmen.</h2>
-            <p className="mt-3 text-cgray">Zwei Videos ohne Ton, direkt aus dem Einsatz.</p>
+            <p className="mt-3 text-cgray">Zwei Videos ohne Ton.</p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             {VIDEOS.map((p) => (

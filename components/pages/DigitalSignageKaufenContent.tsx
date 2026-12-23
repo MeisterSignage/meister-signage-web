@@ -217,7 +217,7 @@ export default function DigitalSignageKaufenContent() {
           >
             <span
               className="mb-6 inline-block text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(254,1,154,0.9)" }}
+              style={{ color: "var(--gold)" }}
             >
               Digital Signage kaufen
             </span>
@@ -437,12 +437,12 @@ export default function DigitalSignageKaufenContent() {
                     background: "#eef0f4",
                   }}
                 >
-                  <DisplayFormat model={product.model} size={product.size} />
+                  <div className="mx-auto w-[82%] pt-8"><DisplayFormat model={product.model} size={product.size} /></div>
                   {/* Tag */}
-                  <div className="absolute left-4 top-4">
+                  <div className="absolute left-4 top-3">
                     <span
-                      className="rounded-full px-3 py-1 text-[9px] font-black uppercase tracking-[0.14em] text-white backdrop-blur-sm"
-                      style={{ background: "rgba(254,1,154,0.75)" }}
+                      className="rounded-full px-3 py-1 text-[11px] font-bold text-white"
+                      style={{ background: "var(--navy)" }}
                     >
                       {product.tag}
                     </span>

@@ -83,6 +83,8 @@ export default function CostCalculatorSection() {
                   <Zeile label="Geräte, einmalig" wert={formatCHF(r.geraete)} />
                   <Zeile label="Einrichtung, einmalig" wert={formatCHF(r.einrichtung)} />
                   <Zeile label={`Software, ${r.jahre === 1 ? "1 Jahr" : `${r.jahre} Jahre`}`} wert={`ab ${formatCHF(r.lizenz)}`} />
+                  <Zeile label="Wandhalterung" wert="separat" />
+                  <Zeile label="Betreuung" wert="gemäss Offerte" />
                 </dl>
                 <Link prefetch={false} href={anfrage("kauf")} data-cta="rechner_kauf" className="btn-secondary mt-auto">Kauf anfragen</Link>
               </div>
@@ -95,12 +97,13 @@ export default function CostCalculatorSection() {
                   <Zeile label="Einrichtung" wert="enthalten" />
                   <Zeile label="Software" wert="enthalten" />
                   <Zeile label="Wandhalterung" wert="enthalten" />
+                  <Zeile label="Betreuung" wert="enthalten" />
                 </dl>
                 <Link prefetch={false} href={anfrage("miete")} data-cta="rechner_miete" className="btn-secondary mt-auto">Miete anfragen</Link>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-cgray">
-              Nicht enthalten sind Lieferung, Montage vor Ort und individuelle Inhalte, beim Kauf zusätzlich Zubehör wie die Wandhalterung.
+              Die beiden Summen enthalten nicht denselben Umfang: Beim Kauf kommen Wandhalterung und Betreuung gemäss Offerte dazu. Lieferung, Montage vor Ort und individuelle Inhalte sind in keiner Summe enthalten.
               {monate > 12 && " Für mehr als 12 Monate rechnen wir mit der unveränderten 12-Monats-Rate. Das ist eine Annahme, kein Verlängerungsangebot."}
               {" "}Orientierungswerte in CHF, es wird keine MWST verrechnet. Verbindlich ist Ihre Offerte.
             </p>

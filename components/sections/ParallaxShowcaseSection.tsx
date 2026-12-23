@@ -161,7 +161,7 @@ export default function ParallaxShowcaseSection({
           {eyebrow && (
             <span
               className="mb-5 inline-block text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(254,1,154,0.95)" }}
+              style={{ color: "var(--gold)" }}
             >
               {eyebrow}
             </span>

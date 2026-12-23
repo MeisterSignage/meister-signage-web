@@ -14,6 +14,7 @@ import { breadcrumbSchema } from "@/lib/schema/breadcrumb";
 import { articleSchema } from "@/lib/schema/article";
 import CTASection from "@/components/sections/CTASection";
 import ArticleAuthor from "@/components/ArticleAuthor";
+import { PROJEKTE } from "@/lib/projekte";
 
 const SITE_URL = "https://www.meister-signage.ch";
 
@@ -81,6 +82,8 @@ export default async function NewsDetailPage({
   const ogImage = post.image
     ? `${SITE_URL}${post.image}`
     : `${SITE_URL}/og/meister-signage-og.png`;
+
+  const projekt = PROJEKTE.find((p) => p.slug === post.slug);
 
   return (
     <>
@@ -153,8 +156,19 @@ export default async function NewsDetailPage({
         </div>
       </section>
 
+      {/* Projektfoto: gleicher Ausschnitt wie auf der Projektkarte */}
+      {projekt && (
+        <div className="w-full bg-white">
+          <div className="mx-auto max-w-content px-6 py-8 md:px-10">
+            <div className="relative mx-auto aspect-[4/3] w-full max-w-2xl overflow-hidden rounded-[18px] bg-navy">
+              <Image src={projekt.bild} alt={projekt.alt} fill fetchPriority="high" sizes="(max-width: 720px) 100vw, 672px" className="object-cover" style={{ objectPosition: projekt.fokus }} />
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Featured image */}
-      {post.image && (
+      {post.image && !projekt && (
         <div className="w-full bg-white">
           <div className="mx-auto max-w-content px-6 py-8 md:px-10">
             <div className="relative h-[260px] w-full overflow-hidden rounded-2xl bg-offwhite sm:h-[340px] md:h-[420px]">
@@ -162,7 +176,7 @@ export default async function NewsDetailPage({
                 src={post.image}
                 alt={post.title}
                 fill
-                className={post.category === "Kundenprojekt" ? "object-cover" : "object-contain p-6"}
+                className="object-contain p-6"
                 sizes="(max-width: 1200px) 100vw, 1120px"
           fetchPriority="high"
               />

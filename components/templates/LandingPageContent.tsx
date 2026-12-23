@@ -21,7 +21,7 @@ const BRANCHEN_IMAGES: Record<string, string> = {
   retail:      "/images/products/Schuhladen-Meister-Signage.webp",
   hotellerie:  "/images/projekte/chedi/regionale-angebote.jpg",
   unternehmen: "/images/products/Unternehmen-Empfang.webp",
-  events:      "/images/products/Events-Meister-Signage.webp",
+  events:      "/images/projekte/culinary-heights/event.jpg",
   gesundheit:  "/images/products/Gesundheit-Praxis-Meister-Signage.webp",
 };
 
@@ -37,12 +37,6 @@ const BRANCHEN_PARALLAX: Record<string, { image: string; eyebrow: string; title:
     eyebrow: "Retail & Handel",
     title: "Mehr Aufmerksamkeit. Mehr Wirkung.",
     text: "Digitale Displays inszenieren Produkte, Kampagnen und Markenbotschaften direkt am Point of Sale.",
-  },
-  hotellerie: {
-    image: "/images/products/Sektion-BG-parallax-Hotel.webp",
-    eyebrow: "Hotellerie",
-    title: "Willkommen. Der erste Eindruck zählt.",
-    text: "Digitale Displays verbinden Orientierung, Serviceinformationen und Atmosphäre zu einem stimmigen Gästeerlebnis.",
   },
   events: {
     image: "/images/products/Sektion-BG-parallax-Events.webp",
@@ -209,7 +203,7 @@ export default function LandingPageContent({
           >
             <span
               className="mb-6 inline-block text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: "rgba(254,1,154,0.9)" }}
+              style={{ color: "var(--gold)" }}
             >
               {page.eyebrow}
             </span>

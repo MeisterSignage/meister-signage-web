@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import homepage from "@/content/site/homepage.json";
 
-/** Orte, an denen Displays im Einsatz waren oder sind — jeweils mit Projektbericht belegt. */
+/** Einsatzorte mit Projektbericht. Teils abgeschlossene Anlässe und Mieten, deshalb nicht als laufende Installationen bezeichnen. */
 const EINSATZORTE = [
   { label: "The Chedi Andermatt", href: "/news/chedi-andermatt-regionale-angebote/" },
   { label: "Hotel Schweizerhof Luzern", href: "/news/elevendance-hotel-session-schweizerhof/" },
@@ -22,7 +22,7 @@ export default function HomeHeroSection() {
         <div className="hero-photo">
           <Image
             src="/images/projekte/elevendance/display-wall.jpg"
-            alt="Drei Displays zeigen gemeinsam ein Bergpanorama im Hotel Schweizerhof Luzern"
+            alt="Drei Displays zeigen gemeinsam ein Bergpanorama an der elevendance Hotel Session im Hotel Schweizerhof Luzern"
             fill
             preload
             fetchPriority="high"
@@ -59,13 +59,13 @@ export default function HomeHeroSection() {
         </div>
 
         <p className="pointer-events-none absolute bottom-5 right-10 hidden text-sm text-white/75 lg:block">
-          Original aus dem Projekt: Hotel Schweizerhof Luzern
+          elevendance Hotel Session im Hotel Schweizerhof Luzern, Oktober 2025
         </p>
       </section>
 
       <div className="on-dark w-full bg-navy text-white">
         <div className="mx-auto flex max-w-content flex-col gap-x-10 gap-y-3 px-4 py-6 md:px-10 lg:flex-row lg:items-center">
-          <p className="shrink-0 text-sm text-white/80">Unsere Displays im Einsatz</p>
+          <p className="shrink-0 text-sm text-white/80">Projekte und Einsätze</p>
           <ul className="grid flex-1 grid-cols-2 gap-x-6 gap-y-2 lg:flex lg:justify-between">
             {EINSATZORTE.map(({ label, href }) => (
               <li key={href}>

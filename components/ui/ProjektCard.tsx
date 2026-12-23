@@ -28,7 +28,13 @@ export default function ProjektCard({ projekt, large = false, kompakt = false }:
       <div className={`flex flex-1 flex-col p-6 ${large ? "md:justify-center md:p-10" : ""}`}>
         <p className="text-sm font-bold text-magenta">{projekt.ort}</p>
         <h3 className="mt-1 text-navy">{projekt.titel}</h3>
-        <p className={`mt-3 text-[15px] leading-relaxed text-cgray ${kompakt ? "mb-5 sm:mb-0" : ""}`}>{projekt.text}</p>
+        <p className={`mt-3 text-[15px] leading-relaxed text-cgray ${kompakt && !projekt.zitat ? "mb-5 sm:mb-0" : ""}`}>{projekt.text}</p>
+        {projekt.zitat && (
+          <blockquote className="mb-5 mt-4 sm:mb-0 border-l-2 border-gold pl-4 text-[15px] leading-relaxed text-navy">
+            «{projekt.zitat}»
+            <footer className="mt-1 text-sm text-cgray">Aus der Kundenrückmeldung</footer>
+          </blockquote>
+        )}
         <dl className={`mb-5 mt-5 flex-col gap-2 border-t border-navy/10 pt-4 text-sm ${kompakt ? "hidden sm:flex" : "flex"}`}>
           {projekt.fakten.map((f) => (
             <div key={f.label} className="flex gap-3">
@@ -39,7 +45,7 @@ export default function ProjektCard({ projekt, large = false, kompakt = false }:
         </dl>
         <Link prefetch={false}
           href={`/news/${projekt.slug}/`}
-          className={`inline-flex items-center gap-2 text-[15px] font-bold text-navy transition-colors duration-150 after:absolute after:inset-0 group-hover:text-magenta ${large ? "" : "mt-auto"}`}
+          className={`inline-flex items-center gap-2 text-[15px] font-bold text-navy transition-colors duration-150 after:absolute after:inset-0 group-hover:text-magenta ${large ? "" : "mt-auto pt-1"}`}
         >
           Projektbericht lesen
           <span className="sr-only">: {projekt.ort}, {projekt.titel}</span>
