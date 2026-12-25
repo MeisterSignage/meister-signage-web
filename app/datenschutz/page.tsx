@@ -22,7 +22,7 @@ export default function DatenschutzPage() {
         <div className="mb-10 border-b border-navy/10 pb-8">
           <p className="eyebrow mb-2">Rechtliches</p>
           <h1 className="mb-2 text-navy">Datenschutzerklärung</h1>
-          <p className="text-sm text-cgray">Stand: Mai 2026</p>
+          <p className="text-sm text-cgray">Stand: Dezember 2026</p>
           <p className="mt-4 text-sm text-cgray">
             Weitere rechtliche Informationen finden Sie im{" "}
             <Link href="/impressum/" className="text-magenta underline underline-offset-2">
@@ -186,6 +186,38 @@ export default function DatenschutzPage() {
               Ihnen übermittelten Daten zur Bearbeitung Ihrer Anfrage gespeichert und verarbeitet.
               Zur Bearbeitung setzen wir die nachfolgend genannten Dienstleister ein. Eine Weitergabe erfolgt nur soweit für die Abwicklung erforderlich oder gesetzlich vorgesehen.
             </p>
+            <h2 className="mb-2 text-navy mt-5">E-Mail</h2>
+            <p className="card-body">
+              Unser E-Mail-Postfach wird bei Novatrend in der Schweiz geführt. Eine Kopie der
+              eingehenden E-Mails leiten wir an ein eigenes Postfach bei Gmail weiter, um Anfragen
+              zuverlässig zu bearbeiten. Anbieter ist die Google Ireland Limited, Gordon House,
+              Barrow Street, Dublin 4, Irland. Dabei werden Absender, Inhalt und Anhänge Ihrer
+              E-Mail an Google übermittelt und können auch in den USA verarbeitet werden. Senden Sie
+              uns besonders vertrauliche Informationen bitte nicht per E-Mail. Weitere Informationen:{" "}
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-magenta underline"
+              >
+                policies.google.com/privacy
+              </a>
+              .
+            </p>
+            <p className="card-body mt-3">
+              Zum Zusammenfassen und Zuordnen eingehender E-Mails nutzen wir den KI-Assistenten
+              Claude von Anthropic. Dabei werden Inhalte Ihrer E-Mail an Anthropic übermittelt und
+              können auch in den USA verarbeitet werden. Weitere Informationen:{" "}
+              <a
+                href="https://www.anthropic.com/legal/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-magenta underline"
+              >
+                anthropic.com/legal/privacy
+              </a>
+              .
+            </p>
             <h2 className="mb-2 text-navy mt-5">WhatsApp</h2>
             <p className="card-body">
               Auf dieser Website besteht die Möglichkeit, über WhatsApp Kontakt aufzunehmen.
@@ -290,7 +322,7 @@ export default function DatenschutzPage() {
             <h2 className="mb-3 text-navy">13. Datenübermittlung ins Ausland</h2>
             <p className="card-body">
               Einzelne Dienste (z.&nbsp;B. Google Analytics 4, Microsoft Clarity, Google Search Console,
-              Formspree, WhatsApp) können Daten ausserhalb der
+              Formspree, Gmail, Claude, WhatsApp) können Daten ausserhalb der
               Schweiz bzw. der EU verarbeiten. Wir stellen sicher, dass dabei ein angemessenes
               Datenschutzniveau gewährleistet ist.
             </p>
