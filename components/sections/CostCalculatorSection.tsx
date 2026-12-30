@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Minus, Plus } from "lucide-react";
 import { PURCHASE_PRODUCTS, formatCHF } from "@/lib/purchase-products";
@@ -17,6 +17,11 @@ export default function CostCalculatorSection() {
   const [model, setModel] = useState("Spark 4");
   const [anzahl, setAnzahl] = useState(1);
   const [monate, setMonate] = useState<Laufzeit>(12);
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get("modell");
+    const product = PURCHASE_PRODUCTS.find(p => p.model === requested);
+    if (product) setModel(product.model);
+  }, []);
   const r = berechne(model, anzahl, monate);
   const anfrage = (art: "kauf" | "miete") =>
     `/kontakt/?modell=${encodeURIComponent(model)}&anzahl=${anzahl}&monate=${monate}&art=${art}#kontaktformular`;

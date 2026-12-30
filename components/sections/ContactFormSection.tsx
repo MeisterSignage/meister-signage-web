@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useId, useRef, useEffect } from "react";
+import { useImperativeHandle, type Ref, useState, useId, useRef, useEffect } from "react";
 import { Phone, Mail, MessageCircle, MapPin, Clock } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { PURCHASE_PRODUCTS } from "@/lib/purchase-products";
@@ -49,7 +49,10 @@ const inputBase =
 const inputNormal = inputBase + " border-navy/20 focus:border-magenta focus:ring-magenta";
 const inputInvalid = inputBase + " border-red-400 focus:border-red-500 focus:ring-red-400";
 
-export default function ContactFormSection({ rental = false }: { rental?: boolean }) {
+export type RentalSelection = { device: string; duration: "Eventmiete" | "1 Monat" | "12 Monate" };
+export type RentalFormHandle = { select: (choice: RentalSelection) => void };
+
+export default function ContactFormSection({ rental = false, rentalRef }: { rental?: boolean; rentalRef?: Ref<RentalFormHandle> }) {
   const id = useId();
   const formRef = useRef<HTMLFormElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -126,6 +129,21 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
   const [isRental, setIsRental] = useState(rental);
   const [device, setDevice] = useState("");
   const [rentalCount, setRentalCount] = useState("");
+  const [duration, setDuration] = useState("");
+  const [occasion, setOccasion] = useState("");
+  useImperativeHandle(rentalRef, () => ({
+    select(choice) {
+      if (sending.current) return;
+      setStep(0);
+      setIsRental(true);
+      setDevice(choice.device);
+      setRentalCount(count => count || (choice.device ? "1" : ""));
+      setDuration(choice.duration);
+      setOccasion(old => choice.duration === "Eventmiete" ? "Veranstaltung" : old === "Veranstaltung" ? "" : old);
+      setState("idle");
+      setErrors({});
+    },
+  }), []);
   const [state, setState] = useState<FormState>("idle");
   const [errors, setErrors] = useState<FieldErrors>({});
   const [datenschutz, setDatenschutz] = useState(false);
@@ -172,7 +190,7 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
 
     setErrors({});
     if (step < 2) {
-      const labels: Record<string, string> = { kaufmodell: "Gewünschtes Kaufmodell", nachricht: "Ihr Vorhaben", name: "Name", email: "E-Mail", firma: "Firma", mietanlass: "Einsatzzweck", mietgeraet: "Gerät", mietanzahl: "Anzahl", mietbeginn: "Mietbeginn", mietende: "Mietende", einsatzort: "Einsatzort", transport: "Transport", zugang_aufbau: "Zugang und Aufbau" };
+      const labels: Record<string, string> = { kaufmodell: "Gewünschtes Kaufmodell", nachricht: "Ihr Vorhaben", name: "Name", email: "E-Mail", firma: "Firma", mietanlass: "Einsatzzweck", mietdauer: "Mietdauer", mietgeraet: "Gerät", mietanzahl: "Anzahl", mietbeginn: "Mietbeginn", mietende: "Mietende", einsatzort: "Einsatzort", transport: "Transport", zugang_aufbau: "Zugang und Aufbau" };
       setReview(Object.entries(labels).flatMap(([key, label]) => {
         const value = String(data.get(key) ?? "").trim();
         return value ? [[label, value] as [string, string]] : [];
@@ -205,6 +223,8 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
         setDatenschutz(false);
         setDevice("");
         setRentalCount("");
+        setDuration("");
+        setOccasion("");
       } else {
         trackForm("lead_form_error", { error_type: "server" });
         setState("error");
@@ -349,10 +369,20 @@ export default function ContactFormSection({ rental = false }: { rental?: boolea
                     <p className="text-sm text-cgray">Tragen Sie ein, was schon feststeht. Die Angaben sind optional; mehrere Geräte können Sie in der Nachricht nennen. Ihre Anfrage ist unverbindlich.</p>
                     <div>
                       <label htmlFor={`${id}-anlass`} className="mb-1 block text-sm font-semibold text-navy">Anlass / Einsatzzweck</label>
-                      <select id={`${id}-anlass`} name="mietanlass" className={inputNormal}>
-                        <option value="">Noch offen</option><option>Messe oder Ausstellung</option><option>Konferenz oder Firmenevent</option><option>Hotel oder Gastronomie</option><option>Verkaufslokal oder Schaufenster</option><option>Gemeinde oder öffentliche Information</option><option>Anderer Einsatzzweck</option>
+                      <select id={`${id}-anlass`} name="mietanlass" value={occasion} onChange={e => setOccasion(e.target.value)} className={inputNormal}>
+                        <option value="">Noch offen</option><option>Veranstaltung</option><option>Messe oder Ausstellung</option><option>Konferenz oder Firmenevent</option><option>Hotel oder Gastronomie</option><option>Verkaufslokal oder Schaufenster</option><option>Gemeinde oder öffentliche Information</option><option>Anderer Einsatzzweck</option>
                       </select>
                     </div>
+                    {rental && (
+                      <div>
+                        <label htmlFor={`${id}-dauer`} className="mb-1 block text-sm font-semibold text-navy">Mietdauer</label>
+                        <select id={`${id}-dauer`} name="mietdauer" value={duration} onChange={e => setDuration(e.target.value)} className={inputNormal}>
+                          <option value="">Noch offen</option>
+                          <option>Eventmiete</option><option>1 Monat</option><option>3 Monate</option><option>6 Monate</option><option>12 Monate</option>
+                          <option>Andere Laufzeit</option>
+                        </select>
+                      </div>
+                    )}
                     <div>
                       <label htmlFor={`${id}-geraet`} className="mb-1 block text-sm font-semibold text-navy">Gewünschtes Gerät</label>
                       <select id={`${id}-geraet`} name="mietgeraet" value={device} onChange={(e) => setDevice(e.target.value)} className={inputNormal}>

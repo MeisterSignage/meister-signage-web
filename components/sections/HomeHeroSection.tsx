@@ -47,6 +47,9 @@ export default function HomeHeroSection() {
               Kauf ab <strong>{formatCHF(berechne(PURCHASE_PRODUCTS[0].model, 1, 12).kaufTotal)}</strong> im ersten Jahr<br />
               Miete ab <strong>{formatCHF(RENTAL_PACKAGES[0].monthlyPrices[12])} pro Monat</strong> bei 12 Monaten Laufzeit
             </p>
+            <p className="mt-2 text-sm leading-relaxed text-white/85">
+              Preise für Spark 3. Lieferung und Montage vor Ort offerieren wir separat.
+            </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
               <Link prefetch={false} data-cta="home_hero_consultation" href={homepage.primaryHref} className="btn-primary gap-2.5">
                 {homepage.primaryLabel}

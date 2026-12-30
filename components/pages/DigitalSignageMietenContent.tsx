@@ -3,9 +3,9 @@
 import Image from "next/image";
 import CTASection from "@/components/sections/CTASection";
 import RentalSparkImage from "@/components/RentalSparkImage";
-import ContactFormSection from "@/components/sections/ContactFormSection";
+import ContactFormSection, { type RentalFormHandle, type RentalSelection } from "@/components/sections/ContactFormSection";
 import Link from "next/link";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { m as motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight, Plus, Minus, Check, ChevronDown,
@@ -208,6 +208,10 @@ function FAQAccordion() {
 /* ─── Main Component ─────────────────────────────────────────────────────── */
 
 export default function DigitalSignageMietenContent() {
+  const rentalForm = useRef<RentalFormHandle>(null);
+  const choose = (device: string, duration: RentalSelection["duration"]) =>
+    rentalForm.current?.select({ device, duration });
+  const sparkLabel = (pkg: typeof packages[number]) => `${pkg.model} (${parseInt(pkg.size, 10)} Zoll)`;
   const reduced = useReducedMotion();
 
   return (
@@ -274,12 +278,12 @@ export default function DigitalSignageMietenContent() {
               Für einen Messetag, einen Monat oder den laufenden Betrieb – wählen Sie die passende Mietdauer. Beim Spark 3 sind Einrichtung, Software und Wandhalterung inklusive.
             </p>
             <div id="pakete" className="grid scroll-mt-24 gap-2 sm:grid-cols-3">
-              {[
+              {([
                 ["Eventmiete", "Auf Anfrage", "Für einzelne Tage", "Eventofferte anfragen", "#mietanfrage"],
                 ["1 Monat", "CHF " + packages[0].monthlyPrices[1], "Spark 3 für einen Monat", "Miete anfragen", "#mietanfrage"],
-                ["12 Monate", "CHF " + packages[0].monthlyPrices[12] + "/Mt.", "Spark 3 pro Monat", "Preise vergleichen", "#laufzeiten"],
-              ].map(([term, price, detail, label, href]) => (
-                <Link key={term} href={href} className="flex flex-col rounded-xl border border-white/25 bg-white/10 p-4 text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                ["12 Monate", "CHF " + packages[0].monthlyPrices[12] + "/Mt.", "Spark 3 pro Monat", "Langzeitmiete anfragen", "#mietanfrage"],
+              ] as const).map(([term, price, detail, label, href]) => (
+                <Link key={term} href={href} onClick={() => choose(term === "Eventmiete" ? "" : sparkLabel(packages[0]), term)} className="flex flex-col rounded-xl border border-white/25 bg-white/10 p-4 text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                   <span className="text-sm font-semibold">{term}</span>
                   <strong className="mt-1 text-lg">{price}</strong>
                   <span className="mb-3 text-sm text-white/85">{detail}</span>
@@ -288,7 +292,10 @@ export default function DigitalSignageMietenContent() {
               ))}
             </div>
             <p className="mt-4 text-sm leading-relaxed text-white/85">Lieferung, Aufbau vor Ort und Rückholung offerieren wir separat. Es wird keine MWST verrechnet.</p>
-            <Link href="#sortiment" className="mt-4 inline-block font-semibold text-white underline underline-offset-4">Alle Mietdisplays ansehen</Link>
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-3 font-semibold text-white">
+              <Link href="#laufzeiten" className="underline underline-offset-4" onClick={() => { const table = document.getElementById("laufzeiten"); if (table instanceof HTMLDetailsElement) table.open = true; }}>Preise vergleichen</Link>
+              <Link href="#sortiment" className="underline underline-offset-4">Alle Mietdisplays ansehen</Link>
+            </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3">
               {["vorkonfiguriert", "flexibel einsetzbar", "persönliche Beratung", "optional vor Ort"].map((t) => (
@@ -471,6 +478,7 @@ export default function DigitalSignageMietenContent() {
                   </ul>
                   <Link
                     href="#mietanfrage"
+                    onClick={() => choose(sparkLabel(pkg), "12 Monate")}
                     className="mt-auto inline-flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.1em] text-magenta transition-colors duration-150 hover:text-navy"
                   >
                     Anfragen
@@ -501,7 +509,7 @@ export default function DigitalSignageMietenContent() {
                   <h3 className="text-lg font-semibold text-navy">{display.model}</h3>
                   <p className="mt-3 text-xl font-semibold text-navy">Ab CHF {display.monthlyPrices[12]} / Monat</p>
                   <p className="mt-2 text-sm text-cgray">Bei 12 Monaten Laufzeit. Es wird keine MWST verrechnet. Weitere Laufzeiten im Vergleich unten.</p>
-                  <Link href="#mietanfrage" className="btn-secondary mt-5">Miete anfragen</Link>
+                  <Link href="#mietanfrage" onClick={() => choose(display.model.replace("″", " Zoll"), "12 Monate")} className="btn-secondary mt-5">Miete anfragen</Link>
                 </article>
               ))}
             </div>
@@ -1181,7 +1189,7 @@ export default function DigitalSignageMietenContent() {
       </section>
 
       <div id="mietanfrage" className="scroll-mt-24">
-        <ContactFormSection rental />
+        <ContactFormSection rental rentalRef={rentalForm} />
       </div>
 
       {/* ── 6. FAQ ───────────────────────────────────────────────────────── */}
