@@ -13,7 +13,7 @@ const SITE_URL = "https://www.meister-signage.ch";
 const PAGE_URL = `${SITE_URL}/digital-signage-mieten`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Bildschirm mieten ab CHF 119/Mt. | Meister Signage" },
+  title: { absolute: "Bildschirm mieten für Events & Langzeit | Meister Signage" },
   description:
     "Bildschirm mieten in der Schweiz: ab CHF 119/Monat bei 12 Monaten Laufzeit. Einrichtung, Software und Wandhalterung inklusive. Eventmiete auf Anfrage.",
   alternates: { canonical: PAGE_URL },

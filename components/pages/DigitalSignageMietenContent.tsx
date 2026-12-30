@@ -270,38 +270,25 @@ export default function DigitalSignageMietenContent() {
               <span style={{ color: "#ffffff" }}>Digital Signage für Events und Unternehmen</span>
             </h1>
 
-            <p
-              className="mb-10 max-w-[440px] leading-relaxed"
-              style={{ fontSize: "clamp(1rem, 1.5vw, 1.15rem)", color: "rgba(209,213,219,0.9)" }}
-            >
-              Mieten Sie einen professionellen Bildschirm für Veranstaltungen, Messen, Pop-up-Stores oder den Empfang. Wir stimmen Display, Inhaltssteuerung und Laufzeit auf Ihren Einsatz ab. Kurze Eventmieten offerieren wir auf Anfrage. Spark-Pakete: Ab CHF {packages[0].monthlyPrices[12]} pro Display und Monat* bei 12 Monaten Laufzeit – inklusive Einrichtung, Softwarelizenz und Wandhalterung.
+            <p className="mb-5 max-w-lg text-base leading-relaxed text-white/90">
+              Für einen Messetag, einen Monat oder den laufenden Betrieb – wählen Sie die passende Mietdauer. Beim Spark 3 sind Einrichtung, Software und Wandhalterung inklusive.
             </p>
-
-            <div className="flex flex-wrap gap-4">
-              <Link href="#mietanfrage" className="btn-primary gap-2.5" id="pakete">
-                Beratung anfragen
-                <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} />
-              </Link>
-              <Link
-                href="#sortiment"
-                className="inline-flex items-center gap-2.5 rounded-[7px] px-6 py-3.5 text-[15px] font-semibold transition-all duration-200"
-                style={{
-                  border: "1px solid rgba(255,255,255,0.14)",
-                  color: "#e5e7eb",
-                  minHeight: "3.5rem",
-                }}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.30)";
-                  (e.currentTarget as HTMLElement).style.color = "#ffffff";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.14)";
-                  (e.currentTarget as HTMLElement).style.color = "#e5e7eb";
-                }}
-              >
-                Pakete ansehen
-              </Link>
+            <div id="pakete" className="grid scroll-mt-24 gap-2 sm:grid-cols-3">
+              {[
+                ["Eventmiete", "Auf Anfrage", "Für einzelne Tage", "Eventofferte anfragen", "#mietanfrage"],
+                ["1 Monat", "CHF " + packages[0].monthlyPrices[1], "Spark 3 für einen Monat", "Miete anfragen", "#mietanfrage"],
+                ["12 Monate", "CHF " + packages[0].monthlyPrices[12] + "/Mt.", "Spark 3 pro Monat", "Preise vergleichen", "#laufzeiten"],
+              ].map(([term, price, detail, label, href]) => (
+                <Link key={term} href={href} className="flex flex-col rounded-xl border border-white/25 bg-white/10 p-4 text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                  <span className="text-sm font-semibold">{term}</span>
+                  <strong className="mt-1 text-lg">{price}</strong>
+                  <span className="mb-3 text-sm text-white/85">{detail}</span>
+                  <span className="mt-auto text-sm font-semibold underline underline-offset-4">{label}</span>
+                </Link>
+              ))}
             </div>
+            <p className="mt-4 text-sm leading-relaxed text-white/85">Lieferung, Aufbau vor Ort und Rückholung offerieren wir separat. Es wird keine MWST verrechnet.</p>
+            <Link href="#sortiment" className="mt-4 inline-block font-semibold text-white underline underline-offset-4">Alle Mietdisplays ansehen</Link>
 
             <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3">
               {["vorkonfiguriert", "flexibel einsetzbar", "persönliche Beratung", "optional vor Ort"].map((t) => (
@@ -513,7 +500,7 @@ export default function DigitalSignageMietenContent() {
                 <article key={display.model} className="rounded-xl border border-navy/10 p-5">
                   <h3 className="text-lg font-semibold text-navy">{display.model}</h3>
                   <p className="mt-3 text-xl font-semibold text-navy">Ab CHF {display.monthlyPrices[12]} / Monat</p>
-                  <p className="mt-2 text-sm text-cgray">Bei 12 Monaten Laufzeit, ohne MWST. Weitere Laufzeiten im Vergleich unten.</p>
+                  <p className="mt-2 text-sm text-cgray">Bei 12 Monaten Laufzeit. Es wird keine MWST verrechnet. Weitere Laufzeiten im Vergleich unten.</p>
                   <Link href="#mietanfrage" className="btn-secondary mt-5">Miete anfragen</Link>
                 </article>
               ))}
@@ -522,7 +509,7 @@ export default function DigitalSignageMietenContent() {
           </section>
 
 
-          <details className="group/terms mt-8 rounded-[18px] border border-navy/10 bg-white">
+          <details open id="laufzeiten" className="scroll-mt-28 group/terms mt-8 rounded-[18px] border border-navy/10 bg-white">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-[18px] px-5 py-6 text-[16px] font-semibold text-navy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-magenta sm:px-7 [&::-webkit-details-marker]:hidden">
               Alle Mietlaufzeiten vergleichen
               <ChevronDown

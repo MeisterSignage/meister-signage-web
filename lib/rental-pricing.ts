@@ -57,7 +57,7 @@ export const RENTAL_FAQS = [
   },
   {
     question: "Was kostet ein Mietdisplay für einen Anlass inklusive Ständer und Transport?",
-    answer: "Ein Spark 5 kostet bei einem Monat Mietdauer CHF 459. Mit einem optionalen Displayständer für CHF 50 ergibt das CHF 509 für diesen Monat, vor allfälligen Steuern und zusätzlich vereinbarten Leistungen. Die Bereitstellung ist enthalten. Lieferung, Aufbau vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Für diese Leistungen benötigen wir Einsatzort, Termin, Geräteanzahl sowie Angaben zu Zufahrt, Treppen und Lift. Kürzere Events sowie Meister Board und Stele offerieren wir auf Anfrage.",
+    answer: "Ein Spark 5 kostet bei einem Monat Mietdauer CHF 459. Mit einem optionalen Displayständer für CHF 50 ergibt das CHF 509 für diesen Monat, zuzüglich separat vereinbarter Leistungen. Es wird keine MWST verrechnet. Die Bereitstellung ist enthalten. Lieferung, Aufbau vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Für diese Leistungen benötigen wir Einsatzort, Termin, Geräteanzahl sowie Angaben zu Zufahrt, Treppen und Lift. Kürzere Events sowie Meister Board und Stele offerieren wir auf Anfrage.",
   },
   {
     question: "Reichen 450 oder 500 Nits oder brauche ich ein helleres Display?",

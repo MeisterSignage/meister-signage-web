@@ -1,3 +1,6 @@
+import { PURCHASE_PRODUCTS, formatCHF } from "@/lib/purchase-products";
+import { RENTAL_PACKAGES } from "@/lib/rental-pricing";
+import { berechne } from "@/lib/kostenrechner";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -40,7 +43,11 @@ export default function HomeHeroSection() {
             <p className="mt-5 max-w-[500px] text-[17px] leading-relaxed text-white/85 md:text-lg">
               {homepage.subtitle}
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+            <p className="mt-4 text-base leading-relaxed text-white">
+              Kauf ab <strong>{formatCHF(berechne(PURCHASE_PRODUCTS[0].model, 1, 12).kaufTotal)}</strong> im ersten Jahr<br />
+              Miete ab <strong>{formatCHF(RENTAL_PACKAGES[0].monthlyPrices[12])} pro Monat</strong> bei 12 Monaten Laufzeit
+            </p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
               <Link prefetch={false} data-cta="home_hero_consultation" href={homepage.primaryHref} className="btn-primary gap-2.5">
                 {homepage.primaryLabel}
                 <ArrowRight className="h-4 w-4 shrink-0" strokeWidth={2} aria-hidden="true" />

@@ -14,6 +14,7 @@ export default function DigitalSignagePracticeSection() {
       <div className="section-inner">
         <span className="eyebrow">Vom Inhalt zum Bildschirm</span>
         <h2 id="signage-practice-heading" className="mt-3 text-3xl font-light leading-tight text-navy sm:text-4xl">So wird eine Besucherinformation aktualisiert.</h2>
+        <Link href="/loesungen/digitale-leitsysteme/" className="mt-4 inline-block font-semibold text-magenta underline underline-offset-4">Digitale Besucherleitsysteme und Praxisbeispiele ansehen</Link>
         <p className="mt-5 max-w-3xl leading-relaxed text-cgray">Unser Gemeindeprojekt zeigt einen konkreten Einsatz: Ein Spark 5 mit 50 Zoll stellt Abteilungen nach Stockwerken dar. Die Gemeinde testete die Lösung zunächst im Alltag und entschied sich danach für den Kauf.</p>
         <div className="mt-8 grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-start">
           <div>

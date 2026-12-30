@@ -1,11 +1,11 @@
 {
   "slug": "digitale-leitsysteme",
   "type": "loesungen",
-  "seoTitle": "Digitale Leitsysteme Schweiz | Meister Signage",
-  "seoDescription": "Digitale Leitsysteme für Hotels, Events & Unternehmen – Besucher führen, Wege ausschildern, zentral steuern. Schlüsselfertig aus der Schweiz.",
+  "seoTitle": "Digitale Besucherleitsysteme & Wegweiser | Meister Signage",
+  "seoDescription": "Digitale Wegweiser für Empfang, Etagen und Räume. Entdecken Sie Beispiele aus einem Gemeindehaus und The Circle Zürich sowie die Kosten für Ihr Display.",
   "eyebrow": "Lösung · Digitale Leitsysteme",
-  "h1": "Digitale Leitsysteme – Orientierung für Menschen in Bewegung.",
-  "intro": "Digitale Leitsysteme geben Orientierung – Menschen in Bewegung finden ihren Weg schneller, ohne zu fragen. Digitale Leitsysteme zeigen Wege, Räume, Programme und Hinweise flexibel und aktuell an. Statt gedruckter Wegweiser, die bei jeder Änderung veralten, kommuniziert jedes Display tagesaktuell – an einem Standort oder über mehrere Bereiche verteilt.",
+  "h1": "Digitale Besucherleitsysteme für Empfang, Etagen und Räume",
+  "intro": "Schon am Eingang sehen Ihre Gäste, in welchem Stockwerk der Empfang liegt oder wo ihre Veranstaltung stattfindet. Wechselt der Raum, passt Ihr Team die Wegweiser zentral an – ohne neue Aushänge.",
   "benefits": [
     {
       "title": "Besucherführung verbessern",
@@ -104,10 +104,10 @@
     "eyebrow": "Leitsystem anfragen",
     "title": "Klare Wege. Klare Informationen.",
     "subtitle": "Beschreiben Sie kurz Ihren Standort und Ihre Bereiche – wir empfehlen das passende Leitsystem für Eingang, Etagen und Räume.",
-    "primaryLabel": "Beratung anfragen",
-    "primaryHref": "/kontakt",
-    "secondaryLabel": "Lösungen ansehen",
-    "secondaryHref": "/loesungen"
+    "primaryLabel": "Leitsystem besprechen",
+    "primaryHref": "/kontakt/#kontaktformular",
+    "secondaryLabel": "Kosten berechnen",
+    "secondaryHref": "/was-kostet-digital-signage-schweiz/#kostenrechner"
   },
   "related": {
     "branchen": [
@@ -139,5 +139,5 @@
       }
     ]
   },
-  "updatedAt": "2026-10-07"
+  "updatedAt": "2026-12-30"
 }

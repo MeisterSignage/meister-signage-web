@@ -29,7 +29,7 @@ export default function DigitalSignageSchweizPage() {
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/85">Ein funktionierendes Display beginnt mit klaren Absprachen. Diese Planungshilfe zeigt, welche Angaben wir für Ihr Projekt in der Schweiz benötigen und wie Sie Lieferung, Montage, Inhaltspflege und Support vorbereiten.</p>
           <div className="mt-8 flex flex-wrap gap-5">
             <Link href="/kontakt/#kontaktformular" className="btn-primary">Projekt besprechen</Link>
-            <Link href="/" className="inline-flex items-center font-semibold underline underline-offset-4">Unser Digital-Signage-Angebot</Link>
+            <Link href="/" className="inline-flex items-center font-semibold underline underline-offset-4">Digital Signage Schweiz – unser Angebot</Link>
           </div>
           <p className="mt-5 text-sm text-white/80">Persönliche Beratung aus Baar · Umfang und Termine nach Vereinbarung</p>
         </div>

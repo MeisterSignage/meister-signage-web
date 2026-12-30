@@ -10,6 +10,8 @@ import ContactSection from "@/components/sections/ContactSection";
 import ComparisonSection from "@/components/sections/ComparisonSection";
 import InternalLinksSection from "@/components/sections/InternalLinksSection";
 import ParallaxShowcaseSection from "@/components/sections/ParallaxShowcaseSection";
+import { PURCHASE_PRODUCTS, formatCHF } from "@/lib/purchase-products";
+import { EINRICHTUNG, LIZENZ_PRO_JAHR } from "@/lib/kostenrechner";
 import ProjekteSection from "@/components/sections/ProjekteSection";
 import { getProjekteFuerSeite } from "@/lib/projekte";
 import type { LandingPage, LPLink } from "@/lib/lp-types";
@@ -345,6 +347,19 @@ export default function LandingPageContent({
         />
       </section>
 
+      {page.slug === "digitale-leitsysteme" && (
+        <>
+          <ProjekteSection projekte={getProjekteFuerSeite(page.type, page.slug)} />
+          <aside className="bg-offwhite px-6 pt-8 pb-24 text-navy">
+            <div className="mx-auto max-w-3xl">
+              <h2 className="text-2xl font-semibold">Was kostet ein digitaler Wegweiser?</h2>
+              <p className="mt-3 leading-relaxed">Ein 50-Zoll-Display (Spark 5) kostet {formatCHF(PURCHASE_PRODUCTS.find(p => p.model === "Spark 5")!.price)}. Dazu kommen einmalig {formatCHF(EINRICHTUNG)} für die Standardeinrichtung und ab {formatCHF(LIZENZ_PRO_JAHR)} pro Jahr für die Software. Lieferung, Montage und Zubehör offerieren wir separat.</p>
+              <Link href="/digital-signage-mieten/" className="mt-4 inline-block font-semibold underline underline-offset-4">Wegweiser für eine Veranstaltung mieten</Link>
+            </div>
+          </aside>
+        </>
+      )}
+
       {/* ── 2. BENEFITS BENTO ────────────────────────────────────────────── */}
       <section
         className="relative w-full bg-white"
@@ -515,7 +530,7 @@ export default function LandingPageContent({
         </section>
       )}
 
-      <ProjekteSection projekte={getProjekteFuerSeite(page.type, page.slug)} />
+      {page.slug !== "digitale-leitsysteme" && <ProjekteSection projekte={getProjekteFuerSeite(page.type, page.slug)} />}
 
       {/* ── 2.5 Atmospheric parallax — branchen-specific or general loesungen ── */}
       {page.type === "branchen" && BRANCHEN_PARALLAX[page.slug] && (
