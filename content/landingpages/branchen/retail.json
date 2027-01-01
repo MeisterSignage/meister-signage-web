@@ -29,7 +29,13 @@
     },
     {
       "title": "Markenbild stärken",
-      "description": "Einheitliche digitale Kommunikation über alle Verkaufsflächen hinweg sorgt für einen professionellen, konsistenten Auftritt."
+      "description": "Einheitliche digitale Kommunikation über alle Verkaufsflächen hinweg sorgt für einen professionellen, konsistenten Auftritt.",
+      "reference": {
+        "before": "Wie Bildschirme Teil eines ganzen Markenauftritts werden, zeigt ein ",
+        "label": "externes Beispiel von Red Bull",
+        "href": "/digital-signage-wie-red-bull/",
+        "after": ". Es ist kein Projekt von Meister Signage."
+      }
     }
   ],
   "faq": [

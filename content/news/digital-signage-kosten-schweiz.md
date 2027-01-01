@@ -70,7 +70,7 @@ Ein faires Erstangebot enthält alle fünf Posten explizit – auch wenn manche 
 
 | Position | Betrag |
 |---|---|
-| Hardware (Spark 4, 43" 4K) | CHF 1.599 |
+| Hardware (Spark 4, 43" 4K) | CHF 1'599 |
 | Einrichtungs­pauschale | CHF 149 |
 | Lieferung | auf Anfrage; Abholung möglich |
 | Software-Lizenz Jahr 1 | CHF 180 |
@@ -93,4 +93,4 @@ Wer Schweizer Anbieter direkt vergleichen will, findet die Übersicht auf [unser
 
 Wir veröffentlichen alle Preise auf der Website – [Kauf](/digital-signage-kaufen/), [Miete](/digital-signage-mieten/) und [Kosten­übersicht](/was-kostet-digital-signage-schweiz/). Den vereinbarten Umfang halten wir schriftlich fest. Falls Sie ein Angebot von einem anderen Anbieter haben und unsicher sind, ob alle Posten ausgewiesen sind – schicken Sie es uns, wir geben eine ehrliche Zweit­meinung.
 
-[Beratung anfragen](/kontakt/) – innert 24 h mit klarer Einschätzung.
+[Beratung anfragen](/kontakt/) – in der Regel innerhalb eines Werktages mit klarer Einschätzung.

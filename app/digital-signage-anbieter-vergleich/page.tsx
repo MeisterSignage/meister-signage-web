@@ -59,7 +59,7 @@ type Provider = {
 const PROVIDERS: Provider[] = [
   { name: "Meister Signage", url: SITE_URL,                 location: "Baar (ZG)" },
   { name: "Screencom",       url: "https://screencom.ch",    location: "Alpnach (OW)" },
-  { name: "e-display.ch",    url: "https://www.e-display.ch",location: "Rothenburg (LU)" },
+  { name: "e-display.ch",    url: "https://www.e-display.ch",location: "Kanton Luzern" },
   { name: "Kilchenmann",     url: "https://www.kilchenmann.ch", location: "Kehrsatz (BE)" },
   { name: "Inputech",        url: "https://www.inputech.ch", location: "Eglisau (ZH)" },
 ];
@@ -78,7 +78,7 @@ const ROWS: Row[] = [
     cells: [
       { type: "info", text: "Baar (ZG)" },
       { type: "info", text: "Alpnach (OW)" },
-      { type: "info", text: "Rothenburg (LU)" },
+      { type: "info", text: "Kanton Luzern" },
       { type: "info", text: "Kehrsatz (BE)" },
       { type: "info", text: "Eglisau (ZH)" },
     ],
@@ -86,9 +86,9 @@ const ROWS: Row[] = [
   {
     criterion: "Transparente Preise auf der Website",
     cells: [
-      { type: "yes", note: "Miete ab CHF 119/Display/Monat bei 12 Monaten; Gerätekauf ab CHF 1.399" },
-      { type: "no" },
-      { type: "no" },
+      { type: "yes", note: "Miete ab CHF 119/Display/Monat bei 12 Monaten; Gerätekauf ab CHF 1'399" },
+      { type: "yes", note: "Für viele Mietgeräte. Beispiel 55 Zoll: CHF 215 am ersten Tag inkl. Bereitstellung, CHF 45 für jeden weiteren Tag, exkl. MWST" },
+      { type: "yes", note: "Für die Miete: Monitor ab CHF 85 pro Tag, ab 3 Tagen" },
       { type: "no", note: "Beratungsmodell" },
       { type: "no", note: "Beratungsmodell" },
     ],
@@ -496,7 +496,10 @@ export default function AnbieterVergleichPage() {
               </span>
               auf der Website nicht öffentlich angegeben
             </span>
-            <span>Stand: {COMPARISON_DATE}</span>
+            <span>
+              Mietpreise von Screencom und e-display.ch geprüft im Januar 2027. Übrige Angaben:
+              Stand {COMPARISON_DATE}.
+            </span>
           </div>
         </div>
       </section>
@@ -519,7 +522,7 @@ export default function AnbieterVergleichPage() {
           {[
             {
               title: "Preise sichtbar – sofort einschätzbar",
-              body: "Gerätekauf ab CHF 1.399, zuzüglich Einrichtung und Lizenz ab CHF 180/Jahr. Miete ab CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Lizenz und Wandhalterung. Lieferung auf Anfrage, Abholung möglich.",
+              body: "Gerätekauf ab CHF 1'399, zuzüglich Einrichtung und Lizenz ab CHF 180/Jahr. Miete ab CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Lizenz und Wandhalterung. Lieferung auf Anfrage, Abholung möglich.",
             },
             {
               title: "Klares Spark-Sortiment + Flexibilität",

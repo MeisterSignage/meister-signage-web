@@ -33,7 +33,7 @@ Illustratives Planungsszenario für eine Boutique; keine gemessene Kundenreferen
 - Sale-Phase: Aktion läuft, Plakate kleben
 - Nach Sale: Plakate abnehmen, entsorgen, neue Frühjahrs­plakate vorbereiten
 
-Aufwand pro Saison: ca. 5–8 h Personal­zeit, plus Druckkosten. Für 6 Saison­wechsel pro Jahr = 30–50 h und CHF 1.500–2.500.
+Aufwand pro Saison: ca. 5–8 h Personal­zeit, plus Druckkosten. Für 6 Saison­wechsel pro Jahr = 30–50 h und CHF 1'500–2'500.
 
 ## Mit Digital Signage: einmal planen, automatisch ausspielen
 
@@ -60,11 +60,11 @@ Bei sechs Saison­wechseln pro Jahr:
 
 | Position | Plakat-Variante | Digital |
 |---|---|---|
-| Druckkosten im angenommenen Beispiel | CHF 1.500–2.500 | Nur tatsächlich ersetzte Druckprodukte einsparen |
-| Personal­zeit (à CHF 60/h) | CHF 1.800–3.000 | CHF 300 (Inhalte erstellen) |
-| Total pro Jahr | **CHF 3.300–5.500** | **CHF 300** |
+| Druckkosten im angenommenen Beispiel | CHF 1'500–2'500 | Nur tatsächlich ersetzte Druckprodukte einsparen |
+| Personal­zeit (à CHF 60/h) | CHF 1'800–3'000 | CHF 300 (Inhalte erstellen) |
+| Total pro Jahr | **CHF 3'300–5'500** | **CHF 300** |
 
-Bei einer einmaligen Display-Investition von CHF 1.599 (Spark 4) plus CHF 180/Jahr Lizenz ist der Break-Even nach 4–7 Monaten. Mehr zu Kosten auf der [Kosten­seite](/was-kostet-digital-signage-schweiz/).
+Bei einer einmaligen Display-Investition von CHF 1'599 (Spark 4) plus CHF 180/Jahr Lizenz ist der Break-Even nach 4–7 Monaten. Mehr zu Kosten auf der [Kosten­seite](/was-kostet-digital-signage-schweiz/).
 
 ## Zeit­steuerung: das eigentliche Highlight
 

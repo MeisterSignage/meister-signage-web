@@ -444,6 +444,18 @@ export default function LandingPageContent({
                   >
                     {b.description}
                   </p>
+                  {b.reference && (
+                    <p
+                      className="mt-3 text-[14px] leading-relaxed"
+                      style={{ color: isFirst ? "rgba(209,213,219,0.85)" : "#636B78" }}
+                    >
+                      {b.reference.before}
+                      <Link href={b.reference.href} className="font-semibold underline underline-offset-4">
+                        {b.reference.label}
+                      </Link>
+                      {b.reference.after}
+                    </p>
+                  )}
                 </motion.div>
               );
             })}

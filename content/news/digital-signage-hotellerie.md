@@ -57,7 +57,7 @@ Die Preispositionen für ein Hotel mit einem Spark 4 im Empfangsbereich. Die Mie
 
 | Position | Kauf-Variante | Miet-Variante |
 |---|---|---|
-| Hardware (Spark 4, 43" 4K) | CHF 1.599 einmalig | – |
+| Hardware (Spark 4, 43" 4K) | CHF 1'599 einmalig | – |
 | Standardeinrichtung | CHF 149 einmalig | im Mietpreis |
 | Software-Lizenz | CHF 180/Jahr | im Mietpreis |
 | Mietpreis bei 12 Monaten Laufzeit | – | CHF 129 pro Display und Monat |

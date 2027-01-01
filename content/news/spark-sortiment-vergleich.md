@@ -36,7 +36,7 @@ Vier Modelle, vier Stärken. Das Spark-Sortiment von Meister Signage deckt die h
 | Standby | 0.8 W | 0.8 W | 0.8 W | 0.8 W |
 | Konnektivität | WiFi6 + BT 5.2 | WiFi6 + BT 5.2 | WiFi6 + BT 5.2 | WiFi6 + BT 5.2 |
 | Dauer­betrieb | 24/7 | 24/7 | 24/7 | 24/7 |
-| Kauf ab | CHF 1.399 | CHF 1.599 | CHF 1.699 | CHF 1.799 |
+| Kauf ab | CHF 1'399 | CHF 1'599 | CHF 1'699 | CHF 1'799 |
 | Miete pro Display und Monat bei 12 Monaten Laufzeit | CHF 119 | CHF 129 | CHF 139 | CHF 149 |
 | Charakter | Kompakt | Vielseitig | Grossflächig | Kreativ |
 

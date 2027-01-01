@@ -77,6 +77,10 @@ export const RENTAL_FAQS = [
     answer: "Ja. Mietdisplays eignen sich für Messen, Tagungen, Anlässe und Pop-ups. Einsätze unter einem Monat offerieren wir auf Anfrage. Inhaltsvorbereitung, Lieferung, Aufbau und Rückholung können nach Absprache zusätzlich gebucht werden.",
   },
   {
+    question: "Kann ich einen Monitor für eine Präsentation ab Laptop mieten?",
+    answer: "Nennen Sie uns das bei der Anfrage. Spark-Displays zeigen Inhalte über WLAN und haben keinen HDMI-Eingang. Für Laptop, Kamera oder Mischpult planen wir ein anderes, geeignetes Display ein.",
+  },
+  {
     question: "Können Inhalte vorbereitet werden?",
     answer: "Ja. Auf Wunsch übernehmen wir die Vorbereitung der Inhalte — Templates, Texte, Bilder und Zeitpläne. Diese zusätzliche Leistung stimmen wir vorab mit Ihnen ab und weisen sie separat in der Offerte aus.",
   },

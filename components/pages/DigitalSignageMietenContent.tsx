@@ -275,11 +275,11 @@ export default function DigitalSignageMietenContent() {
             </h1>
 
             <p className="mb-5 max-w-lg text-base leading-relaxed text-white/90">
-              Für einen Messetag, einen Monat oder den laufenden Betrieb – wählen Sie die passende Mietdauer. Beim Spark 3 sind Einrichtung, Software und Wandhalterung inklusive.
+              Monitor oder Bildschirm mieten: für einen Messetag, einen Monat oder den laufenden Betrieb. Wählen Sie die passende Mietdauer. Beim Spark 3 sind Einrichtung, Software und Wandhalterung inklusive.
             </p>
             <div id="pakete" className="grid scroll-mt-24 gap-2 sm:grid-cols-3">
               {([
-                ["Eventmiete", "Auf Anfrage", "Für einzelne Tage", "Eventofferte anfragen", "#mietanfrage"],
+                ["Eventmiete", "Auf Anfrage", "Für einzelne Tage. Zum Vergleich: Ein 55-Zoll-Display kostet für einen ganzen Monat CHF " + MEISTER_RENTAL_DISPLAYS[1].monthlyPrices[1] + ".", "Eventofferte anfragen", "#mietanfrage"],
                 ["1 Monat", "CHF " + packages[0].monthlyPrices[1], "Spark 3 für einen Monat", "Miete anfragen", "#mietanfrage"],
                 ["12 Monate", "CHF " + packages[0].monthlyPrices[12] + "/Mt.", "Spark 3 pro Monat", "Langzeitmiete anfragen", "#mietanfrage"],
               ] as const).map(([term, price, detail, label, href]) => (

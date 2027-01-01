@@ -82,7 +82,7 @@ Weitere Originalbilder, den Projektablauf und das Kundenfeedback finden Sie im [
 
 | Modell | Kauf | Miete pro Display und Monat bei 12 Monaten Laufzeit |
 |---|---|---|
-| Spark 5 (50 Zoll, 4K UHD) | ab CHF 1.699 | CHF 139 |
+| Spark 5 (50 Zoll, 4K UHD) | ab CHF 1'699 | CHF 139 |
 
 Im Mietpreis enthalten: Display, Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlicher Support. Es fällt keine zusätzliche Miet-Einrichtungspauschale an. Laufzeiten von 1, 3, 6 oder 12 Monaten haben unterschiedliche Monatsraten; kürzere Eventeinsätze offerieren wir auf Anfrage. Ein Bodenständer ist optional für CHF 50 pro Monat erhältlich. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Beim Kauf kommen CHF 149 für die Einrichtung und CHF 180 pro Jahr für die Softwarelizenz hinzu.
 

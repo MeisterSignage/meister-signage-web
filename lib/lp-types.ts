@@ -3,6 +3,8 @@
 export type LPBenefit = {
   title: string;
   description: string;
+  /** Optionaler Satz mit internem Link unter der Beschreibung. */
+  reference?: { before: string; label: string; href: string; after: string };
 };
 
 export type LPFAQ = {

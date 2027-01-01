@@ -60,7 +60,7 @@ Im Detail: [Digital Signage mieten](/digital-signage-mieten/). Praxisbeispiele i
 
 ## Trend 4: 24/7-Standard statt Consumer-TV-Hack
 
-Vor wenigen Jahren haben kleinere Betriebe oft Consumer-TVs als improvisiertes Digital-Signage genutzt. Ob ein solches Gerät für lange tägliche Laufzeiten geeignet ist, muss anhand der Herstellerfreigaben geprüft werden. 2026 wird die Lücke zwischen Consumer-TV (CHF 400) und Profi-Display (ab CHF 1.399) immer wirtschaftlicher zu schliessen – weil die Profi-Geräte günstiger werden und mehrere Jahre halten.
+Vor wenigen Jahren haben kleinere Betriebe oft Consumer-TVs als improvisiertes Digital-Signage genutzt. Ob ein solches Gerät für lange tägliche Laufzeiten geeignet ist, muss anhand der Herstellerfreigaben geprüft werden. 2026 wird die Lücke zwischen Consumer-TV (CHF 400) und Profi-Display (ab CHF 1'399) immer wirtschaftlicher zu schliessen – weil die Profi-Geräte günstiger werden und mehrere Jahre halten.
 
 Eine ausführliche Pro/Contra-Liste zur Entscheidung Consumer-TV vs. Profi-Display findet sich im Ratgeber [Vor- und Nachteile von Digital Signage](/wissen/digital-signage-vorteile-nachteile/).
 
@@ -68,7 +68,7 @@ Eine ausführliche Pro/Contra-Liste zur Entscheidung Consumer-TV vs. Profi-Displ
 
 Lange war es Branchen­standard, Digital-Signage-Lösungen ausschliesslich projekt­basiert anzubieten – sprich: "Kontaktieren Sie uns für ein individuelles Angebot". Das ist für komplexe Multi-Standort-Projekte sinnvoll, für KMU aber abschreckend.
 
-Für Standard-KMU-Lösungen erleichtern klare Preise den Vergleich. Unsere Spark-Miete beginnt bei CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support. Der Kauf beginnt bei CHF 1.399, zuzüglich CHF 149 Einrichtung und CHF 180 pro Jahr für die Softwarelizenz. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Ein Bodenständer kostet optional CHF 50 pro Monat. Der direkte Vergleich mit anderen Schweizer Anbietern: [Anbieter-Vergleich](/digital-signage-anbieter-vergleich/).
+Für Standard-KMU-Lösungen erleichtern klare Preise den Vergleich. Unsere Spark-Miete beginnt bei CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support. Der Kauf beginnt bei CHF 1'399, zuzüglich CHF 149 Einrichtung und CHF 180 pro Jahr für die Softwarelizenz. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Ein Bodenständer kostet optional CHF 50 pro Monat. Der direkte Vergleich mit anderen Schweizer Anbietern: [Anbieter-Vergleich](/digital-signage-anbieter-vergleich/).
 
 ## Was diese 5 Trends für Schweizer KMU bedeuten
 
@@ -86,4 +86,4 @@ Drei realistische Schritte:
 2. **Modell wählen** – Grösse und Format passend zum Standort. Ratgeber: [Grösse wählen](/wissen/digital-signage-groesse-waehlen/)
 3. **Kosten einschätzen** – transparente Preise auf [/was-kostet-digital-signage-schweiz](/was-kostet-digital-signage-schweiz/)
 
-Bei Fragen reicht eine kurze [Anfrage](/kontakt/) – wir melden uns persönlich innert 24 h.
+Bei Fragen reicht eine kurze [Anfrage](/kontakt/) – wir melden uns persönlich, in der Regel innerhalb eines Werktages.

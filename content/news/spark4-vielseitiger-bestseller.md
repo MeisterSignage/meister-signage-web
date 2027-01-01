@@ -85,7 +85,7 @@ Für kompaktere Einsätze empfehlen wir den [Spark 3](/digital-signage-kaufen/) 
 
 | Modell | Kauf | Miete pro Display und Monat bei 12 Monaten Laufzeit |
 |---|---|---|
-| Spark 4 (43 Zoll, 4K) | ab CHF 1.599 | CHF 129 |
+| Spark 4 (43 Zoll, 4K) | ab CHF 1'599 | CHF 129 |
 
 Im Mietpreis enthalten: Display, Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlicher Support. Es fällt keine zusätzliche Miet-Einrichtungspauschale an. Ein Bodenständer ist optional für CHF 50 pro Monat erhältlich. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Andere Laufzeiten: [Digital Signage mieten](/digital-signage-mieten/). Beim Kauf kommen CHF 149 für die Einrichtung und CHF 180 pro Jahr für die Softwarelizenz hinzu.
 

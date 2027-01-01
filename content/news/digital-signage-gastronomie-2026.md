@@ -30,7 +30,7 @@ Drei Entwicklungen treffen aufeinander:
 
 **2. Erwartung der Gäste verändert sich.** Wer im Stadtzentrum durch sechs Restaurants vor­bei­läuft, vergleicht nicht nur das Essen, sondern auch den ersten Eindruck. Ein hand­geschriebener Aushang neben einer hoch­wertigen digitalen Anzeige fällt zurück.
 
-**3. Hardware-Preise sind gefallen.** Ein professionelles 32-Zoll-Display kostete vor 5 Jahren noch CHF 2.500. Heute startet der Einstieg bei CHF 1.399 zum Kauf oder ab CHF 119 pro Display und Monat bei 12 Monaten Mietlaufzeit. Bei der Miete sind Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlicher Support enthalten.
+**3. Hardware-Preise sind gefallen.** Ein professionelles 32-Zoll-Display kostete vor 5 Jahren noch CHF 2'500. Heute startet der Einstieg bei CHF 1'399 zum Kauf oder ab CHF 119 pro Display und Monat bei 12 Monaten Mietlaufzeit. Bei der Miete sind Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlicher Support enthalten.
 
 ## Was ein gutes digitales Menüboard können sollte
 
@@ -58,7 +58,7 @@ Eine ausführliche Anleitung zur Grössen­wahl haben wir im Ratgeber [Digital S
 
 ## Was kostet ein digitales Menüboard wirklich?
 
-Die ehrliche Antwort: Beim Kauf zwischen CHF 1.399 (32 Zoll) und CHF 1.699 (50 Zoll), plus einmalige Einrichtungspauschale CHF 149 und Softwarelizenz CHF 180 pro Jahr. Die Miete startet bei CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support. Es gibt keine zusätzliche Miet-Einrichtungspauschale. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Ein Bodenständer kostet optional CHF 50 pro Monat. Für andere Laufzeiten gelten die [aktuellen Monatsraten](/digital-signage-mieten/).
+Die ehrliche Antwort: Beim Kauf zwischen CHF 1'399 (32 Zoll) und CHF 1'699 (50 Zoll), plus einmalige Einrichtungspauschale CHF 149 und Softwarelizenz CHF 180 pro Jahr. Die Miete startet bei CHF 119 pro Display und Monat bei 12 Monaten Laufzeit – inklusive Standardeinrichtung, Softwarelizenz, Wandhalterung und persönlichem Support. Es gibt keine zusätzliche Miet-Einrichtungspauschale. Lieferung auf Anfrage, Abholung möglich; Montage vor Ort, Rückholung und individuelle Inhalte werden separat offeriert. Ein Bodenständer kostet optional CHF 50 pro Monat. Für andere Laufzeiten gelten die [aktuellen Monatsraten](/digital-signage-mieten/).
 
 Eine ausführliche Aufschlüsselung – inklusive Druckkosten­ersparnis und typischer Amortisations­dauer – findet sich auf der [Kosten­seite Digital Signage Schweiz](/was-kostet-digital-signage-schweiz/).
 
@@ -68,7 +68,7 @@ Für Restaurants mit festem Standort kann der Kauf bei längerfristiger Nutzung 
 
 ## Nächste Schritte
 
-Wer wissen will, was eine Lösung für den eigenen Betrieb kostet, schickt am besten kurz drei Infos: **Lokal­grösse, Anzahl Bildschirme, Einsatz­ort** (Theke / Schaufenster / Lobby). Wir antworten persönlich innert 24 h mit einer transparenten Einschätzung.
+Wer wissen will, was eine Lösung für den eigenen Betrieb kostet, schickt am besten kurz drei Infos: **Lokal­grösse, Anzahl Bildschirme, Einsatz­ort** (Theke / Schaufenster / Lobby). Wir antworten persönlich in der Regel innerhalb eines Werktages mit einer transparenten Einschätzung.
 
 - Branchen­seite mit Anwendungs­beispielen: [Menüboards für Gastronomie und Cafés](/branchen/gastronomie/)
 - Spezial­lösung für Menüboards: [Digitale Menüboards](/loesungen/digitale-menueboards/)
